@@ -1,4 +1,18 @@
-# EcoTwin · Reinforcement Learning for Urban Carbon Dispersal
+<div align="center">
+
+# 🌍 EcoTwin 🚦
+
+### 🧠 Reinforcement Learning for Urban Carbon Dispersal
+
+**🚗 Smart Traffic · 🌬️ Carbon Dispersion · 🤖 AI Signal Control · 📊 Live Analytics**
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white) ![SUMO](https://img.shields.io/badge/SUMO-1.29-3A8D46) ![RL](https://img.shields.io/badge/RL-PPO%20%7C%20Double%20DQN-8A2BE2)
+
+**✨ A digital twin for testing traffic control and environmental trade-offs ✨**
+
+</div>
+
+---
 
 **Can traffic signals shorten stops while reducing CO₂ emissions and local carbon buildup?** EcoTwin tests this question in a simulated city. It compares six traffic controllers using the same vehicle demand and wind conditions, then shows how each decision affects traffic and estimated CO₂ concentration.
 
@@ -8,7 +22,13 @@
 
 *Recorded PPO simulation on a synthetic four-junction grid. The dashboard displays simulated vehicles and estimated CO₂ above background.*
 
-## Development team
+## 🎯 Project mission
+
+> **Can intelligent traffic signals reduce waiting time without increasing CO₂ emissions and local carbon buildup?**
+>
+> EcoTwin uses controlled simulation experiments to measure that trade-off—not assume the AI controller always wins.
+
+## 👥 Development team
 
 | Member | Name | Role | Responsibilities |
 |---|---|---|---|
@@ -17,7 +37,7 @@
 | 03 | **Vaishnavi** | Model Evaluation and Backend Engineer | Compare controllers across matched scenarios, maintain FastAPI and WebSockets, store run history and verify simulator consistency. |
 | 04 | **Mani Chandra Sai Varala** | **Team Leader · Frontend and Integration Engineer** | Build the React and Leaflet dashboard, integrate the simulator and API, review pull requests, coordinate system tests and lead the final demonstration. |
 
-## What EcoTwin does
+## ✨ What EcoTwin does
 
 - **Simulate traffic.** Set grid size, demand, truck share, wind, duration and a random seed. Close the west entry to explore a changed traffic pattern.
 - **Compare signal strategies.** Run fixed-time, queue-actuated, pressure-based, PPO or Double DQN control. The benchmark also includes a traffic-only PPO variant.
@@ -25,7 +45,7 @@
 - **Track environmental effects.** View total emitted CO₂ in kilograms alongside a heatmap of estimated excess concentration in mg/m³.
 - **Review experiments.** Explore training returns and benchmark results, export the benchmark CSV and download local run history as JSON.
 
-## Datasets and data sources
+## 🗂️ Datasets and data sources
 
 **The current models learned from simulated driving episodes.** EcoTwin generates vehicles as the simulation runs. The agents observe queues, signal phases and estimated CO₂, choose a signal action and receive a reward. The demo CSV shows one traffic schedule. The training logs record learning progress, and the benchmark CSV records final comparisons.
 
@@ -38,7 +58,7 @@
 | [PPO](reports/ppo.json), [Double DQN](reports/dqn.json) and [traffic-only PPO](reports/traffic.json) | 750 episode summaries in total, including reward, mass, seed, learning rate and environmental weight | Review learning progress. These summaries do not contain full vehicle trajectories. |
 | [Benchmark runs](reports/results.csv) and [summary](reports/summary.json) | 6 controllers × 3 scenarios × 5 held-out seeds = 90 runs | Compare emissions, waiting, travel time, throughput, queues and concentration across controllers. |
 
-### Evaluation scenarios
+### 🌦️ Evaluation scenarios
 
 Each controller runs for 300 seconds with the same five seeds, 92001–92005. Training draws traffic seeds below 90000. The peak scenario changes both demand and wind, so it cannot isolate the effect of traffic volume alone.
 
@@ -56,7 +76,7 @@ python -m src.city
 python scripts\\check_data.py
 ```
 
-### Recommended next dataset
+### 🌱 Recommended next dataset
 
 **[Transport Victoria — Traffic Signal Volume Data](https://opendata.transport.vic.gov.au/dataset/traffic-signal-volume-data)** is a good first choice for calibrating EcoTwin’s traffic demand. Start with the [November 2026 release and data dictionary](https://opendata.transport.vic.gov.au/dataset/traffic-signal-volume-data/resource/147a0f24-1fe1-48fc-a5e4-aa5884e5db9f). The source is Victoria’s Department of Transport and Planning, Australia, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the provider and document transformations when sharing derived data.
 
@@ -67,13 +87,13 @@ The SCATS dataset records detector activations at signalized junctions in 15-min
 3. **Vaishnavi** — Split by whole dates before training. For a November pilot, use days 1–20 for calibration and training, 21–25 for tuning and 26–30 for final testing. Compare simulated and observed detector counts using mean absolute error. Keep the final dates out of tuning.
 4. **Mani Chandra Sai Varala** — Label each run by data source and date. Compare the original and recalibrated policies with fixed-time control under identical held-out conditions. Review total CO₂, CO₂ per completed trip, completed and unfinished trips, waiting and peak concentration together.
 
-**How to judge improvement.** Lower detector-count error means the simulation reproduces traffic counts more closely. To claim better signal control, show that the policy also improves traffic or emissions without suppressing trip completion. Traffic counts alone cannot validate atmospheric CO₂. That requires independent concentration measurements and local weather data. For a Hyderabad-specific study, prefer validated local junction counts and matching wind observations.
+**📏 How to judge improvement.** Lower detector-count error means the simulation reproduces traffic counts more closely. To claim better signal control, show that the policy also improves traffic or emissions without suppressing trip completion. Traffic counts alone cannot validate atmospheric CO₂. That requires independent concentration measurements and local weather data. For a Hyderabad-specific study, prefer validated local junction counts and matching wind observations.
 
-## System architecture
+## 🏗️ System architecture
 
 EcoTwin uses a **modular Python application with a React dashboard**. Training and live simulation share the same city and signal rules. Training runs through libsumo, while the dashboard uses TraCI to communicate with a separate SUMO process.
 
-### 1. Training and policy export
+### 🧠 1. Training and policy export
 
 ```mermaid
 flowchart TD
@@ -91,7 +111,7 @@ The agent observes **26 values** and chooses from **16 joint signal requests** f
 
 The reward balances arrivals against waiting, queues, emission rate, peak CO₂ concentration, frequent switching and unequal queues. The traffic-only PPO experiment removes the two environmental penalties to test their effect.
 
-### 2. Live simulation and dashboard
+### 🖥️ 2. Live simulation and dashboard
 
 ```mermaid
 flowchart TD
@@ -109,7 +129,7 @@ flowchart TD
     Reports["Benchmark and training files"] --> API
 ```
 
-**Why this design works for the team**
+**🔗 Why this design works for the team**
 
 - The same simulation rules support training, evaluation and live demonstrations. A parity test compares the two simulator interfaces.
 - NumPy reads the saved weights for the supplied architectures. Teammates can run the desktop demo without installing the full training stack.
@@ -118,7 +138,7 @@ flowchart TD
 
 [Detailed architecture diagrams](docs/SYSTEM_ARCHITECTURE.md) · [Design decisions](docs/ARCHITECTURE_DECISIONS.md) · [Mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md)
 
-## Technologies and tools
+## 🛠️ Technologies and tools
 
 | Layer | Technologies | Purpose |
 |---|---|---|
@@ -133,7 +153,7 @@ flowchart TD
 | Testing and collaboration | pytest, HTTPX, Playwright, Git, GitHub Actions | Test modules, API responses, browser behavior and repository changes |
 | Packaging | Windows batch scripts, Docker Compose | Support local setup and an optional container workflow |
 
-## Run on Windows
+## 🪟 Run on Windows
 
 Use **Windows 10 or 11 on an Intel or AMD 64-bit PC** with **Python 3.12 x64** and the Python launcher. The first setup needs internet access. The compiled dashboard, sample network and trained checkpoints are included.
 
@@ -152,17 +172,17 @@ start.bat
 
 [Dashboard](http://127.0.0.1:8000) · [API documentation](http://127.0.0.1:8000/docs) · [Health check](http://127.0.0.1:8000/api/v1/health)
 
-### First comparison
+### 🏁 First comparison
 
 Choose a **2 × 2 grid**, seed **92001**, demand **400 vehicles per hour per entry**, duration **100 seconds**, eastward wind **2 m/s** and northward wind **0 m/s**. Run fixed-time control first, then PPO and Double DQN without changing the scenario. Compare completed trips, waiting and emissions in History.
 
 Learned policies use the 2 × 2 grid. Conventional controllers also support 3 × 3 and 4 × 4 grids. The recorded benchmarks below use longer runs than this quick demo.
 
-## Benchmark results
+## 📈 Benchmark results
 
 The reference experiment includes **90 runs** across six controllers, three scenarios and five matched seeds. Each run lasts 300 simulated seconds. Each learned variant trained for 250 episodes.
 
-### Normal demand
+### 🚦 Normal demand
 
 | Controller | CO₂ emitted (kg) | Mean current stop (s) | Completed trips | Peak excess CO₂ (mg/m³) |
 |---|---:|---:|---:|---:|
@@ -173,13 +193,13 @@ The reference experiment includes **90 runs** across six controllers, three scen
 | Double DQN | 49.97 | **0.76** | 209.2 | 66.98 |
 | Traffic-only PPO | 48.97 | 1.03 | 208.2 | 69.98 |
 
-**What we learned.** Double DQN shortened the average current stop by 2.14 seconds compared with fixed timing, while emitting 5.64 kg more CO₂ per run. Fixed timing had the lowest mean emissions in all three scenarios. The learned policies have yet to demonstrate a joint improvement in traffic and emissions.
+**🔎 What we learned.** Double DQN shortened the average current stop by 2.14 seconds compared with fixed timing, while emitting 5.64 kg more CO₂ per run. Fixed timing had the lowest mean emissions in all three scenarios. The learned policies have yet to demonstrate a joint improvement in traffic and emissions.
 
 The stop metric averages the current stopped duration of active vehicles over time. It can fall when vehicles move briefly between stops. Check trip completion and travel time before concluding that journeys became faster.
 
 [Raw results](reports/results.csv) · [Paired comparisons](reports/paired.csv) · [Evaluation report](docs/MODEL_EVALUATION_REPORT.md)
 
-## Testing and reproduction
+## 🧪 Testing and reproduction
 
 | Command | What it checks or produces |
 |---|---|
@@ -189,9 +209,9 @@ The stop metric averages the current stopped duration of active vehicles over ti
 | `rebuild_ui.bat` | Installs locked frontend dependencies, checks TypeScript and builds the dashboard. Requires Node.js 24. |
 | `install_training.bat` | Installs the full training and analysis dependencies. |
 
-**Verification scope.** The 18 tests, browser exercise, frontend build and 90-case replay passed in the Linux verification environment. The Windows batch scripts and Docker deployment still need native verification.
+**✅ Verification scope.** The 18 tests, browser exercise, frontend build and 90-case replay passed in the Linux verification environment. The Windows batch scripts and Docker deployment still need native verification.
 
-### Retrain the models
+### 🔁 Retrain the models
 
 Use a separate working copy. These commands replace checkpoints, logs and evaluation outputs. Run the original replay check before training, and restart the backend after changing weights.
 
@@ -206,7 +226,7 @@ python scripts\\analyze.py
 python -m scripts.plots
 ```
 
-## Team development workflow
+## 🤝 Team development workflow
 
 Create each feature branch from `develop`. Review changes through pull requests and merge the tested release into `main`.
 
@@ -219,13 +239,13 @@ Create each feature branch from `develop`. Review changes through pull requests 
 
 Commit only the files you changed. Include the scenario seed, test command and result in each pull request. Coordinate changes to shared observations, checkpoint formats and API fields with the teammate who consumes them. Keep virtual environments, local databases, credentials and `node_modules` out of Git.
 
-## Limitations and next experiments
+## 🔭 Limitations and next experiments
 
 EcoTwin uses synthetic routes, uniform wind and a simplified mixing layer. The concentration grid estimates excess CO₂ above background. It cannot establish health risk or predict street-level exposure in a real city.
 
 The next experiment should integrate emissions over the entire ten-second decision interval, account for unfinished trips and repeat training with independent seeds. Larger grids could then test whether coordinated local agents scale better than the current centralized policy.
 
-## Documentation
+## 📚 Documentation
 
 - [Windows setup and troubleshooting](WINDOWS.md)
 - [Team execution guide](EcoTwin_Windows_Guide.pdf)
@@ -234,3 +254,15 @@ The next experiment should integrate emissions over the entire ten-second decisi
 - [Test report](docs/TESTING_REPORT.md)
 - [Project report](deliverables/EcoTwin_Report.pdf)
 - [Review presentation](deliverables/EcoTwin_Review.pptx)
+
+---
+
+<div align="center">
+
+### 🌿 EcoTwin — Simulate. Compare. Learn. Improve.
+
+**Built for reproducible experiments in smarter, cleaner urban mobility.**
+
+⭐ If this repository helps your research, consider starring it!
+
+</div>
