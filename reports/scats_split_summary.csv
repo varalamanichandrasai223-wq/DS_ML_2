@@ -1,0 +1,5 @@
+split,days,detector_day_rows,observations,valid_observations,invalid_observations,absent_detector_days,storage_bytes
+holdout,6,256668,24640128,24560203,79925,0,25294308
+test,5,213890,20533440,20470876,62564,0,20755229
+train,20,855560,82133760,82064765,68995,0,82366773
+validation,5,213890,20533440,20502414,31026,0,20660279

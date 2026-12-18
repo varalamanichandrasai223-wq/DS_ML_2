@@ -1,0 +1,66 @@
+INFO:     Started server process [149]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:42307 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56518 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56522 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56522 - "GET /assets/index-CBR37AsC.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56524 - "GET /assets/index-CezTOxzN.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56534 - "WebSocket /api/v1/ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:56522 - "GET /api/v1/results HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56524 - "GET /api/v1/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56524 - "POST /api/v1/start HTTP/1.1" 200 OK
+ Retrying in 1 seconds
+INFO:     127.0.0.1:56524 - "POST /api/v1/control/5f6034dcc4d74f79aac240eb58df9c1b/pause HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56524 - "POST /api/v1/control/5f6034dcc4d74f79aac240eb58df9c1b/resume HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36500 - "GET /api/v1/history HTTP/1.1" 200 OK
+fixed CO₂ emitted
+9.62 kg
+Current wait¹
+2.19 s
+Peak excess CO₂
+34.43 mg/m³
+Completed trips
+50 vehicles
+INFO:     127.0.0.1:36500 - "POST /api/v1/start HTTP/1.1" 200 OK
+ Retrying in 1 seconds
+INFO:     127.0.0.1:36500 - "POST /api/v1/control/e08eb3d75f3042ed8cabe8551b641625/pause HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36500 - "POST /api/v1/control/e08eb3d75f3042ed8cabe8551b641625/resume HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48536 - "GET /api/v1/history HTTP/1.1" 200 OK
+ppo CO₂ emitted
+9.55 kg
+Current wait¹
+1.42 s
+Peak excess CO₂
+35.26 mg/m³
+Completed trips
+44 vehicles
+INFO:     127.0.0.1:48536 - "POST /api/v1/start HTTP/1.1" 200 OK
+ Retrying in 1 seconds
+INFO:     127.0.0.1:48536 - "POST /api/v1/control/b903033dfbc64b1290d1917de3e625f9/pause HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48536 - "POST /api/v1/control/b903033dfbc64b1290d1917de3e625f9/resume HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43136 - "GET /api/v1/history HTTP/1.1" 200 OK
+dqn CO₂ emitted
+10.03 kg
+Current wait¹
+0.69 s
+Peak excess CO₂
+44.25 mg/m³
+Completed trips
+47 vehicles
+Benchmarks Matched scenarios
+
+Five seeds per condition · 300 seconds each · mean values. Compare comp
+Training PPO · return per episode-113.93 – -26.82 · 250 samples
+
+Latest episode 250 · learning rate
+History Local runs
+Export JSON
+
+Double DQN · 100s · Complete · 10.03 kg · seed 92001 Use settings
+
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [149]
