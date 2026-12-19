@@ -1,0 +1,1942 @@
+{
+    "target_sites": 4,
+    "sites_with_candidate_files": 4,
+    "total_extracted_files": 316,
+    "total_extracted_bytes": 137834555,
+    "detector_mapping_verified": false,
+    "configuration_content_verified": false,
+    "sites": [
+        {
+            "site_id": 2301,
+            "archive": "scats_2250_2499.zip",
+            "matched_files": 1,
+            "files": [
+                {
+                    "archive_member": "2250-2499/2301.pdf",
+                    "output": "datasets\\metadata\\configurations\\selected\\2301\\001_2301.pdf",
+                    "size_bytes": 42143807,
+                    "sha256": "32c5762bd3ccbe1aabc2759213e2f51f37b0725759b818fdb92d5662ffbc65cf"
+                }
+            ],
+            "status": "candidate_files_extracted",
+            "content_verified": false
+        },
+        {
+            "site_id": 2302,
+            "archive": "scats_2250_2499.zip",
+            "matched_files": 1,
+            "files": [
+                {
+                    "archive_member": "2250-2499/2302.pdf",
+                    "output": "datasets\\metadata\\configurations\\selected\\2302\\001_2302.pdf",
+                    "size_bytes": 60193328,
+                    "sha256": "4e11406d12e6753fecd90899aa1402d19f2c16797744d9472bdc39f70978a0b6"
+                }
+            ],
+            "status": "candidate_files_extracted",
+            "content_verified": false
+        },
+        {
+            "site_id": 2303,
+            "archive": "scats_2250_2499.zip",
+            "matched_files": 1,
+            "files": [
+                {
+                    "archive_member": "2250-2499/2303.pdf",
+                    "output": "datasets\\metadata\\configurations\\selected\\2303\\001_2303.pdf",
+                    "size_bytes": 33195169,
+                    "sha256": "5e5a693875b13f41efc941fb713b77b2bfe5f38e5f2f8166f72c835e46d871aa"
+                }
+            ],
+            "status": "candidate_files_extracted",
+            "content_verified": false
+        },
+        {
+            "site_id": 4832,
+            "archive": "scats_4750_4999.zip",
+            "matched_files": 313,
+            "files": [
+                {
+                    "archive_member": "4750-4999/4832.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\001_4832.htm",
+                    "size_bytes": 12641,
+                    "sha256": "532ba12d456eca08678d8bc91ce6ef2dc1fecb2f4a71c368bd8cc490badce99f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/filelist.xml",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\002_filelist.xml",
+                    "size_bytes": 10052,
+                    "sha256": "1f78331d74a20c33c373d7cb0e0c7baca4a26c36ac84bfcee5dbc487803e9b43"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image001.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\003_image001.png",
+                    "size_bytes": 4579,
+                    "sha256": "2f66a21ead387581b5906c9602f94ea1859a65c90cd89e3381aee81fdb110487"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image002.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\004_image002.png",
+                    "size_bytes": 11485,
+                    "sha256": "b0ee542bb2e7b77df53f0afe857071b8149e55a9c93baea220d4f9f75c2c7173"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image003.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\005_image003.gif",
+                    "size_bytes": 2097,
+                    "sha256": "addf2ec214a75f275b92d947f2c97a202e187db346410dd2b6f11209b5d4fe6f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image004.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\006_image004.png",
+                    "size_bytes": 2224,
+                    "sha256": "df869fcdda270f91ba07ddd88a31d1a2a181c68b75f195efa6717c3b9e75f2e6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image005.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\007_image005.png",
+                    "size_bytes": 8805,
+                    "sha256": "24c35b80f7d1963d0da31af37342934f6764a26623a76407595b377a7ca8a369"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image006.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\008_image006.gif",
+                    "size_bytes": 1833,
+                    "sha256": "e8c37fc1ad94271e718b6da2419d96b18857d9f10a1faf2295050605612757f2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image007.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\009_image007.png",
+                    "size_bytes": 416,
+                    "sha256": "296118b2add920cf143b8286bf67cadd62b8f074a1017e4a975562dc3aabd11d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image008.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\010_image008.png",
+                    "size_bytes": 356,
+                    "sha256": "55e5aebbd1ed6a2a27213b27cb0c969fac92d79a862e89a77c05d59a2528731b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image009.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\011_image009.png",
+                    "size_bytes": 766,
+                    "sha256": "20ed844f1e87de9ba6f9ff688781e347fc58f7512285ec6c7a6ef8d3ddc4f667"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image010.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\012_image010.png",
+                    "size_bytes": 407,
+                    "sha256": "67f36ff3f2ff18ef9b6bd44ce9c86b051034365a0d34991a3a81f9edd3fc7dd5"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image011.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\013_image011.png",
+                    "size_bytes": 344,
+                    "sha256": "bd722b69c6257b18a712bd006a08726289d7b8411b8be0de2d5cb44ab7ab354c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image012.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\014_image012.png",
+                    "size_bytes": 263,
+                    "sha256": "15e2ce2ccba069a34651e7063b92d2a6f859c7913673e2d50786ec66e9e5bf2f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image013.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\015_image013.png",
+                    "size_bytes": 510,
+                    "sha256": "7b2c2d394af99d4e954569006e25e4b3ee103cb47aa078b867956fc3948debd1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image014.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\016_image014.png",
+                    "size_bytes": 949,
+                    "sha256": "17876451417cdac230e76a13baa2fefa70d84679a4fd599c38de7007d237d031"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image015.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\017_image015.png",
+                    "size_bytes": 423,
+                    "sha256": "c098f7da18b3475066740516740068e70f324397781b30c6e5dc4c2904636c18"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image016.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\018_image016.png",
+                    "size_bytes": 299,
+                    "sha256": "5b88218231ed3246e3f80b3fcf199c4f01490205d7b56f8a899022e2500798e2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image017.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\019_image017.png",
+                    "size_bytes": 745,
+                    "sha256": "3458a300636cec2382d303aab93ef9de5d7ab4e31f768bcf55ce261d600e7c94"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image018.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\020_image018.png",
+                    "size_bytes": 376,
+                    "sha256": "740af8be7b5f97b4b89570b6682a5be0f1fce9172c6dbfc550ce86b6f31963c6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image019.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\021_image019.png",
+                    "size_bytes": 892,
+                    "sha256": "21d19ff30f4ebf1bef5128b0211c912955089538caac3bb7bca33b31e54d8e44"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image020.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\022_image020.png",
+                    "size_bytes": 717,
+                    "sha256": "c39bbc535bc4c6f13266762973e4062f56fa3db8531dd8672250763497166b12"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image021.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\023_image021.png",
+                    "size_bytes": 736,
+                    "sha256": "5eaa64b341041d43288253c40dde3222ee6ade2f27fb25bfa9817f10b91affd4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image022.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\024_image022.png",
+                    "size_bytes": 671,
+                    "sha256": "a814096b47c7c809e55cfe36f6eafa01b8207ee7b25eb2337fc8d3609c981a1b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image023.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\025_image023.png",
+                    "size_bytes": 763,
+                    "sha256": "f063ebf83d15dcd11973442d9a84b8ea2a954a704f5641ed483ef47805326640"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image024.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\026_image024.png",
+                    "size_bytes": 709,
+                    "sha256": "6b20c9aed6f506bf38f8ffd54441ef324a2fdce23dcd842a1105d8f9fcf99c37"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image025.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\027_image025.png",
+                    "size_bytes": 1649,
+                    "sha256": "8bbec522360366da16fce355fa5bc6a81873235538b497546abfb002db45316f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image026.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\028_image026.png",
+                    "size_bytes": 1331,
+                    "sha256": "701e9a09e4e534be0c3195b6f69c01742f514f1ebe9122725050683c14dfdc4c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image027.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\029_image027.png",
+                    "size_bytes": 745,
+                    "sha256": "748daf01a5735f813e87da08d77f265283648a3ec9ccb54a86df6baa57d64790"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image028.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\030_image028.png",
+                    "size_bytes": 639,
+                    "sha256": "8b11ff175a6d0e3e84bd0bbeaf02134cbb716056c6e3be485724b9587b233ac9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image029.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\031_image029.png",
+                    "size_bytes": 610,
+                    "sha256": "762ef4b0b713126d739431492325cee8ae884974c9938a524c3d44a058787368"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image030.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\032_image030.png",
+                    "size_bytes": 298,
+                    "sha256": "079cecf98fb4f290ebfecc133c6275492c90d0ee21028ab0b0d664b4584fa5ca"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image031.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\033_image031.png",
+                    "size_bytes": 361,
+                    "sha256": "a9fa13bca588d0be1a9a7f6529859f281df91439321cc38e31c768eb03cea0b0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image032.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\034_image032.png",
+                    "size_bytes": 7317,
+                    "sha256": "f8e02983dffa1072ae4db2ae5cb68981030834e3ae1a6e7ffe787d6ca581e22f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image033.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\035_image033.png",
+                    "size_bytes": 2012,
+                    "sha256": "0f6bff482d084db8a78492c56b989bb9c88aa25b85101511b24baf5a9e27f4c2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image034.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\036_image034.png",
+                    "size_bytes": 219,
+                    "sha256": "79b0011a9ffcbb58040efe537ceed1aeebea3cea7da10fb71ef10108ad22ad67"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image035.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\037_image035.png",
+                    "size_bytes": 220,
+                    "sha256": "74bf12c6b082ad4c67f660acf9094fa78f7279b7ddc6960a8283c38b6b25dca0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image036.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\038_image036.png",
+                    "size_bytes": 265,
+                    "sha256": "64888a5e193b74855582e0a2a364490a4c2c09f609cec78f95a4e7b67bd43383"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image037.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\039_image037.gif",
+                    "size_bytes": 6419,
+                    "sha256": "724bd3b63366478e6da4d561f809f5c8b009d0c4f05941079cbdd449e2418698"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image038.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\040_image038.gif",
+                    "size_bytes": 73,
+                    "sha256": "ef264b59a4109cc2d4235da7a58dbc2c1364ccbb6d6dbfaabb5d7c770057c02f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image039.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\041_image039.gif",
+                    "size_bytes": 73,
+                    "sha256": "f0e8cb7d76f3727bdc7ceb68af62b0c599f593277b1bdc553c8fc8befbabaecd"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image040.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\042_image040.gif",
+                    "size_bytes": 73,
+                    "sha256": "f1590bc6266b429064e9f617e002c7c1b38405ba8992993ef0fe04cbfece7e45"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image041.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\043_image041.gif",
+                    "size_bytes": 73,
+                    "sha256": "722b2afd553a80b43f4d4ffc7e7c3c01681aae20bd5c8739e5dc11f35935db59"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image042.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\044_image042.png",
+                    "size_bytes": 780,
+                    "sha256": "4a3c0e4ef98d1c2dc771765c84a290d11d6ded4e42137b7c945c87aed1568e92"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image043.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\045_image043.png",
+                    "size_bytes": 1159,
+                    "sha256": "b47f97b11a0e6efe44c0bec0bbd34efab32728f879be041f0b54fd288e1ff386"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image044.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\046_image044.png",
+                    "size_bytes": 1037,
+                    "sha256": "9fde8ff1e341ed727289f82b971ad0cd03ac64c423ea6152b9404342fe9a0502"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image045.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\047_image045.png",
+                    "size_bytes": 223,
+                    "sha256": "ea4221f08e62fd4650ccd779ab84e0b3ec4308fd2b973bc9f802cc70e7ac0edc"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image046.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\048_image046.png",
+                    "size_bytes": 1492,
+                    "sha256": "9ed9f3b1fecebb124c782acbd149af85987bf38a07172e5ac4315d5f4bbf5ad8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image047.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\049_image047.png",
+                    "size_bytes": 1696,
+                    "sha256": "864c7ab38b20d31f762066b7281ecf3b01d08dba821ad1bc855218794a091c35"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image048.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\050_image048.png",
+                    "size_bytes": 208,
+                    "sha256": "f34ca0e32bbe157d48753c19e6e27c7820bfd39712f2b079e254e5f063b6dc47"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image049.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\051_image049.png",
+                    "size_bytes": 202,
+                    "sha256": "7a13cd992507cbb02ac3f3debac0d2e34692acbba76e8b23ad29deb90fdba9de"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image050.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\052_image050.png",
+                    "size_bytes": 689,
+                    "sha256": "a221ba2c12a0357c90185de1b6249543d1985da526582753244f557ca844478e"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image051.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\053_image051.png",
+                    "size_bytes": 207,
+                    "sha256": "798046697fc79e7a11d3420c31ec723482dae55a4df4874dcf4c726f13b27017"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image052.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\054_image052.png",
+                    "size_bytes": 206,
+                    "sha256": "5d0a0628f7d57af011a87979cee7b38e9ec75c103e82e91445cea83dce1d86d1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image053.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\055_image053.png",
+                    "size_bytes": 487,
+                    "sha256": "069162e4b8dd48f4fb63857438e715840f0e3882a9b3fbfbfe2f50e9e9e2d301"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image054.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\056_image054.png",
+                    "size_bytes": 209,
+                    "sha256": "d800a7c4eaacbd5104f9ea92c7b4ecc99de7be81550b9a96c0a90f2fe8de0651"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image055.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\057_image055.png",
+                    "size_bytes": 232,
+                    "sha256": "4db37f95dc9b7ddb7a17b10b34a582ebec1cc44eb029d2593f777110f2a6bb02"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image056.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\058_image056.png",
+                    "size_bytes": 242,
+                    "sha256": "70571e19be9a07c5059c3a36157b36972397ce541d5de5a653fb4363ebe1b827"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image057.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\059_image057.png",
+                    "size_bytes": 546,
+                    "sha256": "25cd579768623a2cace2cd2239686313d1ecb0472fe492c4c7dd252fbae887a8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image058.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\060_image058.png",
+                    "size_bytes": 270,
+                    "sha256": "7f3271568cf4d212ac1ff0b89ca67d8ee35176a7865f8fc68f6b23f5c82d5d44"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image059.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\061_image059.png",
+                    "size_bytes": 267,
+                    "sha256": "9617fa92f3b713dd7dd2433aa1f0306b501ae9753eda005a9b5af8a904dad871"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image060.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\062_image060.png",
+                    "size_bytes": 282,
+                    "sha256": "c0235dd7dc18bbc9437b135fb9af30d90f60b55f0d7c9438b988b4d8c4ea8fe8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image061.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\063_image061.png",
+                    "size_bytes": 274,
+                    "sha256": "f48733c3259a7e486b00181c564ce1330fb2e3ee1c745c315eed1e8432c28b14"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image062.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\064_image062.png",
+                    "size_bytes": 272,
+                    "sha256": "ee4bbfd5845029ce79af240d34bd2e5c803e760e38d2b19ceba50b6b05280d45"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image063.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\065_image063.png",
+                    "size_bytes": 297,
+                    "sha256": "86548ddb6b424978e16b832001e069826a91f9132dc5a1ab9d8279cb5a570cc6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image064.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\066_image064.png",
+                    "size_bytes": 279,
+                    "sha256": "a571ad5e10e690c444ba29e05c185b417e8b826abcf97b72b627e980105ca075"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image065.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\067_image065.png",
+                    "size_bytes": 278,
+                    "sha256": "bf581e4a2fb3fe69813f5c350acb769fd08ad3c5a7388fb984011e61a74564fe"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image066.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\068_image066.png",
+                    "size_bytes": 806,
+                    "sha256": "6aff009067f17fdb5a1b88e5b6a8fecf4accb5c9a3521a9f903592d9c5d061bc"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image067.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\069_image067.png",
+                    "size_bytes": 1131,
+                    "sha256": "3bf46b144a5c707e462fdd57f77fd81c8bf102ecc49b3a4887a25e397e7aa40c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image068.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\070_image068.png",
+                    "size_bytes": 615,
+                    "sha256": "63a1f7dcb8c41cad7995f4c318df9a522e0968b6d9036959af892ea16604db97"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image069.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\071_image069.png",
+                    "size_bytes": 208,
+                    "sha256": "65b55cd8357085d0d70b819bf94be0393f4b6020c77458595f02cfde7e3283bb"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image070.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\072_image070.png",
+                    "size_bytes": 228,
+                    "sha256": "8350602d68baca323e91049b53cede3a571cf349a42537993be51080133f7928"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image071.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\073_image071.png",
+                    "size_bytes": 211,
+                    "sha256": "bffdf3617e05cf2db49e447b3ca3c991ba8527419b035817720f486d7ec43221"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image072.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\074_image072.png",
+                    "size_bytes": 1060,
+                    "sha256": "2e9b11d8b14b00d79947d8cc9a741a8d229d3da33ade5a38166bcc66cf717f21"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image073.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\075_image073.png",
+                    "size_bytes": 1312,
+                    "sha256": "b1e410a07eed2a889355c5bc1e1222ac13150e4d756d98294bde7623d5471eb9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image074.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\076_image074.png",
+                    "size_bytes": 956,
+                    "sha256": "f05dd6c22832cb3aabbcf619cbee30a76325c50e22f3d27f74412d0a58b249c3"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image075.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\077_image075.png",
+                    "size_bytes": 401,
+                    "sha256": "be427ff64aebd0a7bbfa1ee6735531d6631d00ce8c1dcbc8a543935ce0e81c11"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image076.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\078_image076.png",
+                    "size_bytes": 178,
+                    "sha256": "8424c930bd1952fc61dbd2cd071a4061420b11bab6eb70090f76071b3d43842f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image077.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\079_image077.png",
+                    "size_bytes": 243,
+                    "sha256": "a973332804b106f781ae7473f5d68ef4fac770534a68eab9137bb57bd5395dca"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image078.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\080_image078.png",
+                    "size_bytes": 271,
+                    "sha256": "8035d130a81b7609a241d94a10bb0042ca0f0069d640e5173cc811b5940edc12"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image079.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\081_image079.png",
+                    "size_bytes": 445,
+                    "sha256": "28a29943ec3e354ed5d493ba7114d2564ccd5a152482786a71c74293693620ab"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image080.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\082_image080.png",
+                    "size_bytes": 523,
+                    "sha256": "fe4f4ab456f6adde87bc879253b4be4ac6386de38cd3a9a5300bd53a38e21e4c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image081.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\083_image081.png",
+                    "size_bytes": 327,
+                    "sha256": "c11d9a3ca248a0b7578ea26bf493abc06a81b3665e5ca2302f7af78746bb7c63"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image082.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\084_image082.png",
+                    "size_bytes": 334,
+                    "sha256": "7f61519aab2a84dc0391b0b0470b72421396857bdee208a166fac08d1d100b49"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image083.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\085_image083.png",
+                    "size_bytes": 652,
+                    "sha256": "a89080be0d2b548759b61098adfecc9deee8e4ced3eaeed4d644df633a989cae"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image084.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\086_image084.png",
+                    "size_bytes": 703,
+                    "sha256": "cf78ab1912cc27e3f031074ddc435d30cf9557741b6b0650f98a09d546ac1a9d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image085.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\087_image085.png",
+                    "size_bytes": 727,
+                    "sha256": "040d7a08ce1e590c2bc9b18de9391602f9405b66ede60095cb365e21169e52b4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image086.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\088_image086.png",
+                    "size_bytes": 443,
+                    "sha256": "516698ecf9f51abcc0d6374540606f8ab8bc0088c8b3adde4df03b85c368f604"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image087.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\089_image087.png",
+                    "size_bytes": 437,
+                    "sha256": "1923aaf351752f95ee1e424e9dea71f871d2956618370dc3d89ba02331e80a68"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image088.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\090_image088.png",
+                    "size_bytes": 783,
+                    "sha256": "7e8ef8ecbcf832f77d3b30fa75ed95da8b44ac8ac9a5982eeec66b990202a0ff"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image089.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\091_image089.png",
+                    "size_bytes": 178,
+                    "sha256": "45b8f707f4dd7be8b609c021f191e99a00d6430f0060d7237cd8b620975a1282"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image090.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\092_image090.png",
+                    "size_bytes": 178,
+                    "sha256": "92737116e42694e375bee520c5d9660b7c7033280eeae5ffdb3780dda2894382"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image091.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\093_image091.png",
+                    "size_bytes": 199,
+                    "sha256": "b955152bd183b1ee82b086f76e06493fccdad4b65b3a71e8ad776277ced68750"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image092.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\094_image092.png",
+                    "size_bytes": 225,
+                    "sha256": "3b8fc354b36a5d3d5cbec5be9d17319a4c34a6b3b2df7309a14deaeaeb89ef1a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image093.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\095_image093.png",
+                    "size_bytes": 218,
+                    "sha256": "2207d0f3155188ce5c2b89a796fe93aacf497c39d96829a1a6faeafa554ee4dd"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image094.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\096_image094.png",
+                    "size_bytes": 202,
+                    "sha256": "cf70281d94393ad0d2560ef3b44f2882f00a136b04b1e0e304a4f5caf69e7abf"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image095.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\097_image095.png",
+                    "size_bytes": 197,
+                    "sha256": "11fa10c7b6f036181e5e9a85dffa2530e90aa7d44e81a9eafb668afa1b7d13a6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image096.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\098_image096.png",
+                    "size_bytes": 364,
+                    "sha256": "e12e5eab4d135ce057520822bf603c86356608c5d39d57b2a30761a39635db5c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image097.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\099_image097.png",
+                    "size_bytes": 207,
+                    "sha256": "9091640576e164a5b7cda005562908163579fb1a0c9d2850a309f5a216df292d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image098.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\100_image098.png",
+                    "size_bytes": 208,
+                    "sha256": "6b0bfab0ddb2c3f04269e98acc91e457c6a2358d98f36ec22203509f7cc2927c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image099.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\101_image099.png",
+                    "size_bytes": 205,
+                    "sha256": "17d29d21ab87e773b975aa31dc13d7d92cb110a735737332a4be86bcf848ebe1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image100.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\102_image100.png",
+                    "size_bytes": 178,
+                    "sha256": "d3e1f15481d7f071d21344739877b9b541f28d39b77578547858231f20d10c54"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image101.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\103_image101.png",
+                    "size_bytes": 208,
+                    "sha256": "4ca25f3a4c1e86f5c30f8b796d5f6d31096c7231b5aacfee71ceaaa1b8326d90"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image102.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\104_image102.png",
+                    "size_bytes": 197,
+                    "sha256": "79afbe63072fc3cf9ea70eb18fb0f8562481264d8481036fba104096c481ce6f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image103.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\105_image103.png",
+                    "size_bytes": 199,
+                    "sha256": "83d6240ad9a97383e8124ebc94088a9731b721fbc8d70ac4e06fa17d6706a24a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image104.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\106_image104.png",
+                    "size_bytes": 438,
+                    "sha256": "51dee7829bc1e7b6836583418a054975ba8731d47de7c529d03a12408b3745db"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image105.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\107_image105.png",
+                    "size_bytes": 379,
+                    "sha256": "95b12a0293c730b6bf6ce94084389e9f38aed8b6b9418c7f0666881ebe22051c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image106.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\108_image106.png",
+                    "size_bytes": 369,
+                    "sha256": "d997b99641b911e232495fa9cfee37d747d503ec59a8ba85b0d2609da3320214"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image107.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\109_image107.png",
+                    "size_bytes": 364,
+                    "sha256": "e05f449ea113dd7d65dd0d53616b52b1af2258c8d377695411e2c4690e8ebaa7"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image108.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\110_image108.png",
+                    "size_bytes": 289,
+                    "sha256": "a66cec170bf18d929cd64658a6ee4707867f3cb971b510e9fe6d4f78a44f85ae"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image109.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\111_image109.png",
+                    "size_bytes": 266,
+                    "sha256": "b3b75d04b88ace5a1dc60af7d8aa9a3e7597486d5758305151aa9b3e68a945ed"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image110.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\112_image110.png",
+                    "size_bytes": 626,
+                    "sha256": "76ce89af2e2cbefe355c1bd36d894817c66ffdcde06e88dabb6bc453777d74de"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image111.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\113_image111.png",
+                    "size_bytes": 178,
+                    "sha256": "9df935143fc887a8b5abd020ccbd08e2c89c3ade183ad61c40138b7eced8dd9b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image112.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\114_image112.png",
+                    "size_bytes": 478,
+                    "sha256": "6a2ae27e794b137a80098f411f887633fa8d735b961d57ddfd87fdb1a0ea07d7"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image113.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\115_image113.png",
+                    "size_bytes": 187,
+                    "sha256": "f17bf9491d2ff1e9a796abdc9a0ec755d002f4ff345153d3354fbd5d97104ab4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image114.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\116_image114.png",
+                    "size_bytes": 186,
+                    "sha256": "e264f4b40282095754a4de31cf70f55570fdc93126038e36d2cf6ce4f5a9f435"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image115.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\117_image115.png",
+                    "size_bytes": 196,
+                    "sha256": "75fc0833df5a32e1dbdf4fd057881991f179c31143ffd89b246cbd5262711f28"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image116.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\118_image116.png",
+                    "size_bytes": 417,
+                    "sha256": "bc815d78ef7e0c5e0ab86b6120623e909450e0e34201edfff60b994a9953de21"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image117.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\119_image117.png",
+                    "size_bytes": 832,
+                    "sha256": "830211dda10fe14b51257526afebca5740983724f1199939f623050ad65fbc37"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image118.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\120_image118.png",
+                    "size_bytes": 176,
+                    "sha256": "0c6f6de07a2c3fe1367ea20a755d6a658c7e2846dcce2a9c9be965f5dead3a47"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image119.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\121_image119.png",
+                    "size_bytes": 177,
+                    "sha256": "8ed2ae5e408e6f1144e10e3b40f030727d2f01068149a805b2326d59e91b0392"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image120.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\122_image120.png",
+                    "size_bytes": 177,
+                    "sha256": "08bf8bb96ff16c51ac03afeda8452c03a3755e76f901016c678aa8c85f259c33"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image121.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\123_image121.png",
+                    "size_bytes": 474,
+                    "sha256": "1c91cccf3d7ebba7b066fe7c254916d793f5dcd87f6895dae63b9aed5de9ffb1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image122.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\124_image122.png",
+                    "size_bytes": 643,
+                    "sha256": "035cc0e29742e7e7b290b618ec0848c4d0913f190039f31153912b4e2fa6800d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image123.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\125_image123.png",
+                    "size_bytes": 673,
+                    "sha256": "abad2707e08866201b75dd804b7a069534e84410a82e62c4e8bf6495256f4c86"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image124.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\126_image124.png",
+                    "size_bytes": 348,
+                    "sha256": "da5edd02c5a7be9c66642c5f39949482ccc0d07a5b10038e1b52f744c66717c8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image125.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\127_image125.png",
+                    "size_bytes": 289,
+                    "sha256": "bd1e54de4c9979ae31c0b3985181fdc261661c508c46e0e7e282048bef0f073b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image126.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\128_image126.png",
+                    "size_bytes": 708,
+                    "sha256": "4ba72f1d823cae55fb3ce87ca37a528e33c7bb431fa9692731faacdea7910e21"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image127.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\129_image127.png",
+                    "size_bytes": 284,
+                    "sha256": "5bfc463d57bbaf87328b422b829663612ef3dbb8f87a48ea4ace5cf927b48602"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image128.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\130_image128.png",
+                    "size_bytes": 836,
+                    "sha256": "dca7e8cee4d668a5c6c6188471cd261a515ff34352771d5c206d739ca574c8d6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image129.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\131_image129.png",
+                    "size_bytes": 226,
+                    "sha256": "1c319db945712ad66d164d0fee1c99cf07ffc0ad67068ebe8756d9dc23e492be"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image130.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\132_image130.png",
+                    "size_bytes": 817,
+                    "sha256": "331298ab58b6a1763d999373c5905a6b300104b1e0eccf98774a7d9e780aa384"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image131.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\133_image131.png",
+                    "size_bytes": 745,
+                    "sha256": "09971a4f98741f5f17183dba85ae7d45230650da4328e06097b50c7d9c65d670"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image132.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\134_image132.png",
+                    "size_bytes": 305,
+                    "sha256": "56e6ef482d00605eb89761413c763e85c2758cb50db84c86b3e87987c39c61f7"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image133.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\135_image133.png",
+                    "size_bytes": 631,
+                    "sha256": "980067d6834dc6001b20f4b4408ad3c73a476e5bd5ecb14678e7999072e3802f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image134.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\136_image134.png",
+                    "size_bytes": 554,
+                    "sha256": "93fa4a875d5cc6049e4acb938e083c4822051c7cf9da11d48db897687a7c9cf8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image135.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\137_image135.png",
+                    "size_bytes": 545,
+                    "sha256": "7859ddf8dc0e70f34f7508668f09d618db73d8392fa4502f2e93569c9edb1c87"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image136.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\138_image136.png",
+                    "size_bytes": 292,
+                    "sha256": "5cdfb04bc61cf4ce5c5ebc056a16c7c1c90964a1cf2713db30dacdbe95aedcaa"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image137.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\139_image137.png",
+                    "size_bytes": 178,
+                    "sha256": "2e479773531783e47f7dbd6e31b2473f798fe4883b9b5fb4ce12ac116b74ffa5"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image138.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\140_image138.png",
+                    "size_bytes": 162,
+                    "sha256": "569f4c2122b36bd1bac95b0ea384e77b6215aaffa8004c10c5ef91fe8528ba59"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image139.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\141_image139.png",
+                    "size_bytes": 315,
+                    "sha256": "e68fdeef8c9c0abdb256cea22d297a80150ba435a85f53179d1ddbb67b75d3fb"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image140.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\142_image140.png",
+                    "size_bytes": 518,
+                    "sha256": "8e2e51ef964cd06d9803192c15627bb6d48fc6f6a68565b7a1eeff7d5d43bc6c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image141.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\143_image141.png",
+                    "size_bytes": 243,
+                    "sha256": "3df842652ba7ea6f636fdd9e35db46bd3efe80895bdfdd31ee8372a485fe322d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image142.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\144_image142.png",
+                    "size_bytes": 464,
+                    "sha256": "334335f102202e099f663e875d13ad458f042ac2a5412e4466446556c0b52901"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image143.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\145_image143.png",
+                    "size_bytes": 288,
+                    "sha256": "e9122da299470aa13a9f08c39aeecca817b1c3a87321346bdad20c38406b276d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image144.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\146_image144.png",
+                    "size_bytes": 186,
+                    "sha256": "f70ae0c66044cc6eeb91104a13dcca8a0450b2b8dfeca55807f69f870f0c2f54"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image145.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\147_image145.png",
+                    "size_bytes": 365,
+                    "sha256": "cc82cab33c5d7304244169b8a318bcff308249d9104612131ff1d4e7e3610fad"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image146.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\148_image146.png",
+                    "size_bytes": 330,
+                    "sha256": "12a996b89257eafb50544ce8743a3ea5b97db2b0625e6086cec145a93eb63096"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image147.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\149_image147.png",
+                    "size_bytes": 213,
+                    "sha256": "0e6f18abb331670316be4b8c899bb8850363de287f24a61b33f6d7a373d93a96"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image148.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\150_image148.png",
+                    "size_bytes": 206,
+                    "sha256": "6fb464c578f6e6cc864ebe2e06c151b90b12fc97f5732b476a264d88910f80ef"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image149.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\151_image149.png",
+                    "size_bytes": 241,
+                    "sha256": "580ba369e9c5559c02549c5a102a837d642774586d1629d8c425b5e2d3fef535"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image150.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\152_image150.png",
+                    "size_bytes": 249,
+                    "sha256": "d1f0df0171b30f331898e8b82d1c52249fd0a9b4e2c1fa76e05739e7a362568c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image151.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\153_image151.png",
+                    "size_bytes": 249,
+                    "sha256": "90cbd50706d3fb074ef6bec64663aa2d5ab22745c588473c67bf533bf31cce58"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image152.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\154_image152.png",
+                    "size_bytes": 280,
+                    "sha256": "d56d3abee26b08f41b7da5a297dce01994ff669922158c857754d56bbb9da97c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image153.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\155_image153.png",
+                    "size_bytes": 291,
+                    "sha256": "0696c390709ea52545038e7b0d3d48b0f3c72fcbdd44b5ccf0056fcc8d510f4a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image154.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\156_image154.png",
+                    "size_bytes": 242,
+                    "sha256": "b59f10bbd30e6d580d503f32951e37db537c3e8f511e80a8e450a50e395a47e2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image155.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\157_image155.png",
+                    "size_bytes": 240,
+                    "sha256": "53e354e6797d6030500ad9c24444ec3677920a7c75d0c6ce61783809b74d9083"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image156.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\158_image156.png",
+                    "size_bytes": 308,
+                    "sha256": "407b54e11cf70008ad2c1601d518845b92aca7f44fea3b52fdf7631c8fa2a8a0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image157.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\159_image157.png",
+                    "size_bytes": 431,
+                    "sha256": "d3d99fa554dbc52ab1a8208d749a2af6d08eae399ae24ef0ad8f356a34ca3629"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image158.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\160_image158.png",
+                    "size_bytes": 623,
+                    "sha256": "40df4bb3e184c577558e5d33c713ea59cd91be5b3ef82ee7add612f74c3c5f80"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image159.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\161_image159.png",
+                    "size_bytes": 629,
+                    "sha256": "97f8ec6b0b96c015cd688eeccf4a91a38d35c4cc847535672f77e81909808e03"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image160.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\162_image160.png",
+                    "size_bytes": 631,
+                    "sha256": "de615853993e7876b7eacc09f3ef9d331c3572eb7c348a1f6051d381b3a5930b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image161.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\163_image161.png",
+                    "size_bytes": 189,
+                    "sha256": "854534a336e92f5dc27919a71c1962ca935efe1b5f9ec4820f01cd94afc649d1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image162.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\164_image162.png",
+                    "size_bytes": 189,
+                    "sha256": "e96cb84020984e08b19a9898fd8b126fa4a2234387f5752bc7abb1f28e3687da"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image163.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\165_image163.png",
+                    "size_bytes": 374,
+                    "sha256": "000bf0b12338c2bc813fe832c2bfe0b0046ba18947fd6bf5d4ba868456f7b501"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image164.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\166_image164.png",
+                    "size_bytes": 325,
+                    "sha256": "302089fa018d11d988f0e0f352dcfbdf4f31a260d879d1a10ea494071aba154f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image165.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\167_image165.png",
+                    "size_bytes": 228,
+                    "sha256": "6695fd7c8aff667e0ad390fb552723d6fd1b3256828fe94fcffd436f112d6b4c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image166.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\168_image166.png",
+                    "size_bytes": 237,
+                    "sha256": "74f1535bb5a7c34d2947f6421cbdf534c8baf582754198cc1b0a5649db2097c7"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image167.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\169_image167.png",
+                    "size_bytes": 242,
+                    "sha256": "227f2b1253377d1fc9d5a357f51a36e506f790ff7525bbf323fecfad6295d172"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image168.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\170_image168.png",
+                    "size_bytes": 214,
+                    "sha256": "1d41c5878e144321635b8624c24e28811fbc42e46e6b213b63063843a5ec539e"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image169.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\171_image169.png",
+                    "size_bytes": 222,
+                    "sha256": "3c0f1293e59eac7ff92946e43f8613a1c3d8feeb3975c6b01f0256baf9b62103"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image170.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\172_image170.png",
+                    "size_bytes": 240,
+                    "sha256": "961dc1c0bca9b8a75a5e04dc6ef003f4b91dee8720284f1912867cc916c1207a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image171.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\173_image171.png",
+                    "size_bytes": 530,
+                    "sha256": "85fba79e8f3413b3132b03264104fe272f1177c89df6360385c374200f7cc361"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image172.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\174_image172.png",
+                    "size_bytes": 640,
+                    "sha256": "0c699f0a79b348b25920bbaf8d492aa6282f55fdb9d0cb2f823e551d2c95fd95"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image173.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\175_image173.png",
+                    "size_bytes": 217,
+                    "sha256": "b926b0add0b160bd4bb9cac89b238b84f18b8cd3d4770112df85bda2dbaa4a0f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image174.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\176_image174.png",
+                    "size_bytes": 644,
+                    "sha256": "90e7da0238a4273a8eec836612f583b74616fc642d3fbb78d977a9716d3ca662"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image175.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\177_image175.png",
+                    "size_bytes": 205,
+                    "sha256": "83a3d136613f874ec942445e42ea59cf662dd1fd99eb776639354fb09761368f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image176.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\178_image176.png",
+                    "size_bytes": 178,
+                    "sha256": "8f989163909e62475841b01550dd0b24f67fb122de6b810e9a5249ca640c73a2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image177.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\179_image177.png",
+                    "size_bytes": 315,
+                    "sha256": "fba884c1baf180814fd85f9311d07d1b04e09af1ea24e6a9cfe414952f1aa478"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image178.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\180_image178.png",
+                    "size_bytes": 281,
+                    "sha256": "eddb14059fa8880c8c4148f8eee3718797dbe4c7577a2b8a52127f909261806f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image179.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\181_image179.png",
+                    "size_bytes": 178,
+                    "sha256": "b1bf7401a602e59218b6ead5d2fbec4ff92245cc0d40e4fc7bbd5cf3c3971ed6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image180.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\182_image180.png",
+                    "size_bytes": 2301,
+                    "sha256": "eca63981bccd7fc8fc5d3d28284a90f1447d4f9b17c3ea638bbaf2987df3f0a5"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image181.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\183_image181.png",
+                    "size_bytes": 4174,
+                    "sha256": "34b757568bb79115fef0639d57613ee5960acdd321f037c8c3ed59c4a751ac05"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image182.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\184_image182.png",
+                    "size_bytes": 534,
+                    "sha256": "919734260dd1b6a18654f2682173fee2ca8a6827f2b96e0237220d208387c580"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image183.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\185_image183.png",
+                    "size_bytes": 522,
+                    "sha256": "f8661ddeba98ea1f8b957c372bb4da9c37e1c44476e3e6f97441157f7d4111ec"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image184.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\186_image184.png",
+                    "size_bytes": 534,
+                    "sha256": "bed0471705b3159745c1c80cba1b01572f33b7573bc23b4ead89818683d859cf"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image185.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\187_image185.png",
+                    "size_bytes": 528,
+                    "sha256": "54d76a1a81081b3043f0e82146f1f8bd19adc9b5b776fcfa8bc5956960e6cd1e"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image186.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\188_image186.png",
+                    "size_bytes": 276,
+                    "sha256": "4aa1b2553c739751503da3469b6f4a08cf742889f86062142921406af360de85"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image187.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\189_image187.png",
+                    "size_bytes": 444,
+                    "sha256": "2da05d0565a7fd2544c0c9a11a9c39fa2f049ab21ec3b2326a92572f14da6b66"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image188.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\190_image188.png",
+                    "size_bytes": 1385,
+                    "sha256": "1d350acf129a77df350c9eb6a3f674b33c35c9845317223573f40d9d455b5235"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image189.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\191_image189.png",
+                    "size_bytes": 404,
+                    "sha256": "cd575289b7bc92f56f18de4fe96119d9e6f7530c4a5f9f85df4c7d15936d6210"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image190.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\192_image190.png",
+                    "size_bytes": 403,
+                    "sha256": "4cef6f0f01d6fe302354bb1f4b1d96e5a3fefd6b3f90187179e4b9c9502497ea"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image191.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\193_image191.png",
+                    "size_bytes": 396,
+                    "sha256": "0e88031def4afe9ee6e115fd57d70348eef0e12d4e68814b37e720fe5b2052b1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image192.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\194_image192.png",
+                    "size_bytes": 397,
+                    "sha256": "6f16f798a07e6c0ae4658b4ea3862b5654fb41db6f5dae95c76ef3724f3748e3"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image193.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\195_image193.png",
+                    "size_bytes": 505,
+                    "sha256": "93b4207b9c481b276d0a68150c35bdebe522ca382bbc2ac716f2a87876de14c4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image194.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\196_image194.png",
+                    "size_bytes": 928,
+                    "sha256": "d4798621259327d032e5a87af94ab8cbfe331dc10d5503429f9f39c6b8508ba9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image195.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\197_image195.png",
+                    "size_bytes": 546,
+                    "sha256": "77d06f81326efab8f6dcba6f927064e2b27d97d937dba04cb8834d26d80536b1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image196.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\198_image196.gif",
+                    "size_bytes": 10741,
+                    "sha256": "a3b1ca8ade96d2d156aac797d0739e257c2b96c104518a9e21a134699c9ce982"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image197.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\199_image197.png",
+                    "size_bytes": 190,
+                    "sha256": "0c8cbcf4614cb4ae9e25eae41b27a0b9fe577880c3c48694c4feb348cea92938"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image198.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\200_image198.gif",
+                    "size_bytes": 73,
+                    "sha256": "83827c2bd47d9c5170d730ee4e467a9dfed4628ca9b5b183c24260a3e1de6518"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image199.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\201_image199.png",
+                    "size_bytes": 3024,
+                    "sha256": "6d4afdf34ee302321e8e684ab824e369c2793d5214788707acad60a6c8ef7cad"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image200.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\202_image200.gif",
+                    "size_bytes": 1232,
+                    "sha256": "a93a7a24bc047d674b9e3e668cfdf0af86f654e79ee43360759d9b7f45f7be71"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image201.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\203_image201.png",
+                    "size_bytes": 3205,
+                    "sha256": "6e60ab5c31959022c91a09dda9db7106ed6c91ae4e090eb03158c443caf6cf52"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image202.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\204_image202.png",
+                    "size_bytes": 762,
+                    "sha256": "8f7b816eb201b2a387a7bc9fccfa01232d8fb31fb972c0e3fcb21d31ead68b57"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image203.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\205_image203.png",
+                    "size_bytes": 349,
+                    "sha256": "600c4c4489c1c74c0ce72e559c656695fef7d7dcf1c437af673cebb99a68edc9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image204.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\206_image204.png",
+                    "size_bytes": 556,
+                    "sha256": "31d367f69cf5452ebee6fa4b1fc1e1a7850dc014e2db0470b8c7e8219d3a96b0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image205.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\207_image205.png",
+                    "size_bytes": 553,
+                    "sha256": "241525ac8213b58f7d5bbc8de10e95891244771e0970e63eabe0a879eac311f2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image206.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\208_image206.png",
+                    "size_bytes": 241,
+                    "sha256": "ba17b34929e8c9bac267418704c27f8176cb43ed3f867671c94d6fd9bcdb605c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image207.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\209_image207.png",
+                    "size_bytes": 372,
+                    "sha256": "a56c6ec2cdc0d856f408339c8321b81607686055f7654e034c90fc4c4ae287b3"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image208.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\210_image208.png",
+                    "size_bytes": 440,
+                    "sha256": "f8cd1ede23ae26311b2324f252f877b31c2f8c03763c409baa67533de446b365"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image209.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\211_image209.png",
+                    "size_bytes": 276,
+                    "sha256": "acfe87947c4d74ca7b163e61439782da62cca19f1d6408b75da8aae2c557bcd2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image210.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\212_image210.png",
+                    "size_bytes": 366,
+                    "sha256": "3b3daed02ad2472933b6cb1db860758ad4c3d29c0bfdb31b7ffee0c790f7b074"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image211.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\213_image211.png",
+                    "size_bytes": 351,
+                    "sha256": "a13b20e875302bfd775253e08b8b270cce3ff3584818deababa14481a99cd563"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image212.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\214_image212.png",
+                    "size_bytes": 650,
+                    "sha256": "3dca81c52e187eb1ef44efbcdb048a59bc79f81dd5d91b9d1c92be9a0ede4343"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image213.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\215_image213.png",
+                    "size_bytes": 739,
+                    "sha256": "a6d8381dbc0ee60638f63ac60d65fdbb3fb49ea8f1a210f7122cea866feac3ba"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image214.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\216_image214.png",
+                    "size_bytes": 245,
+                    "sha256": "8c3935a6a716f48b7c8037593c4d500e7a7011af0a304f13ce66c3ab5cc838f9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image215.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\217_image215.png",
+                    "size_bytes": 316,
+                    "sha256": "29b2046f1980c2042f908143b696ff46818f8d912b1e9e54b3051bda8d2a4ed0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image216.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\218_image216.png",
+                    "size_bytes": 319,
+                    "sha256": "ddc2ec588b883c23458c85eeba2f85e7debf85ce9c416598c6d95237272eceb0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image217.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\219_image217.png",
+                    "size_bytes": 238,
+                    "sha256": "161b504a03db611e48f76bbd33e582c50d7ac6672a9bb48b45797044771e289a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image218.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\220_image218.gif",
+                    "size_bytes": 4662,
+                    "sha256": "fac238215abca6e18103672a7e7a7ee3eef51a10b392c4e6f35282926b393320"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image219.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\221_image219.png",
+                    "size_bytes": 4212,
+                    "sha256": "8786e00f0024bc0090eb2bed4b4c95025fd9d185e0f50a2189c54f14046c7580"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image220.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\222_image220.png",
+                    "size_bytes": 2589,
+                    "sha256": "e227c817fbd3610a2cf71668b149df5135668f8452c0025dd4bb97b0f5833711"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image221.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\223_image221.gif",
+                    "size_bytes": 3244,
+                    "sha256": "ea60718b65dfe2423ab72e6fd190e1a9af4c6ade501ad29e2f1181ed5b72252f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image222.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\224_image222.png",
+                    "size_bytes": 3921,
+                    "sha256": "1661f8483be8736b7617cfe29ded8494a1bb61a15a7838c2061c44d7182cf530"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image223.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\225_image223.png",
+                    "size_bytes": 6938,
+                    "sha256": "819cbc67011c35db1e0c0f195d4d32f293a8a169e1ba041ea06cd3feaecf3c1c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image224.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\226_image224.png",
+                    "size_bytes": 2963,
+                    "sha256": "d5feff24a54e99cbe8353ff2a2eb39ca952f7d5c358abae4e9c78a4d92bb2262"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image225.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\227_image225.png",
+                    "size_bytes": 735,
+                    "sha256": "7c5491b37b1e6df5a62fdeadbbb8a336227eab1dedf60e43e51816ea39c3b4e4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image226.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\228_image226.png",
+                    "size_bytes": 341,
+                    "sha256": "d91d9f4402f405b2fcfca3c6a3a2367ed9ad8319830e44e6781a8bcf17a357ca"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image227.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\229_image227.png",
+                    "size_bytes": 552,
+                    "sha256": "99c676a50fd680d772b0a66e490462ee6ea5d5b62be3de7706f89fe40a9c44e0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image228.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\230_image228.png",
+                    "size_bytes": 392,
+                    "sha256": "0ba89647fb11b79a662e7700a90ffdcad79234a5964c08d5803cb52048a884fa"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image229.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\231_image229.png",
+                    "size_bytes": 348,
+                    "sha256": "d433b7236b7d7557fdf44409242b2c64376f092dac7cc3e5c888645e1829b6f6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image230.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\232_image230.png",
+                    "size_bytes": 343,
+                    "sha256": "854b52520a5d396cb8d6004e85526642f5cb1400acab0906d279272b4149813b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image231.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\233_image231.png",
+                    "size_bytes": 612,
+                    "sha256": "38a0702c5c6f4382cd5990f38de196abfcd174f6417abbd5d6539ba922c800db"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image232.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\234_image232.png",
+                    "size_bytes": 318,
+                    "sha256": "91894b8d556114b831d0c9f123be9099a5223cad20a86450cc5f3dd7b8844b67"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image233.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\235_image233.png",
+                    "size_bytes": 246,
+                    "sha256": "517a6d45f787134a1f4c592b705cc68f2f6713002a1bac7ea5ff3c75a981e436"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image234.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\236_image234.png",
+                    "size_bytes": 245,
+                    "sha256": "6d7d3587426b07d93632aebfb88fc755c5b2be88ccb189a8c072f844de4943b2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image235.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\237_image235.png",
+                    "size_bytes": 237,
+                    "sha256": "5ef8abb38a5100a4231c8b66475adfc2d722777d888157d840fc7407c30a6a80"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image236.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\238_image236.png",
+                    "size_bytes": 318,
+                    "sha256": "b3531c435b630f535b07515af5a5992d19a142c1b21762062dd37a91d4c53a16"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image237.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\239_image237.png",
+                    "size_bytes": 736,
+                    "sha256": "9e2be8785ef8981772e4c9b28bd9a4b06b92d10212c4db2bf3726d49c36342ba"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image238.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\240_image238.png",
+                    "size_bytes": 357,
+                    "sha256": "13198016d373fe3a01ea8fe919989ce017246f413327cf0b1b97c600ed6b1980"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image239.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\241_image239.png",
+                    "size_bytes": 650,
+                    "sha256": "64f4f99df1185c46830c851833726c4433d93304c822d0e423141e85d4e109b6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image240.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\242_image240.gif",
+                    "size_bytes": 6564,
+                    "sha256": "801781f6da022995448697548b395f1d326f2f8c563389cd82ef9d81de361854"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image241.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\243_image241.png",
+                    "size_bytes": 3112,
+                    "sha256": "77f2d0b8e9d6a84527d9d9308ac159e5bdd2c3fe17ec23390e2de68a6381f6cf"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image242.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\244_image242.png",
+                    "size_bytes": 722,
+                    "sha256": "7d2ecbd3cfbfd32e4a9c0d89b1cae9f7ac0c066af37a9442bfc410c36a463a1f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image243.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\245_image243.png",
+                    "size_bytes": 376,
+                    "sha256": "fed4c7ed87231d707bafe58bc12ff5881f0931faa167b858cdaa3527adbc6921"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image244.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\246_image244.png",
+                    "size_bytes": 360,
+                    "sha256": "753ebd3d1750cc47a3a23cca33ef3d809617f761cbbc4dd8ad2bee7ffdc3ca1a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image245.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\247_image245.png",
+                    "size_bytes": 391,
+                    "sha256": "53933852e7f1ccf126f120f9b822616d7d612c5dfb97ea8c32b4866af5fabe5a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image246.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\248_image246.png",
+                    "size_bytes": 608,
+                    "sha256": "60cc99abba863d00ec05338861d017af55771820512669925adf2c9814c3d3b4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image247.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\249_image247.png",
+                    "size_bytes": 606,
+                    "sha256": "a6157b34746c93d3fca2f5cfcfe8032a38f9e1a433be2e1929376f3b5c46627d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image248.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\250_image248.png",
+                    "size_bytes": 241,
+                    "sha256": "1d8f19a4f1988d963d7f0ad5918179012358aadb5bac5d9db2d8372d32469eda"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image249.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\251_image249.png",
+                    "size_bytes": 243,
+                    "sha256": "d27b14a25e03fed87cfd8abbac9539f8b2bd2759e9bca4be00cd6ae564fb7d14"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image250.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\252_image250.png",
+                    "size_bytes": 319,
+                    "sha256": "f7a5df932db0edaeae28a1a083eb96a2713e280f1b719eb878ffc221538a7c1d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image251.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\253_image251.png",
+                    "size_bytes": 286,
+                    "sha256": "efcc80fe35f37f2cffea8a158f94759ef793e1d4c59ce75a7e98382b1b667771"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image252.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\254_image252.gif",
+                    "size_bytes": 3869,
+                    "sha256": "94b8208872b7149f7cf108f6f36e888886ca3743bf4afc9ba21a4536b1380333"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image253.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\255_image253.png",
+                    "size_bytes": 3146,
+                    "sha256": "6977304eda15b2bb190a7a435cdb5c95560febff68b1f0581064ba351ab19ec0"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image254.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\256_image254.png",
+                    "size_bytes": 804,
+                    "sha256": "69a5369d75ad8678115f0bab54ea13e997ee7f12ae00307eced945ec681ccb5a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image255.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\257_image255.png",
+                    "size_bytes": 1173,
+                    "sha256": "8960e1309950636c949fb5b435b8a77f4385bd28fdf2d0247c1d51d37b7fb203"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image256.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\258_image256.png",
+                    "size_bytes": 342,
+                    "sha256": "9146f786b184d7bdb6c350e3960705042456cde23c658fe490ef7b94490f3268"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image257.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\259_image257.png",
+                    "size_bytes": 667,
+                    "sha256": "aaf390a750b7ab529e214b4d04d6fb0854becbee73f986195b86d186f5d0cf3f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image258.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\260_image258.png",
+                    "size_bytes": 440,
+                    "sha256": "898902a5fbfb18179c6a2a0fa9d07add31a7dac93ba4ff4a96c4873988124bec"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image259.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\261_image259.png",
+                    "size_bytes": 270,
+                    "sha256": "1ffab2669ff7c0093b83aefbdb58b81ec7de6c5df05f499c27abf9495b3f995a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image260.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\262_image260.png",
+                    "size_bytes": 236,
+                    "sha256": "6b12bea8f81fbc1e349fe30ffc3c20a0fa5946242d915922fc59c33039bcfc84"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image261.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\263_image261.png",
+                    "size_bytes": 243,
+                    "sha256": "03f4c152ddd77f3a96ca85114f1627b3dcf53fc22104af61c2790ca155f6381f"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image262.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\264_image262.png",
+                    "size_bytes": 292,
+                    "sha256": "387fb4449bf13bd14b5022fa48539a4aa78fcc69c613e5f66618343ed6db278b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image263.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\265_image263.png",
+                    "size_bytes": 346,
+                    "sha256": "95d2759194b65566ebe345deec83149ebb0d36e051a8c32a6da6659afd03e02a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image264.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\266_image264.png",
+                    "size_bytes": 701,
+                    "sha256": "345d9c4333f943adbad21c6c4f0a18289b63eee898bc7d530ee17b003dd03271"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image265.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\267_image265.png",
+                    "size_bytes": 3095,
+                    "sha256": "c6b838c47f7b9d241238c8a4845f5a45abf57ec43e967e6dc2e38d4c1ee492e2"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image266.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\268_image266.png",
+                    "size_bytes": 741,
+                    "sha256": "327f3f29e4431fff5548ab6ad0620d76bdbacebf66a1b2002c79644be7d7a42c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image267.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\269_image267.png",
+                    "size_bytes": 428,
+                    "sha256": "26b3e247406c788c7a634716455f0ddf1a28a9122d1bfd6eda411159a56ae705"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image268.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\270_image268.png",
+                    "size_bytes": 430,
+                    "sha256": "283dadbd455b4618502b5ee607fa0121142ff6472217a3bb1a63da0d34c275c7"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image269.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\271_image269.png",
+                    "size_bytes": 651,
+                    "sha256": "a2d54dc38bb108852b5a20ca914e22323c24d02e26a28cd2e03535fd26488373"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image270.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\272_image270.png",
+                    "size_bytes": 654,
+                    "sha256": "b881b39771c80f4af0f79e0ff1764fa16a1e75725915bbba0d5a18889a673889"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image271.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\273_image271.png",
+                    "size_bytes": 383,
+                    "sha256": "ee3bfa1410a1e96c69b24d2c7679be4a7543727b9c411e36ac9188ab2bec3511"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image272.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\274_image272.png",
+                    "size_bytes": 300,
+                    "sha256": "75c2463b3d4ff40c8ea1125dad1647562da630e71cb67fd5f6b84dcfca3ca8dd"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image273.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\275_image273.png",
+                    "size_bytes": 240,
+                    "sha256": "d10b981bae0360a53ec89e9b281780e7d750ffd6ca2e8270f29b149233fca327"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image274.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\276_image274.png",
+                    "size_bytes": 260,
+                    "sha256": "397006540547eecc3f39c71110d0c354a4f3183e3ead7a3549daadbe8f2165f4"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image275.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\277_image275.png",
+                    "size_bytes": 292,
+                    "sha256": "29170f4a3468f04b6de27102fa45c6740c6071c1c3f96d803f82a39a4d7a32b5"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image276.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\278_image276.png",
+                    "size_bytes": 628,
+                    "sha256": "1b2a70d186413214a4676e71ac5ae20da9ba143f8c54b271e4a1190b4d5b7a14"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image277.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\279_image277.png",
+                    "size_bytes": 321,
+                    "sha256": "bf97343591a4ec71bc4e9834e2ac4570f87dacca39607d35b577ddbdfbab31a1"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image278.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\280_image278.png",
+                    "size_bytes": 704,
+                    "sha256": "c8be876ce9c7c520b75606ebeef51f79db385a61ddab7531a9815f9430708b11"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image279.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\281_image279.png",
+                    "size_bytes": 671,
+                    "sha256": "9662de2e96440c74c9585e404343053b7ce30241d0e6a9d4ae44547caccfdb75"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image280.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\282_image280.gif",
+                    "size_bytes": 4379,
+                    "sha256": "575ae6f3a9879437bc9e51863b4b46af092e9f070ec0e7505586944def7417a5"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image281.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\283_image281.gif",
+                    "size_bytes": 5277,
+                    "sha256": "d452c83cbc01318ed561a8eac214c406f3faa5995bb84dc35d40122ddc059dc3"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image282.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\284_image282.png",
+                    "size_bytes": 7830,
+                    "sha256": "842424deacf717cf00117c0762b5f5cc9e13ade1e31e14936cbb438052ed68ca"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image283.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\285_image283.png",
+                    "size_bytes": 6502,
+                    "sha256": "735bda902bd4a2d5c26b75dfd5c1790576a8e1072f459404a4a99cf066a302a8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image284.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\286_image284.gif",
+                    "size_bytes": 4430,
+                    "sha256": "54cd0e66d93a6dab175e07cea83880e6adbbdf7ac42a8eb3078d4cc55f66b2b9"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image285.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\287_image285.gif",
+                    "size_bytes": 3999,
+                    "sha256": "db367a6c354a6dab65818b3a95338e007b5ef2028cbeb307b1cbc2f7c8c65c27"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image286.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\288_image286.png",
+                    "size_bytes": 3185,
+                    "sha256": "5db8eb76528d07a11ff6eedd8d5fd4921681946c47760f9aa16861bc8cf6fabb"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image287.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\289_image287.gif",
+                    "size_bytes": 1259,
+                    "sha256": "68c2c5c76bbcc84eb68e6b73412de72671185d3f26bb16c190114a31ea6d5160"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image288.png",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\290_image288.png",
+                    "size_bytes": 31167,
+                    "sha256": "7293d5374b3609634ae11b8ccd13753747d7be5a2dbf539ee27addc5a4998138"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image289.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\291_image289.gif",
+                    "size_bytes": 2186,
+                    "sha256": "17c4611414f9e51c9c1b5c2bc32fdadf576eba23ad9c7af6ea8af3bd8152247b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image290.emz",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\292_image290.emz",
+                    "size_bytes": 1005,
+                    "sha256": "a935722555ec45034a481e29ac430efb877fe2f0c6bef1b9e7784c6752a7c3b8"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image291.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\293_image291.gif",
+                    "size_bytes": 951,
+                    "sha256": "800a379586bf77cfb7eead521d88ae318e1afc1108339133ed0ff48cb4f1dc3a"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image292.emz",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\294_image292.emz",
+                    "size_bytes": 7874,
+                    "sha256": "269d59a9516c23ca823d648affb4868412231771b0200c4340a3e646f612b386"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image293.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\295_image293.gif",
+                    "size_bytes": 27290,
+                    "sha256": "8482736e9408166f77f56c670fd7f0fc8f2f81c57d22732cc12b951b1e712acc"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image294.emz",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\296_image294.emz",
+                    "size_bytes": 12678,
+                    "sha256": "e21fa182ffd5585a489a367706662ae11241cfbdd9d3e142a3d39574233d2d1d"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/image295.gif",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\297_image295.gif",
+                    "size_bytes": 23700,
+                    "sha256": "130bc93715b2d4cc66ed310470d160035b28fd64cda5601706c34e87903adf00"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet001.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\298_sheet001.htm",
+                    "size_bytes": 67387,
+                    "sha256": "7e8c9272f9df134d281493576e9e6bbb009d0ed8e128fe2081fdf71379805b83"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet002.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\299_sheet002.htm",
+                    "size_bytes": 714965,
+                    "sha256": "fc37fdbdae72970e025f2a5a257c28e46d38c47aed6b8b91e1ea94884ed5a3b3"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet003.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\300_sheet003.htm",
+                    "size_bytes": 325438,
+                    "sha256": "9139fbd72e3260518ea82e02725ec648e182d581d5ba206c0516f3ad5f77a518"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet004.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\301_sheet004.htm",
+                    "size_bytes": 87144,
+                    "sha256": "069283704001db99f42ad7a97bda0ddd5db28407a201b4588c4b567ed7f9dfdc"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet005.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\302_sheet005.htm",
+                    "size_bytes": 56966,
+                    "sha256": "67e803aebc7686ba6f58ec80f652d1450ea85f43409bfd0c1659902f5dfd85cc"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet006.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\303_sheet006.htm",
+                    "size_bytes": 69934,
+                    "sha256": "34b7aef39498957cb001a6e45a811cdde4c1143d59f38cbf5c7670e1e291a46b"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet007.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\304_sheet007.htm",
+                    "size_bytes": 64484,
+                    "sha256": "92931b3383956bd6364b5aa9fab1098f526c5a5c17fec171e12554457520fd30"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet008.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\305_sheet008.htm",
+                    "size_bytes": 61934,
+                    "sha256": "a907fe7396a039314b97a504db9fa8ce389ef7bf321dfc41a7e26f2a4a54813c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet009.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\306_sheet009.htm",
+                    "size_bytes": 53512,
+                    "sha256": "79f1807d14c045b5b93d29189f0e613f8372b0bf252b684345252396b565bd61"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet010.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\307_sheet010.htm",
+                    "size_bytes": 53136,
+                    "sha256": "012b410df9132de3cfc1ec790ef97d13c4a927ec9ac6c68403bd1df4d767cc41"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet011.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\308_sheet011.htm",
+                    "size_bytes": 76850,
+                    "sha256": "2f23f22720b7fd8e5467a8c0e55610b445a99124b6f7cc9258da35a135648bd6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet012.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\309_sheet012.htm",
+                    "size_bytes": 94299,
+                    "sha256": "5231f700d3f006a02862c287208e6635786fd414f0ad0508d75a489860790da6"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/sheet013.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\310_sheet013.htm",
+                    "size_bytes": 78597,
+                    "sha256": "fd73ee2847b134049452cf4c90cba0b102644b7fe96e09a48f126a623412c310"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/stylesheet.css",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\311_stylesheet.css",
+                    "size_bytes": 95653,
+                    "sha256": "2c49ec68c418b42bfa0125a495766b2625e4e5d131a0b6c821b799c97e9bf74c"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/tabstrip.htm",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\312_tabstrip.htm",
+                    "size_bytes": 2990,
+                    "sha256": "0ca85162927b7f0b1b98f17140d6996403b12aed66fa61a7f8949bcf07e1f7cf"
+                },
+                {
+                    "archive_member": "4750-4999/4832_files/Thumbs.db",
+                    "output": "datasets\\metadata\\configurations\\selected\\4832\\313_Thumbs.db",
+                    "size_bytes": 2560,
+                    "sha256": "46c73383dddab6ae563092ae8a20b8a242b925a60095653a0298d894326b61e9"
+                }
+            ],
+            "status": "candidate_files_extracted",
+            "content_verified": false
+        }
+    ]
+}
