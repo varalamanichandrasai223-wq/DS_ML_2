@@ -1,0 +1,13 @@
+{
+  "passenger_edges": 983,
+  "directed_connections": 1544,
+  "terminal_origin_candidates": 9,
+  "terminal_destination_candidates": 10,
+  "used_origins": 9,
+  "used_destinations": 10,
+  "routes": 56,
+  "all_directed_connections_valid": true,
+  "all_routes_cross_candidate_area": true,
+  "physical_od_calibration": false,
+  "network_sha256": "2550140fbc1550a37ee5ab413e8c75e6bf546ac2ced6f5607da0f86864b71cb5"
+}
