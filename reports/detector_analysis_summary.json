@@ -1,0 +1,16 @@
+{
+    "training_days": 20,
+    "total_training_detectors": 120149,
+    "reliable_detector_candidates": 42778,
+    "candidate_sites": 4418,
+    "zero_activity_detectors": 73280,
+    "negative_value_codes_all_dates": {
+        "-1.0": 15284667
+    },
+    "screening_thresholds": {
+        "coverage_pct": 100,
+        "valid_pct_min": 98,
+        "activity_pct_min": 20,
+        "alarm_free_pct_min": 90
+    }
+}

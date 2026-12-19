@@ -1,0 +1,19 @@
+{
+    "processed_files": 36,
+    "selected_detector_candidates": 42778,
+    "processed_detector_day_rows": 1540008,
+    "total_interval_observations": 147840768,
+    "valid_observations": 147598258,
+    "invalid_observations": 242510,
+    "absent_detector_intervals": 0,
+    "valid_observation_pct": 99.836,
+    "overall_expected_coverage_pct": 99.836,
+    "raw_size_mb": 1085.75,
+    "processed_size_mb": 149.08,
+    "storage_reduction_pct": 86.27,
+    "format": "Parquet",
+    "compression": "zstd",
+    "missing_value_policy": "Preserve as null",
+    "zero_value_policy": "Preserve",
+    "imputation_applied": false
+}

@@ -1,0 +1,6 @@
+ Retrying in 1 seconds
+fixed matches 9.621338061060085
+ Retrying in 1 seconds
+ppo matches 9.548100390948106
+ Retrying in 1 seconds
+dqn matches 10.032837510912683

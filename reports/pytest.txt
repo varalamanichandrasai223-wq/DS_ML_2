@@ -1,0 +1,25 @@
++ python -m pytest -q
+..................                                                       [100%]
+=============================== warnings summary ===============================
+../../../../...venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  .venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+18 passed, 1 warning in 3.05s
++ python -m src.city
++ python -m scripts.check_data
+{'vehicles': 264, 'routes': 8, 'trucks': 36, 'duplicate_ids': 0, 'source': 'synthetic demo, seed 1'}
+fixed 9.621 kg, 50 trips
+ppo 9.548 kg, 44 trips
+dqn 10.033 kg, 47 trips
+traffic 10.133 kg, 48 trips
++ python -m scripts.parity
+ Retrying in 1 seconds
+fixed matches 9.621338061060085
+ Retrying in 1 seconds
+ppo matches 9.548100390948106
+ Retrying in 1 seconds
+dqn matches 10.032837510912683
+Dashboard and export contracts passed. Run start.bat for a live session.
+PASS ALL

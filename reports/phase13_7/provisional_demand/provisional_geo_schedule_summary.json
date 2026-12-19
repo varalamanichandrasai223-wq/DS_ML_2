@@ -1,0 +1,24 @@
+{
+  "source_split": "train",
+  "training_days": 20,
+  "training_intervals": 1920,
+  "schedule_rows": 576,
+  "assumed_network_weekday_base_rate_veh_h": 800.0,
+  "reference_volume": 35.05007803946338,
+  "scenarios": {
+    "low": 0.5,
+    "base": 1.0,
+    "high": 1.5
+  },
+  "physical_demand_calibration": false,
+  "approved_detector_mappings": 0,
+  "route_assignment_completed": false,
+  "expected_daily_arrivals": {
+    "weekday_low": 9600.0,
+    "weekday_base": 19200.0,
+    "weekday_high": 28800.0,
+    "weekend_low": 8023.119,
+    "weekend_base": 16046.238,
+    "weekend_high": 24069.356
+  }
+}

@@ -1,0 +1,28 @@
+﻿site_id,node_id,distance_2302_m,distance_2301_m,shared_2301,xml_junction_type,incoming_edges,outgoing_edges,direct_passenger_connections,incoming_road_names,outgoing_road_names,tls_ids,short_incoming_edges,grouping_status,physical_demand_approved
+2302,1218940419,12.07,81.283,True,traffic_light,1,1,7,St Kilda Road,St Kilda Road,1218940419,,proximity_only_not_controller_identity,False
+2302,9052912001,12.241,83.663,True,traffic_light,2,2,3,Wellington Street,Wellington Street,9052912001,-985129473#2|985129473#1,proximity_only_not_controller_identity,False
+2302,9052912016,16.038,86.793,True,traffic_light,2,2,3,Wellington Street,Wellington Street,9052912016,-985129473#1,proximity_only_not_controller_identity,False
+2302,9052911960,21.526,65.488,True,traffic_light,1,1,4,St Kilda Road,St Kilda Road,9052911960,978387430,proximity_only_not_controller_identity,False
+2302,267328994,36.669,48.218,True,traffic_light,1,1,2,Punt Road,Punt Road,267328994,,proximity_only_not_controller_identity,False
+2302,11876361377,38.292,67.677,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,11876361378,38.739,67.501,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,12183101585,42.472,45.055,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,1058383189,50.431,45.248,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,1060780645,59.34,17.334,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,1060780593,61.338,16.635,True,traffic_light,2,2,12,Fitzroy Street|St Kilda Road,Punt Road|St Kilda Road,1060780593,1250670135#2|1253159357,proximity_only_not_controller_identity,False
+2302,531333281,64.468,22.152,True,traffic_light,1,1,3,Fitzroy Street,Fitzroy Street,531333281,,proximity_only_not_controller_identity,False
+2302,1058562337,69.97,5.602,True,traffic_light,1,1,6,St Kilda Road,St Kilda Road,1058562337,1250670135#1,proximity_only_not_controller_identity,False
+2302,154093421,71.753,7.392,True,traffic_light,1,1,6,St Kilda Road,St Kilda Road,154093421,1250670135#0,proximity_only_not_controller_identity,False
+2302,31560461,77.861,17.191,True,traffic_light,2,2,15,Fitzroy Street|St Kilda Road,Fitzroy Street|St Kilda Road,31560461,165389346#2|779877145#4,proximity_only_not_controller_identity,False
+2302,746915348,78.464,9.696,True,traffic_light,1,1,3,Fitzroy Street,Fitzroy Street,746915348,780123421#1,proximity_only_not_controller_identity,False
+2302,11625751545,80.718,85.872,True,traffic_light,1,1,1,,,11625751545,1257696006#0,proximity_only_not_controller_identity,False
+2302,11625751546,81.421,83.479,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,7894141032,82.062,24.534,True,traffic_light,1,1,7,St Kilda Road,St Kilda Road,7894141032,165389346#1,proximity_only_not_controller_identity,False
+2302,60018368,82.821,,False,traffic_light,2,1,7,Punt Road|St Kilda Road,St Kilda Road,60018368,978387428,proximity_only_not_controller_identity,False
+2302,1058555634,84.386,13.073,True,traffic_light,1,1,3,Fitzroy Street,Fitzroy Street,1058555634,,proximity_only_not_controller_identity,False
+2302,9055728285,84.874,29.455,True,traffic_light,1,1,7,St Kilda Road,St Kilda Road,9055728285,,proximity_only_not_controller_identity,False
+2302,60018436,85.407,,False,traffic_light,1,1,4,Punt Road,Punt Road,60018436,,proximity_only_not_controller_identity,False
+2302,1058562357,86.085,12.357,True,traffic_light,0,0,0,,,,,proximity_only_not_controller_identity,False
+2302,60018574,90.562,21.154,True,traffic_light,1,1,2,Fitzroy Street,Fitzroy Street,60018574,1253159356,proximity_only_not_controller_identity,False
+2302,11072088385,91.503,97.777,True,traffic_light,1,1,1,,,11072088385,1257696006#1,proximity_only_not_controller_identity,False
+2302,9053127018,96.625,95.677,True,traffic_light,2,2,14,Phoenix Lane|St Kilda Road,Phoenix Lane|St Kilda Road,9053127018,91207847#1,proximity_only_not_controller_identity,False

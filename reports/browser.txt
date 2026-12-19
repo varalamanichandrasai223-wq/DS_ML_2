@@ -1,0 +1,35 @@
+fixed CO₂ emitted
+9.62 kg
+Current wait¹
+2.19 s
+Peak excess CO₂
+34.43 mg/m³
+Completed trips
+50 vehicles
+ppo CO₂ emitted
+9.55 kg
+Current wait¹
+1.42 s
+Peak excess CO₂
+35.26 mg/m³
+Completed trips
+44 vehicles
+dqn CO₂ emitted
+10.03 kg
+Current wait¹
+0.69 s
+Peak excess CO₂
+44.25 mg/m³
+Completed trips
+47 vehicles
+Benchmarks Matched scenarios
+
+Five seeds per condition · 300 seconds each · mean values. Compare comp
+Training PPO · return per episode-113.93 – -26.82 · 250 samples
+
+Latest episode 250 · learning rate
+History Local runs
+Export JSON
+
+Double DQN · 100s · Complete · 10.03 kg · seed 92001 Use settings
+

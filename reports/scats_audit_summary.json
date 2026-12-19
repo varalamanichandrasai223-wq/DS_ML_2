@@ -1,0 +1,11 @@
+{
+    "total_files": 36,
+    "total_detector_day_rows": 4322956,
+    "unique_sites": 4765,
+    "potential_interval_observations": 415003776,
+    "missing_intervals": 0,
+    "negative_intervals": 15284667,
+    "zero_intervals": 261327420,
+    "duplicate_key_rows": 0,
+    "missing_identifier_rows": 0
+}

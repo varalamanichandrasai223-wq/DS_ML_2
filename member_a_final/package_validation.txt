@@ -1,0 +1,1 @@
+PASS: real-network directed route catalogue (56 routes); 576-row mock schedule; six deterministic mock scenario route files; mock tripinfo accounting. SUMO runtime not executed.
