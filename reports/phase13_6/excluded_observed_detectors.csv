@@ -1,0 +1,31 @@
+﻿site_id,detector_id,audit_status,document_role,interpretation_note,physical_demand_approved
+2301,5,tentative_road_detector_needs_review,road_detector_review,Upstream presence loop on same lane as 4; do not sum 4 and 5.,False
+2301,15,tentative_special_function_number_match,bicycle_loop,,False
+2301,16,tentative_special_function_number_match,bicycle_loop,,False
+2301,17,tentative_special_function_number_match,bicycle_loop,,False
+2301,26,tentative_special_function_number_match,pedestrian_input,,False
+2301,29,tentative_special_function_number_match,pedestrian_input,,False
+2302,0,no_document_number_match,unlisted_in_configuration,,False
+2302,4,tentative_road_detector_needs_review,road_detector_review,Map shows one detector across two lanes; counting coverage requires verification.,False
+2302,7,tentative_special_function_number_match,tram_auto_points,,False
+2302,8,tentative_special_function_number_match,tram_auto_points,,False
+2302,9,tentative_special_function_number_match,tram_loop,,False
+2302,17,tentative_special_function_number_match,tram_loop,,False
+2302,18,tentative_special_function_number_match,tram_loop,,False
+2302,19,tentative_special_function_number_match,tram_loop,,False
+2302,20,tentative_special_function_number_match,tram_loop,,False
+2302,22,tentative_special_function_number_match,tram_queue_loop,,False
+2302,23,tentative_road_detector_needs_review,road_detector_review,Broad loop across multiple lanes; no ordinary approach assignment in approach table.,False
+2302,24,tentative_special_function_number_match,tram_queue_loop,,False
+2302,29,tentative_special_function_number_match,bicycle_loop,,False
+2303,1,tentative_special_function_number_match,bicycle_loop,,False
+2303,8,tentative_special_function_number_match,bicycle_loop,,False
+2303,10,tentative_special_function_number_match,tram_loop,,False
+2303,11,tentative_special_function_number_match,bus_detector,,False
+2303,12,tentative_special_function_number_match,tram_external_detector,,False
+2303,14,tentative_special_function_number_match,tram_loop,,False
+2303,15,tentative_special_function_number_match,tram_external_detector,,False
+4832,12,tentative_road_detector_needs_review,road_detector_review,Presence and phase-dependent function; confirm count use.,False
+4832,13,tentative_special_function_number_match,tram_detector,,False
+4832,14,tentative_special_function_number_match,tram_vehicle_loop,,False
+4832,16,tentative_special_function_number_match,tram_vehicle_loop,,False
