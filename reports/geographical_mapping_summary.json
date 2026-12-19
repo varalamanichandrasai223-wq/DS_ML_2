@@ -1,0 +1,38 @@
+{
+    "metadata_records": 5066,
+    "candidate_sites": 4418,
+    "matched_sites": 4286,
+    "mapped_sites": 4282,
+    "unmatched_sites": 132,
+    "metadata_match_pct": 97.01222272521503,
+    "geographical_mapping_pct": 96.92168401991852,
+    "eligible_intersections": 2390,
+    "candidate_clusters": 1125,
+    "selected_site_ids": [
+        2301,
+        2302,
+        2303,
+        4832
+    ],
+    "selected_reliable_detectors": 79,
+    "selected_mean_quality_score": 99.45643857758621,
+    "maximum_pairwise_distance_km": 0.3022866249192163,
+    "cluster_score": 0.9633849689735955,
+    "centroid_latitude": -37.85724775,
+    "centroid_longitude": 144.98228925,
+    "suggested_archive_ranges": [
+        "2250-2499",
+        "4750-4999"
+    ],
+    "selection_thresholds": {
+        "minimum_reliable_detectors": 8,
+        "minimum_quality_score": 98.0,
+        "maximum_pairwise_distance_km": 1.5,
+        "cluster_size": 4
+    },
+    "site_coordinate_mapping": true,
+    "detector_lane_mapping": false,
+    "road_connectivity_verified": false,
+    "physical_demand_calibration": false,
+    "generated_figures": 3
+}
