@@ -1,0 +1,11 @@
+{
+  "prepared_runs": 6,
+  "completed_simulation_runs": 6,
+  "expected_runs": 6,
+  "all_routes_directed": true,
+  "schedule_rows": 576,
+  "physical_detector_mapping": false,
+  "physical_demand_calibration": false,
+  "simulation_executed": true,
+  "passed": true
+}

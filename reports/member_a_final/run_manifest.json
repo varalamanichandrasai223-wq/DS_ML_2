@@ -1,0 +1,18 @@
+{
+  "network_sha256": "2550140fbc1550a37ee5ab413e8c75e6bf546ac2ced6f5607da0f86864b71cb5",
+  "schedule_sha256": "66a434b5e483ff57279450d0cb56d9dea8c35bf97b540e00c997b30eba4980de",
+  "audit_sha256": "6dfe8da030e8cd1807758e69c5d63239d2b616a5e7559874cb38d691dd88b6b7",
+  "script_sha256": "06affc7467162fef643b894d934ba237563d3affed8e5242a3b3804e1b450982",
+  "seeds": [
+    92001
+  ],
+  "duration": 7200,
+  "drain": 900,
+  "windows": {
+    "weekday": "16:00",
+    "weekend": "11:00"
+  },
+  "sumo_version": "Eclipse SUMO sumo 1.29.0",
+  "physical_calibration": false,
+  "prepare_only": false
+}

@@ -1,0 +1,114 @@
+﻿NB_SCATS_SITE,controller_detector_no,site_name,configuration_design_date,document_role,road_name_from_diagram,diagram_arm,approach_table_signal_group,interpretation_note,source_reference,configuration_current_in_2026,scats_export_id_equivalence,sumo_edge_id,sumo_lane_id,physical_demand_approved
+2301,1,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram left,1,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,2,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram left,1,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,3,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram left,1,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,4,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram left,4,Turn lane; detector 5 is upstream on same lane.,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,5,Punt Road / St Kilda Road,2023-01-31,road_detector_review,Punt Road,diagram left,4,Upstream presence loop on same lane as 4; do not sum 4 and 5.,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,6,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram right,2,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,7,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram right,2,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,8,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram right,2,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,9,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,Punt Road,diagram right,2,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,10,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,St Kilda Road,diagram top,3,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,11,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,St Kilda Road,diagram top,3,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,12,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,St Kilda Road,diagram top,5,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,13,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,St Kilda Road,diagram top,5,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,14,Punt Road / St Kilda Road,2023-01-31,road_lane_candidate,St Kilda Road,diagram top,5,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,15,Punt Road / St Kilda Road,2023-01-31,bicycle_loop,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,16,Punt Road / St Kilda Road,2023-01-31,bicycle_loop,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,17,Punt Road / St Kilda Road,2023-01-31,bicycle_loop,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,18,Punt Road / St Kilda Road,2023-01-31,emergency_vehicle_priority,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,19,Punt Road / St Kilda Road,2023-01-31,emergency_vehicle_priority,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,20,Punt Road / St Kilda Road,2023-01-31,emergency_vehicle_priority,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,21,Punt Road / St Kilda Road,2023-01-31,ups_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,22,Punt Road / St Kilda Road,2023-01-31,ups_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,23,Punt Road / St Kilda Road,2023-01-31,ups_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,24,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,25,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,26,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,27,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,28,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2301,29,Punt Road / St Kilda Road,2023-01-31,pedestrian_input,,,,,"2301/001_2301.pdf; PDF pages 2,4,6,9",unverified,unverified,,,False
+2302,1,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,1,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,2,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,2,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,3,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,2,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,4,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_detector_review,Wellington Street,diagram bottom,3,Map shows one detector across two lanes; counting coverage requires verification.,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,5,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,4,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,6,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,4,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,7,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_auto_points,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,8,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_auto_points,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,9,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,10,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Fitzroy Street,diagram top,5,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,11,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Fitzroy Street,diagram top,5,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,12,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Fitzroy Street,diagram top,5,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,13,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,4,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,14,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,4,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,15,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,14,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,16,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,14,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,17,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,18,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,19,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,20,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,21,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_push_button,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,22,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_queue_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,23,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_detector_review,,diagram central approach,,Broad loop across multiple lanes; no ordinary approach assignment in approach table.,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,24,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_queue_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,25,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,bicycle_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,26,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,1,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,27,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,1,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,28,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,Punt Road,diagram lower right,1,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,29,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,bicycle_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,30,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_lane_candidate,St Kilda Road,diagram left,4,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,31,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,bicycle_loop,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,32,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,road_detector_review,St Kilda Road,diagram inset,20,Counting loop on separate inset slip/turn lane; check export identity and coverage.,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,33,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,bicycle_push_button,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,34,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,transferred_demand,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,35,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_push_button,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,36,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,tram_push_button,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,37,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,38,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,39,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,40,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,41,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2302,42,St Kilda Road / Fitzroy Street / Punt Road / Wellington Street,2023-01-10,pedestrian_input,,,,,"2302/001_2302.pdf; PDF pages 3,6,7,8",unverified,unverified,,,False
+2303,1,St Kilda Road / Barkly Street,2023-01-05,bicycle_loop,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,2,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,St Kilda Road,diagram left,1,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,3,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,St Kilda Road,diagram left,1,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,4,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,St Kilda Road,diagram left,1,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,5,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,St Kilda Road,diagram left,1,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,6,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,Barkly Street,diagram bottom,2,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,7,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,Barkly Street,diagram bottom,2,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,8,St Kilda Road / Barkly Street,2023-01-05,bicycle_loop,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,9,St Kilda Road / Barkly Street,2023-01-05,transferred_demand,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,10,St Kilda Road / Barkly Street,2023-01-05,tram_loop,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,11,St Kilda Road / Barkly Street,2023-01-05,bus_detector,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,12,St Kilda Road / Barkly Street,2023-01-05,tram_external_detector,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,13,St Kilda Road / Barkly Street,2023-01-05,transferred_demand,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,14,St Kilda Road / Barkly Street,2023-01-05,tram_loop,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,15,St Kilda Road / Barkly Street,2023-01-05,tram_external_detector,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,16,St Kilda Road / Barkly Street,2023-01-05,emergency_vehicle_priority,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,17,St Kilda Road / Barkly Street,2023-01-05,pedestrian_input,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,18,St Kilda Road / Barkly Street,2023-01-05,pedestrian_input,,,,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,19,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,Barkly Street,diagram top,6,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+2303,20,St Kilda Road / Barkly Street,2023-01-05,road_lane_candidate,Barkly Street,diagram top,6,,"2303/001_2303.pdf; PDF pages 2,4,5",unverified,unverified,,,False
+4832,1,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram right,1,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,2,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram right,1,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,3,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram right,1,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,4,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram left,2,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,5,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram left,2,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,6,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Fitzroy Street,diagram left,2;5,Phase-dependent approach assignment.,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,7,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Princes Street,diagram bottom,3,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,8,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Princes Street,diagram bottom,3,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,9,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Princes Street,diagram bottom,,No extending approach in table; confirm counting use.,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,10,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Lakeside Drive,diagram top,4,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,11,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Lakeside Drive,diagram top,4,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,12,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_detector_review,Lakeside Drive,diagram top,6;4,Presence and phase-dependent function; confirm count use.,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,13,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,tram_detector,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,14,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,tram_vehicle_loop,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,15,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,transferred_demand,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,16,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,tram_vehicle_loop,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,17,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,road_lane_candidate,Lakeside Drive,diagram top,4,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,18,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,emergency_vehicle_priority,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,19,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,pedestrian_input,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,20,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,pedestrian_input,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,21,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,pedestrian_input,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False
+4832,22,Fitzroy Street / Princes Street / Lakeside Drive,2014-09-19,pedestrian_input,,,,,4832/4750-4999/4832_files/sheet002.htm (image196.gif); sheet004.htm; sheet005.htm,unverified,unverified,,,False

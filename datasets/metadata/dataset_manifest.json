@@ -1,0 +1,300 @@
+{
+    "dataset": "Transport Victoria SCATS",
+    "source_url": "https://opendata.transport.vic.gov.au/dataset/traffic-signal-volume-data",
+    "license": "CC BY 4.0",
+    "created_utc": "2026-12-18T17:44:08.040571+00:00",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.2.6",
+    "selection_sha256": "67a4e51f8713ccdbfde05fde9f4ea1312af20acf6aa5a8d58deb729f8e4b36c7",
+    "preprocessing_script_sha256": "951b30505f370a9e65d396170c27e4a2232bde1a5ffbdb23abe2a600155d63e4",
+    "files": [
+        {
+            "source": "datasets\\raw\\VSDATA_20261101.csv",
+            "source_sha256": "f8d95b8f2c7ecc3dcbd60e29a75e55f4b983fcb5ad23734c47802e23e5bd0610",
+            "output": "datasets\\processed\\train\\scats_20261101.parquet",
+            "output_sha256": "aa2ad83f0653a3d1e6e08348b300dc0b05b28da66b070a6e8123ab084ea01d45",
+            "date": "2026-11-01",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261102.csv",
+            "source_sha256": "b647b2a4369c65f6e5e39e6c810f9a6f9ab2b5012e152d2c535aee96b0dd5993",
+            "output": "datasets\\processed\\train\\scats_20261102.parquet",
+            "output_sha256": "f6b0c2b250e9132605a9ac1730a07cee93ff51784f410331a5d7cacc4d779746",
+            "date": "2026-11-02",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261103.csv",
+            "source_sha256": "e0e539dae58bd88d6e711828f6e107138f0a3c3f0f8cc8d92bd7e5601ce1293f",
+            "output": "datasets\\processed\\train\\scats_20261103.parquet",
+            "output_sha256": "85017022ba4c0ddc1f11ee1d5db010a6619dd7e0f2bbfb35bc984ea1014bb52d",
+            "date": "2026-11-03",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261104.csv",
+            "source_sha256": "38f3f2ce647c6fd29b2b04d8d91185c177487ba1bde85e93e6632efa38724869",
+            "output": "datasets\\processed\\train\\scats_20261104.parquet",
+            "output_sha256": "918aa15dc86632892ab7fc3e596ec0305c3950e2ccd67877f0bcc6ebe90130c7",
+            "date": "2026-11-04",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261105.csv",
+            "source_sha256": "38169059aa13c4e833c5109d42fb9dc44725a4b51c8fa9eb44c651a5c2a3875b",
+            "output": "datasets\\processed\\train\\scats_20261105.parquet",
+            "output_sha256": "6fee75d558a0f55c0675194824f24a3b601cb3e398c30f94fb33164396ccc88c",
+            "date": "2026-11-05",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261106.csv",
+            "source_sha256": "490085c0bc49940ec846e60fe78a67a5ef1d58b1c36350eb0cf99a4e7d83d236",
+            "output": "datasets\\processed\\train\\scats_20261106.parquet",
+            "output_sha256": "a243d4988a4576c8ca08513846361d8361ffef36d880859f24603e522975a4cd",
+            "date": "2026-11-06",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261107.csv",
+            "source_sha256": "38acb473e0262f3f07c3979911d41c744d8c2067f62ee87579dd943db5f0c719",
+            "output": "datasets\\processed\\train\\scats_20261107.parquet",
+            "output_sha256": "fe884c668010eb42c6879ea15625ef4e6ba305f54361a649f6cea110185bfe38",
+            "date": "2026-11-07",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261108.csv",
+            "source_sha256": "bdb3ef78e74db314b4cc404ea36f456a9e248411c73a408cd114a4fc6961ff1c",
+            "output": "datasets\\processed\\train\\scats_20261108.parquet",
+            "output_sha256": "b6d2c067e6696c3622b4fbbbac9ebd09a392f21ed7aebd67bc310a1b6f101cd2",
+            "date": "2026-11-08",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261109.csv",
+            "source_sha256": "f48770c63ae1a8d500f72aeb448e22e3ef23b8ffc3e6ee18953cbd1fd7c28f2c",
+            "output": "datasets\\processed\\train\\scats_20261109.parquet",
+            "output_sha256": "5aa7df298e4b18dfe4b033dc2ee5bb5a5c8cc6b66f2bd740d9ab44b22d661688",
+            "date": "2026-11-09",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261110.csv",
+            "source_sha256": "8e18a7ac3aea59739900291b1691b68074bb219d9000737298c7030c10929928",
+            "output": "datasets\\processed\\train\\scats_20261110.parquet",
+            "output_sha256": "2e09eff4c8c2adc9e62c081d828556047b2a729de95c24d0abdc2e6b8ccbcc7c",
+            "date": "2026-11-10",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261111.csv",
+            "source_sha256": "028b20cda0ce90b003958f84ebc49bf351795421ac76e6abd8c7d0ef9e9c311e",
+            "output": "datasets\\processed\\train\\scats_20261111.parquet",
+            "output_sha256": "a8cf19835a9e0583b2edf8ce3b6f2dbe945db4e740320e589033b05339c268ad",
+            "date": "2026-11-11",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261112.csv",
+            "source_sha256": "6a612de7d29c08f46f85a150acc64412e02e430caac86531775acab88c7d8b36",
+            "output": "datasets\\processed\\train\\scats_20261112.parquet",
+            "output_sha256": "57f6e3a17b8a428baac88ab19a0903bb0febd17e71d90b15f21e14dbc91919c4",
+            "date": "2026-11-12",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261113.csv",
+            "source_sha256": "295bfcbb93825deb2614848f40df9582d8897a5fed2d38a571632cde546b95bd",
+            "output": "datasets\\processed\\train\\scats_20261113.parquet",
+            "output_sha256": "3c262368a43e1c72cdc38d5eed0fc8601fb1a0a710c74db5e4a7c4aeebe93702",
+            "date": "2026-11-13",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261114.csv",
+            "source_sha256": "8a42a3fb2cbbe7ad79d02ac3ecde1a69193bf7df90d5a0bb8e7f160888d9a578",
+            "output": "datasets\\processed\\train\\scats_20261114.parquet",
+            "output_sha256": "4b1a145b1e2f131bedbc2d85285f3fde02e614f196d268b6cdc950d40a30ba6d",
+            "date": "2026-11-14",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261115.csv",
+            "source_sha256": "06881726469ed37788188aebfac6d7cbaee49fad90b312d7d9639da58ba44f52",
+            "output": "datasets\\processed\\train\\scats_20261115.parquet",
+            "output_sha256": "dd69de3f9dd56bbf71e1d47fcd86c2b85c8340913d20af5906fced7ff2867031",
+            "date": "2026-11-15",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261116.csv",
+            "source_sha256": "c49e08e2d1dfdb97e1b3639cc98bb7c5f7c2e153864543b549a1d2d7c7e1e9bf",
+            "output": "datasets\\processed\\train\\scats_20261116.parquet",
+            "output_sha256": "c4d80def8167cb097ef8450ceefdaf09c33a7712c93d243c7ebdcbcf3b0757ee",
+            "date": "2026-11-16",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261117.csv",
+            "source_sha256": "a166b4e4813cc0bfc19df825371cf39bb25ff2aca8447fa468b43a6fbb229274",
+            "output": "datasets\\processed\\train\\scats_20261117.parquet",
+            "output_sha256": "ff21c8cda15a7f0abf64e625b0c37b9b629ad4849e80bdeae91ebbaf122e6bb7",
+            "date": "2026-11-17",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261118.csv",
+            "source_sha256": "f64a8f5179a57487754871b5853c0beda0826452a6da2a2ef6ddeaa448217b0a",
+            "output": "datasets\\processed\\train\\scats_20261118.parquet",
+            "output_sha256": "fa0ac4a36839bcb817fc73f581b70784549419afb7aaedd57c92f600dd13a2be",
+            "date": "2026-11-18",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261119.csv",
+            "source_sha256": "bc8b52c9464d5966a3b64d0a42ac11df1beced066d77bc3d419e4c101f94eedd",
+            "output": "datasets\\processed\\train\\scats_20261119.parquet",
+            "output_sha256": "02d40ca91429d48b6544e15cbb5532561ec2584f0c528ebca89eb7e613c7bf96",
+            "date": "2026-11-19",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261120.csv",
+            "source_sha256": "5b3e9628860928f302e6a17dbf7fed9c091c1d4f2110a210a6c73f1f14d9cc1f",
+            "output": "datasets\\processed\\train\\scats_20261120.parquet",
+            "output_sha256": "61791aa1c1b83279aa830bd957d6199c1bc3a4a8964d5b492efcf788b449cba7",
+            "date": "2026-11-20",
+            "split": "train"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261121.csv",
+            "source_sha256": "aa7e5f286222c1f467f8a0e174bf143f4b64ea5382089114f1d024d35553bbb3",
+            "output": "datasets\\processed\\validation\\scats_20261121.parquet",
+            "output_sha256": "31d032577a8f80c282f409d5622aa5dd85073ee8b8eef2694564775d6aac53ca",
+            "date": "2026-11-21",
+            "split": "validation"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261122.csv",
+            "source_sha256": "04d5e244aca1538c68f7449675a6aad3b1c960fb21dd89c61c433345e6d18257",
+            "output": "datasets\\processed\\validation\\scats_20261122.parquet",
+            "output_sha256": "e41c099c36640640a29cd064aa01bf14890f5834823246fa1234ac0852682612",
+            "date": "2026-11-22",
+            "split": "validation"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261123.csv",
+            "source_sha256": "42e378b74786ef5659d8a4b19ea3e5bce8bbc65142c76e39bd857127ccc2891e",
+            "output": "datasets\\processed\\validation\\scats_20261123.parquet",
+            "output_sha256": "51b5c818d7315a9d27dc1a110fa2f3ecfa8b861cdb29fb87e63d71f9bec25f24",
+            "date": "2026-11-23",
+            "split": "validation"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261124.csv",
+            "source_sha256": "ae5c8207c417bde01a0701d30aa9d211fa5fce46c67a632e8e54e998e8904f23",
+            "output": "datasets\\processed\\validation\\scats_20261124.parquet",
+            "output_sha256": "77ffe94df3c95668afeb9b2ba2d1daa9dd381aa59f5021ad1723c70c3869ae30",
+            "date": "2026-11-24",
+            "split": "validation"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261125.csv",
+            "source_sha256": "6053852c56cf663d4e74e34eef667fca0a7d0e06dba036106849582878f8c68c",
+            "output": "datasets\\processed\\validation\\scats_20261125.parquet",
+            "output_sha256": "4700476c9cfa0e5252ff7d8fcfed2c73bc87bd0f04851bb43d55c33872366c53",
+            "date": "2026-11-25",
+            "split": "validation"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261126.csv",
+            "source_sha256": "2d2de6bdf4bbc2412ff7365e09a691fd9d5868601e4c0e66063828f83c089e10",
+            "output": "datasets\\processed\\test\\scats_20261126.parquet",
+            "output_sha256": "aa9dede37322be759cfad54d2082c0c65ca4b8dadc7a19f138ed452b6f484dfa",
+            "date": "2026-11-26",
+            "split": "test"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261127.csv",
+            "source_sha256": "8209446053825b56d3b1866605b817e020f127cc5163a9f40f0c6fccd5f09016",
+            "output": "datasets\\processed\\test\\scats_20261127.parquet",
+            "output_sha256": "c75aa028d839404eb643064810f51cc3ad542a0d818e56dde1cfcc9d21c3bfca",
+            "date": "2026-11-27",
+            "split": "test"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261128.csv",
+            "source_sha256": "d6128a2b8eb7022c07f51e6c2b5f20b4d805d0abcdf5ee519c006462b8f825ec",
+            "output": "datasets\\processed\\test\\scats_20261128.parquet",
+            "output_sha256": "87bd1a15149b0f0198d3d4f3d820b5b795af156eba51a8ab425de33bc10ca324",
+            "date": "2026-11-28",
+            "split": "test"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261129.csv",
+            "source_sha256": "bafa0559bb3cfccd354b5a438938e549ea71554518ae8ad89ee5a378dfd9a8e7",
+            "output": "datasets\\processed\\test\\scats_20261129.parquet",
+            "output_sha256": "5277a8223c8b576a2cfeb297108f060784cc93983c13aa5565d053b3be39619f",
+            "date": "2026-11-29",
+            "split": "test"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261130.csv",
+            "source_sha256": "ee7c31c161d4dd16f4f4d4df67ccdbf621aefaebad7b69a7348121d2b3fd3bd9",
+            "output": "datasets\\processed\\test\\scats_20261130.parquet",
+            "output_sha256": "f0acad39b1c41821cdde85c0a2aa92dccc3a33cb53f226e66796b3120b24d3ba",
+            "date": "2026-11-30",
+            "split": "test"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261201.csv",
+            "source_sha256": "afca04abe65527b6fa51995de08e11a47129bc7b7a02b6b799f01350dcead5f7",
+            "output": "datasets\\processed\\holdout\\scats_20261201.parquet",
+            "output_sha256": "c7b4ae5dadd30d3c4c7ed3afce457cd3ae6ea2f85b051a587e9edd19f28274f1",
+            "date": "2026-12-01",
+            "split": "holdout"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261202.csv",
+            "source_sha256": "4cb75ca5be96adde9eed656c9accb3470a92fb2e287981eaee4293ac911cb341",
+            "output": "datasets\\processed\\holdout\\scats_20261202.parquet",
+            "output_sha256": "c29518f79a2ea24bd7fa4bb1b1b325726681fc7ca069c78ec5ab34fbf91cdd87",
+            "date": "2026-12-02",
+            "split": "holdout"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261203.csv",
+            "source_sha256": "050571551ecf7bf6dd6b5a2e20bf64a03ff1541a00556c504ec7e0ec0429e2d5",
+            "output": "datasets\\processed\\holdout\\scats_20261203.parquet",
+            "output_sha256": "4f027e0171eb66788f683f91fccfb269510b3b8aef7ec56b32c1f19dbe62ea31",
+            "date": "2026-12-03",
+            "split": "holdout"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261204.csv",
+            "source_sha256": "4573d7aec3a3ebda035168ed206dd7ef1f216f0e242c0a940fc9aa7e302f6cc2",
+            "output": "datasets\\processed\\holdout\\scats_20261204.parquet",
+            "output_sha256": "6294ca91ddb803247b225a9626cf74955daa0b92953fbe8771d05be18ddea0c6",
+            "date": "2026-12-04",
+            "split": "holdout"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261205.csv",
+            "source_sha256": "3f1a4a9ec3c609b1a2b3658674680f0594af2b57eb2658b80288c15fa35699dc",
+            "output": "datasets\\processed\\holdout\\scats_20261205.parquet",
+            "output_sha256": "6d41bf23cdd18d07f8c7d6e80e00c007689eae175a6a9b234f3ec0091b42ce51",
+            "date": "2026-12-05",
+            "split": "holdout"
+        },
+        {
+            "source": "datasets\\raw\\VSDATA_20261206.csv",
+            "source_sha256": "8febc6605c7bf02790d14aaa119d045c9e2bf9165c66e09b8e7a97d119c7c62a",
+            "output": "datasets\\processed\\holdout\\scats_20261206.parquet",
+            "output_sha256": "da8ac83847d2d53e84f3b21341a3eb5f4c273222d6b1a2bd5aee2f96e5e8d85a",
+            "date": "2026-12-06",
+            "split": "holdout"
+        }
+    ]
+}
