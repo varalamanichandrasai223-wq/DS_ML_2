@@ -1,0 +1,353 @@
+{
+    "total_runs": 25,
+    "interval_records": 200,
+    "duration_seconds_per_run": 7200,
+    "total_simulated_hours": 50.0,
+    "interval_seconds": 900,
+    "seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005
+    ],
+    "wind_u_m_s": 2,
+    "wind_v_m_s": 0,
+    "controller": "periodic_30_second_requests",
+    "physical_detector_mapping": false,
+    "scenario_configurations": {
+        "constant": {
+            "demand": 400,
+            "start_time": "07:30"
+        },
+        "weekday_morning": {
+            "demand_profile": "weekday",
+            "start_time": "07:30"
+        },
+        "weekday_evening": {
+            "demand_profile": "weekday",
+            "start_time": "16:00"
+        },
+        "weekend_afternoon": {
+            "demand_profile": "weekend",
+            "start_time": "11:00"
+        },
+        "weekday_offpeak": {
+            "demand_profile": "weekday",
+            "start_time": "02:00"
+        }
+    },
+    "generated_figures": 6,
+    "summary": {
+        "constant": {
+            "scheduled_vehicles": {
+                "mean": 6374.4,
+                "std": 57.23023676344525
+            },
+            "departed_vehicles": {
+                "mean": 6374,
+                "std": 57.4978260458602
+            },
+            "completed_vehicles": {
+                "mean": 6329.4,
+                "std": 49.712171547821164
+            },
+            "pending_vehicles": {
+                "mean": 0.4,
+                "std": 0.5477225575051661
+            },
+            "departed_not_completed": {
+                "mean": 44.6,
+                "std": 9.60728889958036
+            },
+            "active_vehicles_final": {
+                "mean": 44.6,
+                "std": 9.60728889958036
+            },
+            "completion_pct": {
+                "mean": 99.2948866192055,
+                "std": 0.14573706958394073
+            },
+            "total_co2_kg": {
+                "mean": 1278.0793784884743,
+                "std": 19.096730987908188
+            },
+            "mean_completed_travel_s": {
+                "mean": 48.8360843384939,
+                "std": 0.13952888934825414
+            },
+            "mean_queue": {
+                "mean": 11.888194444444444,
+                "std": 0.2106971910756299
+            },
+            "maximum_queue": {
+                "mean": 30.8,
+                "std": 1.0954451150103321
+            },
+            "mean_snapshot_wait_s": {
+                "mean": 3.1566564612043093,
+                "std": 0.04193880953681422
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 10.96088156412821,
+                "std": 0.19030963038977042
+            },
+            "peak_concentration_mg_m3": {
+                "mean": 84.13350394314703,
+                "std": 7.310639144227301
+            },
+            "teleport_events": {
+                "mean": 0,
+                "std": 0.0
+            }
+        },
+        "weekday_morning": {
+            "scheduled_vehicles": {
+                "mean": 9945.6,
+                "std": 108.61077294633346
+            },
+            "departed_vehicles": {
+                "mean": 9943.6,
+                "std": 107.84850485750835
+            },
+            "completed_vehicles": {
+                "mean": 9863.4,
+                "std": 100.3359357359067
+            },
+            "pending_vehicles": {
+                "mean": 2,
+                "std": 1.5811388300841898
+            },
+            "departed_not_completed": {
+                "mean": 80.2,
+                "std": 9.808159868191382
+            },
+            "active_vehicles_final": {
+                "mean": 80.2,
+                "std": 9.808159868191382
+            },
+            "completion_pct": {
+                "mean": 99.17416470076489,
+                "std": 0.09504684337671597
+            },
+            "total_co2_kg": {
+                "mean": 2450.888059176587,
+                "std": 50.649511035879556
+            },
+            "mean_completed_travel_s": {
+                "mean": 61.07944331729436,
+                "std": 0.8814170668978448
+            },
+            "mean_queue": {
+                "mean": 29.124388888888888,
+                "std": 1.1736625999553498
+            },
+            "maximum_queue": {
+                "mean": 65.0,
+                "std": 3.082207001484488
+            },
+            "mean_snapshot_wait_s": {
+                "mean": 4.208082422777874,
+                "std": 0.06659181357579708
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 20.9392648060145,
+                "std": 0.4009217467052145
+            },
+            "peak_concentration_mg_m3": {
+                "mean": 122.37102443705065,
+                "std": 5.9201507980888595
+            },
+            "teleport_events": {
+                "mean": 0,
+                "std": 0.0
+            }
+        },
+        "weekday_evening": {
+            "scheduled_vehicles": {
+                "mean": 11292.6,
+                "std": 115.46990950026765
+            },
+            "departed_vehicles": {
+                "mean": 11287.6,
+                "std": 111.57643120300989
+            },
+            "completed_vehicles": {
+                "mean": 11182.4,
+                "std": 104.59588902055377
+            },
+            "pending_vehicles": {
+                "mean": 5,
+                "std": 5.1478150704935
+            },
+            "departed_not_completed": {
+                "mean": 105.2,
+                "std": 9.20326029187483
+            },
+            "active_vehicles_final": {
+                "mean": 105.2,
+                "std": 9.20326029187483
+            },
+            "completion_pct": {
+                "mean": 99.02486695728723,
+                "std": 0.11790675270617386
+            },
+            "total_co2_kg": {
+                "mean": 3147.909660135169,
+                "std": 81.84678588638576
+            },
+            "mean_completed_travel_s": {
+                "mean": 70.94230892668733,
+                "std": 1.5925321294035115
+            },
+            "mean_queue": {
+                "mean": 43.880583333333334,
+                "std": 2.290445908861365
+            },
+            "maximum_queue": {
+                "mean": 76.6,
+                "std": 4.669047011971501
+            },
+            "mean_snapshot_wait_s": {
+                "mean": 5.006969046345937,
+                "std": 0.11719134833893462
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 26.967135883059317,
+                "std": 0.7998163163034904
+            },
+            "peak_concentration_mg_m3": {
+                "mean": 138.94538483980847,
+                "std": 10.138794057499704
+            },
+            "teleport_events": {
+                "mean": 0,
+                "std": 0.0
+            }
+        },
+        "weekend_afternoon": {
+            "scheduled_vehicles": {
+                "mean": 9721.8,
+                "std": 105.60160983621414
+            },
+            "departed_vehicles": {
+                "mean": 9719.6,
+                "std": 105.90231347803503
+            },
+            "completed_vehicles": {
+                "mean": 9628.6,
+                "std": 99.24867757305384
+            },
+            "pending_vehicles": {
+                "mean": 2.2,
+                "std": 2.6832815729997477
+            },
+            "departed_not_completed": {
+                "mean": 91,
+                "std": 10.04987562112089
+            },
+            "active_vehicles_final": {
+                "mean": 91,
+                "std": 10.04987562112089
+            },
+            "completion_pct": {
+                "mean": 99.04184835338272,
+                "std": 0.11298349929573683
+            },
+            "total_co2_kg": {
+                "mean": 2330.876820296462,
+                "std": 39.93926557381017
+            },
+            "mean_completed_travel_s": {
+                "mean": 58.9283681868161,
+                "std": 0.5982101041722965
+            },
+            "mean_queue": {
+                "mean": 26.516444444444442,
+                "std": 0.8672929850480633
+            },
+            "maximum_queue": {
+                "mean": 58.0,
+                "std": 1.4142135623730951
+            },
+            "mean_snapshot_wait_s": {
+                "mean": 4.048225614422453,
+                "std": 0.060410900449426604
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 19.95662940625975,
+                "std": 0.3386367431009594
+            },
+            "peak_concentration_mg_m3": {
+                "mean": 123.17167654745599,
+                "std": 5.854588662808271
+            },
+            "teleport_events": {
+                "mean": 0,
+                "std": 0.0
+            }
+        },
+        "weekday_offpeak": {
+            "scheduled_vehicles": {
+                "mean": 630.6,
+                "std": 11.349008767288886
+            },
+            "departed_vehicles": {
+                "mean": 630.6,
+                "std": 11.349008767288886
+            },
+            "completed_vehicles": {
+                "mean": 626.2,
+                "std": 12.00833044182246
+            },
+            "pending_vehicles": {
+                "mean": 0,
+                "std": 0.0
+            },
+            "departed_not_completed": {
+                "mean": 4.4,
+                "std": 1.140175425099138
+            },
+            "active_vehicles_final": {
+                "mean": 4.4,
+                "std": 1.140175425099138
+            },
+            "completion_pct": {
+                "mean": 99.30066494274497,
+                "std": 0.18772134615620706
+            },
+            "total_co2_kg": {
+                "mean": 104.98368073743806,
+                "std": 5.025474048539356
+            },
+            "mean_completed_travel_s": {
+                "mean": 43.16627919817903,
+                "std": 0.19502880573419196
+            },
+            "mean_queue": {
+                "mean": 0.99075,
+                "std": 0.029596632378501284
+            },
+            "maximum_queue": {
+                "mean": 6.6,
+                "std": 0.5477225575051661
+            },
+            "mean_snapshot_wait_s": {
+                "mean": 3.0300868286034954,
+                "std": 0.07626982142423355
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 0.9027108192436762,
+                "std": 0.05825341647280085
+            },
+            "peak_concentration_mg_m3": {
+                "mean": 33.16062827786422,
+                "std": 3.4281822531296027
+            },
+            "teleport_events": {
+                "mean": 0,
+                "std": 0.0
+            }
+        }
+    }
+}

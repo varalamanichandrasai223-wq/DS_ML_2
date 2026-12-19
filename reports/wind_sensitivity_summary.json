@@ -1,0 +1,302 @@
+{
+    "traffic_simulations": 5,
+    "dispersion_experiments": 30,
+    "duration_seconds": 900,
+    "scenario": "weekday_peak",
+    "seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005
+    ],
+    "wind_configurations": {
+        "no_wind": [
+            0,
+            0
+        ],
+        "eastward": [
+            2,
+            0
+        ],
+        "westward": [
+            -2,
+            0
+        ],
+        "northward": [
+            0,
+            2
+        ],
+        "southward": [
+            0,
+            -2
+        ],
+        "strong_eastward": [
+            5,
+            0
+        ]
+    },
+    "identical_emission_sources_per_seed": true,
+    "physical_detector_mapping": false,
+    "generated_figures": 4,
+    "summary": {
+        "no_wind": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 104.0818658511538,
+                "std": 6.362670686698647
+            },
+            "final_max_mg_m3": {
+                "mean": 255.08949088173617,
+                "std": 10.014096794764972
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 65.47194923061787,
+                "std": 2.7066606248003615
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 272.7061591889328,
+                "std": 15.479086867319943
+            },
+            "remaining_mass_kg": {
+                "mean": 134.89009814309532,
+                "std": 8.246021209961459
+            },
+            "remaining_mass_pct": {
+                "mean": 36.056836229107,
+                "std": 1.4115214297516188
+            },
+            "centroid_x_m": {
+                "mean": 179.1759454727887,
+                "std": 1.8565273914307578
+            },
+            "centroid_y_m": {
+                "mean": 180.606490640806,
+                "std": 3.3204117973692533
+            },
+            "concentration_reduction_vs_no_wind_pct": 0.0
+        },
+        "eastward": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 29.080453062930623,
+                "std": 3.255282050238004
+            },
+            "final_max_mg_m3": {
+                "mean": 105.42620953798036,
+                "std": 7.45459780517278
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 24.033296612771633,
+                "std": 1.0649076489961558
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 131.0941584491178,
+                "std": 8.506042756539339
+            },
+            "remaining_mass_kg": {
+                "mean": 37.68826716955809,
+                "std": 4.218845537108456
+            },
+            "remaining_mass_pct": {
+                "mean": 10.070508941256957,
+                "std": 1.0023947696080384
+            },
+            "centroid_x_m": {
+                "mean": 237.6255907721857,
+                "std": 2.417433000848176
+            },
+            "centroid_y_m": {
+                "mean": 182.6374999650099,
+                "std": 1.2150253315729445
+            },
+            "concentration_reduction_vs_no_wind_pct": 63.292223776449745
+        },
+        "westward": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 28.345597953874808,
+                "std": 3.0257781564590696
+            },
+            "final_max_mg_m3": {
+                "mean": 110.26034342859613,
+                "std": 8.037759907630027
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 24.0089348706712,
+                "std": 0.8671546052415486
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 127.55269933319622,
+                "std": 6.738813632888409
+            },
+            "remaining_mass_kg": {
+                "mean": 36.73589494822175,
+                "std": 3.9214084907709528
+            },
+            "remaining_mass_pct": {
+                "mean": 9.813217053090115,
+                "std": 0.8685782571746018
+            },
+            "centroid_x_m": {
+                "mean": 117.558196866439,
+                "std": 2.2042981323518163
+            },
+            "centroid_y_m": {
+                "mean": 181.86108204179283,
+                "std": 2.7921621995847867
+            },
+            "concentration_reduction_vs_no_wind_pct": 63.329433211004115
+        },
+        "northward": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 28.2354238465061,
+                "std": 2.994333888332739
+            },
+            "final_max_mg_m3": {
+                "mean": 99.52058842663129,
+                "std": 10.901837893120115
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 23.97469358197929,
+                "std": 1.293792986156719
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 129.41801064518648,
+                "std": 3.2636102707911188
+            },
+            "remaining_mass_kg": {
+                "mean": 36.593109305071906,
+                "std": 3.880656719279229
+            },
+            "remaining_mass_pct": {
+                "mean": 9.774162172082868,
+                "std": 0.8478684921923751
+            },
+            "centroid_x_m": {
+                "mean": 177.3820585057109,
+                "std": 2.914067562431231
+            },
+            "centroid_y_m": {
+                "mean": 241.57040801631257,
+                "std": 3.3546972107468402
+            },
+            "concentration_reduction_vs_no_wind_pct": 63.38173238506918
+        },
+        "southward": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 28.72823203774052,
+                "std": 3.3036170382818226
+            },
+            "final_max_mg_m3": {
+                "mean": 95.23461831491042,
+                "std": 7.2609105502153195
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 24.009700934542003,
+                "std": 0.8885291244130834
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 122.19956263011524,
+                "std": 5.304508826929249
+            },
+            "remaining_mass_kg": {
+                "mean": 37.23178872091171,
+                "std": 4.281487681613242
+            },
+            "remaining_mass_pct": {
+                "mean": 9.950271349427014,
+                "std": 1.040583711131477
+            },
+            "centroid_x_m": {
+                "mean": 175.50140930500982,
+                "std": 3.0316418448680094
+            },
+            "centroid_y_m": {
+                "mean": 121.22928953916323,
+                "std": 1.500154726222104
+            },
+            "concentration_reduction_vs_no_wind_pct": 63.32826314675552
+        },
+        "strong_eastward": {
+            "total_co2_kg": {
+                "mean": 374.0131645672808,
+                "std": 14.986731075787052
+            },
+            "completed_vehicles": {
+                "mean": 1314.2,
+                "std": 19.892209530366404
+            },
+            "final_mean_mg_m3": {
+                "mean": 12.633387931171859,
+                "std": 1.564092056872727
+            },
+            "final_max_mg_m3": {
+                "mean": 62.65125084154713,
+                "std": 6.41522438644317
+            },
+            "time_space_mean_mg_m3": {
+                "mean": 11.075757990888937,
+                "std": 0.496715417788937
+            },
+            "peak_over_time_mg_m3": {
+                "mean": 92.04058251351593,
+                "std": 9.346330646605834
+            },
+            "remaining_mass_kg": {
+                "mean": 16.37287075879873,
+                "std": 2.027063305707054
+            },
+            "remaining_mass_pct": {
+                "mean": 4.377046373008897,
+                "std": 0.5222449232740087
+            },
+            "centroid_x_m": {
+                "mean": 241.5319703512647,
+                "std": 2.694370824950935
+            },
+            "centroid_y_m": {
+                "mean": 182.77809363664474,
+                "std": 2.5300241065477707
+            },
+            "concentration_reduction_vs_no_wind_pct": 83.08320109444767
+        }
+    }
+}
