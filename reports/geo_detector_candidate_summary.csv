@@ -1,0 +1,50 @@
+site_id,detector_id,road_name,diagram_arm,candidate_lanes,status,physical_demand_approved
+2301,1,Punt Road,diagram left,2,ambiguous_road_name_only,False
+2301,2,Punt Road,diagram left,2,ambiguous_road_name_only,False
+2301,3,Punt Road,diagram left,2,ambiguous_road_name_only,False
+2301,4,Punt Road,diagram left,2,ambiguous_road_name_only,False
+2301,6,Punt Road,diagram right,2,ambiguous_road_name_only,False
+2301,7,Punt Road,diagram right,2,ambiguous_road_name_only,False
+2301,8,Punt Road,diagram right,2,ambiguous_road_name_only,False
+2301,9,Punt Road,diagram right,2,ambiguous_road_name_only,False
+2301,10,St Kilda Road,diagram top,64,ambiguous_road_name_only,False
+2301,11,St Kilda Road,diagram top,64,ambiguous_road_name_only,False
+2301,12,St Kilda Road,diagram top,64,ambiguous_road_name_only,False
+2301,13,St Kilda Road,diagram top,64,ambiguous_road_name_only,False
+2301,14,St Kilda Road,diagram top,64,ambiguous_road_name_only,False
+2302,1,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,2,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,3,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,5,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,6,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,10,Fitzroy Street,diagram top,17,ambiguous_road_name_only,False
+2302,11,Fitzroy Street,diagram top,17,ambiguous_road_name_only,False
+2302,12,Fitzroy Street,diagram top,17,ambiguous_road_name_only,False
+2302,13,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,14,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,15,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,16,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2302,26,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,27,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,28,Punt Road,diagram lower right,10,ambiguous_road_name_only,False
+2302,30,St Kilda Road,diagram left,59,ambiguous_road_name_only,False
+2303,2,St Kilda Road,diagram left,42,ambiguous_road_name_only,False
+2303,3,St Kilda Road,diagram left,42,ambiguous_road_name_only,False
+2303,4,St Kilda Road,diagram left,42,ambiguous_road_name_only,False
+2303,5,St Kilda Road,diagram left,42,ambiguous_road_name_only,False
+2303,6,Barkly Street,diagram bottom,14,ambiguous_road_name_only,False
+2303,7,Barkly Street,diagram bottom,14,ambiguous_road_name_only,False
+2303,19,Barkly Street,diagram top,14,ambiguous_road_name_only,False
+2303,20,Barkly Street,diagram top,14,ambiguous_road_name_only,False
+4832,1,Fitzroy Street,diagram right,12,ambiguous_road_name_only,False
+4832,2,Fitzroy Street,diagram right,12,ambiguous_road_name_only,False
+4832,3,Fitzroy Street,diagram right,12,ambiguous_road_name_only,False
+4832,4,Fitzroy Street,diagram left,12,ambiguous_road_name_only,False
+4832,5,Fitzroy Street,diagram left,12,ambiguous_road_name_only,False
+4832,6,Fitzroy Street,diagram left,12,ambiguous_road_name_only,False
+4832,7,Princes Street,diagram bottom,15,ambiguous_road_name_only,False
+4832,8,Princes Street,diagram bottom,15,ambiguous_road_name_only,False
+4832,9,Princes Street,diagram bottom,15,ambiguous_road_name_only,False
+4832,10,Lakeside Drive,diagram top,8,ambiguous_road_name_only,False
+4832,11,Lakeside Drive,diagram top,8,ambiguous_road_name_only,False
+4832,17,Lakeside Drive,diagram top,8,ambiguous_road_name_only,False

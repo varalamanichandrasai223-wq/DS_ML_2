@@ -1,0 +1,20 @@
+{
+    "network_file": "simulation\\geographical\\st_kilda.net.xml",
+    "total_junctions": 1141,
+    "total_edges": 2141,
+    "passenger_accessible_edges": 983,
+    "total_lanes": 2807,
+    "traffic_signal_controllers": 223,
+    "signal_junction_nodes": 223,
+    "directed_edge_length_km": 112.229,
+    "total_lane_length_km": 132.588,
+    "target_scats_sites": 4,
+    "sites_with_signal_candidates": 4,
+    "sites_without_signal_candidates": [],
+    "signal_mapping_candidates": 78,
+    "search_radius_m": 100.0,
+    "signal_identity_verified": false,
+    "road_connectivity_verified": false,
+    "physical_detector_mapping": false,
+    "physical_demand_calibration": false
+}

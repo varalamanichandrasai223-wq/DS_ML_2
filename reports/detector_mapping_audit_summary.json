@@ -1,0 +1,206 @@
+{
+    "configured_detector_numbers": 113,
+    "eligible_observed_detectors": 79,
+    "prior_eligible_observed_detectors": 79,
+    "document_role_counts": {
+        "road_lane_candidate": 49,
+        "road_detector_review": 5,
+        "bicycle_loop": 8,
+        "emergency_vehicle_priority": 5,
+        "ups_input": 3,
+        "pedestrian_input": 18,
+        "tram_auto_points": 2,
+        "tram_loop": 7,
+        "tram_push_button": 3,
+        "tram_queue_loop": 2,
+        "bicycle_push_button": 1,
+        "transferred_demand": 4,
+        "bus_detector": 1,
+        "tram_external_detector": 2,
+        "tram_detector": 1,
+        "tram_vehicle_loop": 2
+    },
+    "audit_status_counts": {
+        "tentative_road_lane_number_match": 49,
+        "tentative_road_detector_needs_review": 4,
+        "tentative_special_function_number_match": 25,
+        "no_document_number_match": 1
+    },
+    "join_basis": "same site ID and same numeric detector label; identity not verified",
+    "quality_source": "reports/detector_quality.csv (existing training-derived screening)",
+    "daily_volume_review_threshold": 10000,
+    "daily_volume_flag_is_rejection": false,
+    "physical_detector_mapping": false,
+    "configuration_revision_verified_for_2026": false,
+    "scats_export_id_equivalence_verified": false,
+    "physical_demand_approved_detectors": 0,
+    "sites": {
+        "2301": {
+            "prior_eligible_detector_count": 19,
+            "actual_eligible_detector_count": 19,
+            "configured_detector_numbers": 29,
+            "document_road_lane_candidates": 13,
+            "document_road_review": 1,
+            "status_counts": {
+                "tentative_road_lane_number_match": 13,
+                "tentative_road_detector_needs_review": 1,
+                "tentative_special_function_number_match": 5
+            },
+            "daily_volume_review_flags": 0,
+            "candidate_ids_by_status": {
+                "tentative_road_detector_needs_review": [
+                    5
+                ],
+                "tentative_road_lane_number_match": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                ],
+                "tentative_special_function_number_match": [
+                    15,
+                    16,
+                    17,
+                    26,
+                    29
+                ]
+            },
+            "count_matches_prior_report": true
+        },
+        "2302": {
+            "prior_eligible_detector_count": 29,
+            "actual_eligible_detector_count": 29,
+            "configured_detector_numbers": 42,
+            "document_road_lane_candidates": 16,
+            "document_road_review": 3,
+            "status_counts": {
+                "no_document_number_match": 1,
+                "tentative_road_lane_number_match": 16,
+                "tentative_road_detector_needs_review": 2,
+                "tentative_special_function_number_match": 10
+            },
+            "daily_volume_review_flags": 2,
+            "candidate_ids_by_status": {
+                "no_document_number_match": [
+                    0
+                ],
+                "tentative_road_detector_needs_review": [
+                    4,
+                    23
+                ],
+                "tentative_road_lane_number_match": [
+                    1,
+                    2,
+                    3,
+                    5,
+                    6,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    26,
+                    27,
+                    28,
+                    30
+                ],
+                "tentative_special_function_number_match": [
+                    7,
+                    8,
+                    9,
+                    17,
+                    18,
+                    19,
+                    20,
+                    22,
+                    24,
+                    29
+                ]
+            },
+            "count_matches_prior_report": true
+        },
+        "2303": {
+            "prior_eligible_detector_count": 15,
+            "actual_eligible_detector_count": 15,
+            "configured_detector_numbers": 20,
+            "document_road_lane_candidates": 8,
+            "document_road_review": 0,
+            "status_counts": {
+                "tentative_special_function_number_match": 7,
+                "tentative_road_lane_number_match": 8
+            },
+            "daily_volume_review_flags": 0,
+            "candidate_ids_by_status": {
+                "tentative_road_lane_number_match": [
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    19,
+                    20
+                ],
+                "tentative_special_function_number_match": [
+                    1,
+                    8,
+                    10,
+                    11,
+                    12,
+                    14,
+                    15
+                ]
+            },
+            "count_matches_prior_report": true
+        },
+        "4832": {
+            "prior_eligible_detector_count": 16,
+            "actual_eligible_detector_count": 16,
+            "configured_detector_numbers": 22,
+            "document_road_lane_candidates": 12,
+            "document_road_review": 1,
+            "status_counts": {
+                "tentative_road_lane_number_match": 12,
+                "tentative_road_detector_needs_review": 1,
+                "tentative_special_function_number_match": 3
+            },
+            "daily_volume_review_flags": 1,
+            "candidate_ids_by_status": {
+                "tentative_road_detector_needs_review": [
+                    12
+                ],
+                "tentative_road_lane_number_match": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    17
+                ],
+                "tentative_special_function_number_match": [
+                    13,
+                    14,
+                    16
+                ]
+            },
+            "count_matches_prior_report": true
+        }
+    }
+}

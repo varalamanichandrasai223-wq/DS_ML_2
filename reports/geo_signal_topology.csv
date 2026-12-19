@@ -1,0 +1,79 @@
+site_id,sumo_node_id,distance_m,controller_ids,incoming_passenger_edges,outgoing_passenger_edges,passenger_movements,road_names,movement_types,shared_between_sites,passenger_relevant,mapping_status
+2301,1058562337,5.602,1058562337,1,1,6,,"{""s"": 6}",True,True,unverified_candidate
+2301,154093421,7.392,154093421,1,1,6,,"{""s"": 6}",True,True,unverified_candidate
+2301,746915348,9.696,746915348,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2301,1058562357,12.357,1058562357,0,0,0,,{},True,False,unverified_candidate
+2301,1058555634,13.073,1058555634,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2301,1060780593,16.635,1060780593,2,2,12,,"{""s"": 6, ""R"": 2, ""l"": 4}",True,True,unverified_candidate
+2301,31560461,17.191,31560461,2,2,15,,"{""l"": 1, ""s"": 8, ""r"": 6}",True,True,unverified_candidate
+2301,1060780645,17.334,1060780645,0,0,0,,{},True,False,unverified_candidate
+2301,60018574,21.154,60018574,1,1,2,,"{""s"": 2}",True,True,unverified_candidate
+2301,531333281,22.152,531333281,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2301,7894141032,24.534,7894141032,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2301,9055728285,29.455,9055728285,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2301,12183101585,45.055,12183101585,0,0,0,,{},True,False,unverified_candidate
+2301,1058383189,45.248,1058383189,0,0,0,,{},True,False,unverified_candidate
+2301,267328994,48.218,267328994,1,1,2,,"{""s"": 2}",True,True,unverified_candidate
+2301,1058555682,59.35,1058555682,2,1,14,,"{""l"": 7, ""s"": 7}",True,True,unverified_candidate
+2301,9052911960,65.488,9052911960,1,1,4,,"{""s"": 4}",True,True,unverified_candidate
+2301,11876361378,67.501,11876361378,0,0,0,,{},True,False,unverified_candidate
+2301,11876361377,67.677,11876361377,0,0,0,,{},True,False,unverified_candidate
+2301,1218940419,81.283,1218940419,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2301,11625751546,83.479,11625751546,0,0,0,,{},True,False,unverified_candidate
+2301,9052912001,83.663,9052912001,2,2,3,,"{""s"": 3}",True,True,unverified_candidate
+2301,11625751545,85.872,11625751545,1,1,1,,"{""s"": 1}",True,True,unverified_candidate
+2301,9052912016,86.793,9052912016,2,2,3,,"{""s"": 3}",True,True,unverified_candidate
+2301,9053127018,95.677,9053127018,2,2,14,,"{""l"": 7, ""s"": 6, ""T"": 1}",True,True,unverified_candidate
+2301,11072088385,97.777,11072088385,1,1,1,,"{""s"": 1}",True,True,unverified_candidate
+2302,1218940419,12.07,1218940419,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2302,9052912001,12.241,9052912001,2,2,3,,"{""s"": 3}",True,True,unverified_candidate
+2302,9052912016,16.038,9052912016,2,2,3,,"{""s"": 3}",True,True,unverified_candidate
+2302,9052911960,21.526,9052911960,1,1,4,,"{""s"": 4}",True,True,unverified_candidate
+2302,267328994,36.669,267328994,1,1,2,,"{""s"": 2}",True,True,unverified_candidate
+2302,11876361377,38.292,11876361377,0,0,0,,{},True,False,unverified_candidate
+2302,11876361378,38.739,11876361378,0,0,0,,{},True,False,unverified_candidate
+2302,12183101585,42.472,12183101585,0,0,0,,{},True,False,unverified_candidate
+2302,1058383189,50.431,1058383189,0,0,0,,{},True,False,unverified_candidate
+2302,1060780645,59.34,1060780645,0,0,0,,{},True,False,unverified_candidate
+2302,1060780593,61.338,1060780593,2,2,12,,"{""s"": 6, ""R"": 2, ""l"": 4}",True,True,unverified_candidate
+2302,531333281,64.468,531333281,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2302,1058562337,69.97,1058562337,1,1,6,,"{""s"": 6}",True,True,unverified_candidate
+2302,154093421,71.753,154093421,1,1,6,,"{""s"": 6}",True,True,unverified_candidate
+2302,31560461,77.861,31560461,2,2,15,,"{""l"": 1, ""s"": 8, ""r"": 6}",True,True,unverified_candidate
+2302,746915348,78.464,746915348,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2302,11625751545,80.718,11625751545,1,1,1,,"{""s"": 1}",True,True,unverified_candidate
+2302,11625751546,81.421,11625751546,0,0,0,,{},True,False,unverified_candidate
+2302,7894141032,82.062,7894141032,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2302,60018368,82.821,60018368,2,1,7,,"{""s"": 7}",False,True,unverified_candidate
+2302,1058555634,84.386,1058555634,1,1,3,,"{""s"": 3}",True,True,unverified_candidate
+2302,9055728285,84.874,9055728285,1,1,7,,"{""s"": 7}",True,True,unverified_candidate
+2302,60018436,85.407,60018436,1,1,4,,"{""s"": 4}",False,True,unverified_candidate
+2302,1058562357,86.085,1058562357,0,0,0,,{},True,False,unverified_candidate
+2302,60018574,90.562,60018574,1,1,2,,"{""s"": 2}",True,True,unverified_candidate
+2302,11072088385,91.503,11072088385,1,1,1,,"{""s"": 1}",True,True,unverified_candidate
+2302,9053127018,96.625,9053127018,2,2,14,,"{""l"": 7, ""s"": 6, ""T"": 1}",True,True,unverified_candidate
+2303,31560459,1.994,31560459,2,2,7,,"{""s"": 7}",False,True,unverified_candidate
+2303,1058515473,12.597,1058515473,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+2303,1058211206,13.73,1058211206,1,1,4,,"{""s"": 4}",False,True,unverified_candidate
+2303,1214513385,17.97,1214513385,1,1,4,,"{""s"": 4}",False,True,unverified_candidate
+2303,628441239,26.009,628441239,1,1,3,,"{""s"": 3}",False,True,unverified_candidate
+2303,1058383152,26.329,1058383152,1,1,3,,"{""s"": 3}",False,True,unverified_candidate
+2303,9055453751,28.39,9055453751,1,1,3,,"{""s"": 3}",False,True,unverified_candidate
+2303,9053127021,39.626,9053127021,2,2,8,,"{""l"": 3, ""T"": 1, ""s"": 4}",False,True,unverified_candidate
+2303,1218940407,48.155,1218940407,1,1,4,,"{""s"": 4}",False,True,unverified_candidate
+2303,1058383158,53.049,1058383158,1,1,4,,"{""s"": 4}",False,True,unverified_candidate
+2303,9053127018,71.458,9053127018,2,2,14,,"{""l"": 7, ""s"": 6, ""T"": 1}",True,True,unverified_candidate
+2303,1058555682,75.894,1058555682,2,1,14,,"{""l"": 7, ""s"": 7}",True,True,unverified_candidate
+2303,9053127024,92.107,9053127024,2,2,8,,"{""l"": 3, ""T"": 1, ""s"": 4}",False,True,unverified_candidate
+4832,9005473610,13.99,9005473610,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,9005473605,14.277,9005473605,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,9005473603,15.05,9005473603,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,9005473614,15.128,9005473614,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,9177438806,15.892,9177438806,2,2,5,,"{""s"": 5}",False,True,unverified_candidate
+4832,1791373442,16.956,1791373442,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,1791373544,17.675,1791373544,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,3293232674,18.913,3293232674,2,2,5,,"{""s"": 5}",False,True,unverified_candidate
+4832,744534404,20.411,744534404,1,1,3,,"{""s"": 3}",False,True,unverified_candidate
+4832,744534397,20.807,744534397,1,1,2,,"{""s"": 2}",False,True,unverified_candidate
+4832,1791373573,23.543,1791373573,1,1,3,,"{""s"": 3}",False,True,unverified_candidate
+4832,570756157,63.039,570756157,2,3,9,,"{""l"": 1, ""s"": 5, ""T"": 2, ""r"": 1}",False,True,unverified_candidate

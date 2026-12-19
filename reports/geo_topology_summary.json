@@ -1,0 +1,77 @@
+{
+    "passenger_edges": 983,
+    "weakly_connected_components": 3,
+    "largest_component_edges": 973,
+    "largest_component_pct": 98.983,
+    "component_sizes": [
+        973,
+        8,
+        2
+    ],
+    "edges_without_passenger_successors": 10,
+    "edges_without_passenger_predecessors": 9,
+    "signal_candidate_records": 78,
+    "unique_candidate_nodes": 51,
+    "passenger_relevant_candidate_records": 64,
+    "shared_candidate_nodes": 26,
+    "shared_node_ids": [
+        "1058383189",
+        "1058555634",
+        "1058555682",
+        "1058562337",
+        "1058562357",
+        "1060780593",
+        "1060780645",
+        "11072088385",
+        "11625751545",
+        "11625751546",
+        "11876361377",
+        "11876361378",
+        "12183101585",
+        "1218940419",
+        "154093421",
+        "267328994",
+        "31560461",
+        "531333281",
+        "60018574",
+        "746915348",
+        "7894141032",
+        "9052911960",
+        "9052912001",
+        "9052912016",
+        "9053127018",
+        "9055728285"
+    ],
+    "candidate_movement_records": 340,
+    "candidate_lane_records": 283,
+    "sites": {
+        "2301": {
+            "candidate_records": 26,
+            "passenger_relevant_candidates": 19,
+            "shared_candidate_records": 26,
+            "passenger_movement_records": 113
+        },
+        "2302": {
+            "candidate_records": 27,
+            "passenger_relevant_candidates": 20,
+            "shared_candidate_records": 25,
+            "passenger_movement_records": 110
+        },
+        "2303": {
+            "candidate_records": 13,
+            "passenger_relevant_candidates": 13,
+            "shared_candidate_records": 2,
+            "passenger_movement_records": 78
+        },
+        "4832": {
+            "candidate_records": 12,
+            "passenger_relevant_candidates": 12,
+            "shared_candidate_records": 0,
+            "passenger_movement_records": 39
+        }
+    },
+    "signal_identity_verified": false,
+    "directed_route_feasibility_verified": false,
+    "physical_detector_mapping": false,
+    "physical_demand_calibration": false
+}
