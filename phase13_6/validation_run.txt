@@ -1,0 +1,85 @@
+Actual Phase 13.6 audit run:
+{
+  "phase": "13.6",
+  "input_sha256": {
+    "config_zip": "402e57de4aa846458f25adab424e6c2690529b13166ef26830a18b82ffcf1935",
+    "audit_zip": "6dfe8da030e8cd1807758e69c5d63239d2b616a5e7559874cb38d691dd88b6b7",
+    "geo_detector_lane_candidates.csv": "b5e6540a3af57528cf679cf62cbfce5aa780aa55cc757b8f02502835f52ae95c",
+    "geo_enriched_candidate_lanes.csv": "f9307d9a031c2c1c50929581640e1a7d868c3eb8f6da72057ee5daf4844eb038",
+    "geo_detector_candidate_summary.csv": "caeac66c7084895a25c8d21a85f3ebf70213f3977fcb579ca69ac46622822f43"
+  },
+  "thresholds": {
+    "heading_error_deg_max": 45,
+    "candidate_node_distance_m_max": 60,
+    "lane_length_m_min": 5
+  },
+  "original_pairs": 1225,
+  "detectors": 49,
+  "geometry_review_pairs": 57,
+  "geometry_rejected_pairs": 1168,
+  "unique_original_lanes": 171,
+  "stronger_geometry_review_pairs": 2,
+  "different_road_hypothesis_pairs": 142,
+  "excluded_observed_detectors": 30,
+  "detectors_with_geometry_candidates": 22,
+  "detectors_without_geometry_candidates": 27,
+  "approved_mappings": 0,
+  "physical_detector_mapping": false,
+  "physical_demand_calibration": false,
+  "site_results": {
+    "2301": {
+      "detectors": 13,
+      "original_pairs": 336,
+      "geometry_review_pairs": 8,
+      "detectors_with_geometry_candidates": 4,
+      "stronger_review_pairs": 0
+    },
+    "2302": {
+      "detectors": 16,
+      "original_pairs": 524,
+      "geometry_review_pairs": 0,
+      "detectors_with_geometry_candidates": 0,
+      "stronger_review_pairs": 0
+    },
+    "2303": {
+      "detectors": 8,
+      "original_pairs": 224,
+      "geometry_review_pairs": 22,
+      "detectors_with_geometry_candidates": 6,
+      "stronger_review_pairs": 2
+    },
+    "4832": {
+      "detectors": 12,
+      "original_pairs": 141,
+      "geometry_review_pairs": 27,
+      "detectors_with_geometry_candidates": 12,
+      "stronger_review_pairs": 0
+    }
+  },
+  "checks": {
+    "original_pair_count_1225": true,
+    "original_pair_keys_unique": true,
+    "all_49_detectors_preserved": true,
+    "prior_counts_match": true,
+    "all_candidate_nodes_exist": true,
+    "all_candidate_lanes_passenger": true,
+    "movement_csv_connections_exist": true,
+    "eligible_observed_count_79": true,
+    "inventory_count_113": true,
+    "original_pairs_partitioned": true,
+    "no_approvals": true,
+    "all_four_sites": true,
+    "enriched_geometry_rows_reconciled": true,
+    "all_79_observed_accounted_for": true
+  },
+  "passed": true
+}
+
+Python compile: PASS
+Independent repeat run: PASS (diff -rq produced no differences for generated CSV and JSON files).
+Input SHA256 checks after both runs:
+6dfe8da030e8cd1807758e69c5d63239d2b616a5e7559874cb38d691dd88b6b7  inputs/ecotwin_geo_audit.zip
+caeac66c7084895a25c8d21a85f3ebf70213f3977fcb579ca69ac46622822f43  inputs/geo_detector_candidate_summary.csv
+b5e6540a3af57528cf679cf62cbfce5aa780aa55cc757b8f02502835f52ae95c  inputs/geo_detector_lane_candidates.csv
+f9307d9a031c2c1c50929581640e1a7d868c3eb8f6da72057ee5daf4844eb038  inputs/geo_enriched_candidate_lanes.csv
+402e57de4aa846458f25adab424e6c2690529b13166ef26830a18b82ffcf1935  inputs/verified_structure_configurations(1).zip
