@@ -1,0 +1,11 @@
+gymnasium==1.0.0
+numpy==2.2.6
+libsumo==1.29.0
+eclipse-sumo==1.29.0
+traci==1.29.0
+fastapi==0.141.1
+pydantic==2.13.4
+uvicorn==0.52.1
+websockets==16.0
+pytest==9.2.0
+httpx==0.28.1
