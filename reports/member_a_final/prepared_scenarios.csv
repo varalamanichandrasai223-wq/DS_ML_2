@@ -1,0 +1,7 @@
+day_type,scenario,seed,expected_arrivals,scheduled
+weekday,low,92001,1414.503048,1415
+weekday,base,92001,2829.006096,2829
+weekday,high,92001,4243.509143,4244
+weekend,low,92001,1221.035621,1221
+weekend,base,92001,2442.071241,2442
+weekend,high,92001,3663.106861,3663
