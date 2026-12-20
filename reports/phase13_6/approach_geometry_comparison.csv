@@ -1,0 +1,14 @@
+﻿site_id,diagram_arm,document_road,heading_deg,diagram_order_left_to_right,movement_hints,diagram_general_lanes,prior_unique_lanes,geometry_unique_lanes,geometry_edges,actual_lane_counts_on_passing_edges,source,physical_demand_approved
+2301,diagram left,Punt Road,0,1|2|3|4,1:s|2:s|3:s|4:r,4,2,2,797572690,2,"PDF p2 (printed p1); D5 upstream of D4, excluded",False
+2301,diagram right,Punt Road,180,6|7|8|9,6:sl|7:s|8:s|9:s,4,2,0,,,PDF p2; D6 shared straight/left arrow,False
+2301,diagram top,St Kilda Road,125,10|11|12|13|14,10:s|11:s|12:r|13:r|14:r,5,64,0,,,PDF p2; angled controlled right turn SG5,False
+2302,diagram left,St Kilda Road,310,30|5|6|13|14|15|16,30:l|5:s|6:s|13:s|14:s|15:r|16:r,7,59,0,,,PDF p3 (printed p1/B); D30 left arrow; D15/16 right,False
+2302,diagram lower right,Punt Road,160,26|27|28|1|2|3,26:sl|27:s|28:s|1:s|2:r|3:r,6,10,0,,,"PDF p3; six general lanes, D25 bike excluded",False
+2302,diagram top,Fitzroy Street,25,10|11|12,10:l|11:s|12:s,3,17,0,,,PDF p3; D10 left arrow inferred from page orientation,False
+2303,diagram left,St Kilda Road,340,2|3|4|5,2:sl|3:s|4:s|5:r,4,42,4,756072530#0,4,PDF p2 (printed p1); D1 bicycle excluded,False
+2303,diagram bottom,Barkly Street,220,6|7,6:s|7:s,2,14,0,,,PDF p2; SG2 general approach; D11 bus excluded,False
+2303,diagram top,Barkly Street,15,19|20,19:s|20:s,2,14,3,978684931#0,3,PDF p2; SG6 general approach; D8 bicycle excluded,False
+4832,diagram left,Fitzroy Street,55,4|5|6,4:s|5:s|6:r,3,12,2,782077878#1,2,4832_files/image196.gif detector map; image037.gif groups; D6 phase-dependent,False
+4832,diagram right,Fitzroy Street,235,1|2|3,1:l|2:s|3:sr,3,12,2,1156501996,2,image196.gif/image037.gif; D3 shared turn inferred,False
+4832,diagram bottom,Princes Street,325,7|8|9,7:sl|8:s|9:s,3,15,2,19813559#0,2,image196.gif/image037.gif; D9 counting use unverified,False
+4832,diagram top,Lakeside Drive,145,17|10|11|12,17:l|10:s|11:s|12:r,4,8,3,167775765#0,3,"image196.gif/image037.gif; D12 presence/phase-dependent, excluded from pairs",False

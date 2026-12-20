@@ -1,0 +1,25 @@
+{
+    "base_demand_veh_per_hour_per_route": 400.0,
+    "reference_weekday_detector_volume": 35.05007803946338,
+    "interval_duration_seconds": 900,
+    "source_split": "train",
+    "physical_detector_mapping": false,
+    "profiles": {
+        "weekday": {
+            "intervals": 96,
+            "peak_time": "17:15",
+            "peak_demand_veh_per_hour_per_route": 725.248,
+            "mean_demand_veh_per_hour_per_route": 400.0,
+            "minimum_demand_veh_per_hour_per_route": 36.001,
+            "expected_daily_vehicles_per_route": 9600.0
+        },
+        "weekend": {
+            "intervals": 96,
+            "peak_time": "12:15",
+            "peak_demand_veh_per_hour_per_route": 630.985,
+            "mean_demand_veh_per_hour_per_route": 334.297,
+            "minimum_demand_veh_per_hour_per_route": 57.275,
+            "expected_daily_vehicles_per_route": 8023.119
+        }
+    }
+}

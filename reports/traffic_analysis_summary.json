@@ -1,0 +1,15 @@
+{
+    "training_days": 20,
+    "weekday_peak_time": "17:15",
+    "weekend_peak_time": "12:15",
+    "morning_peak_time": "08:30",
+    "evening_peak_time": "17:15",
+    "morning_peak_mean_volume": 59.551,
+    "evening_peak_mean_volume": 63.55,
+    "weekday_mean_volume_per_interval": 35.05,
+    "weekend_mean_volume_per_interval": 29.293,
+    "total_training_detector_counts": 2758471514,
+    "total_invalid_training_intervals": 68995,
+    "generated_figures": 6,
+    "analysis_split": "train"
+}

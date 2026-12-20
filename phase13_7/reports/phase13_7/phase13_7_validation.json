@@ -1,0 +1,63 @@
+{
+  "phase": "13.7",
+  "status": "evidence_audit_complete_physical_identity_unverified",
+  "input_sha256": {
+    "audit_zip": "6dfe8da030e8cd1807758e69c5d63239d2b616a5e7559874cb38d691dd88b6b7",
+    "config_zip": "402e57de4aa846458f25adab424e6c2690529b13166ef26830a18b82ffcf1935",
+    "refined_detector_pair_audit": "281590fd698ae4088a44e8b9d3b12a712eb46f20b40fc371eca90a02407faee0",
+    "refined_detector_shortlist": "9fc778385900e6c5c6ae32255001b2a48dfdca2053376dca1e9e93a2f8a08946",
+    "different_road_review_hypotheses": "de7ce7847357cd7bc72c517c09a1df22f9049c24095086a4503d95205ba215b9",
+    "refined_detector_summary": "ab1630dcfa33ce8d13439ae102f35471cab17693a25d92a4d21e3e3cdabf99f1",
+    "approach_geometry_comparison": "3780981ce82001ccd6b956e7bd622a016dd731e760801ef91e920ba525f5243f",
+    "network_lane_geometry_inventory": "8b51c3c4f813cabfcc786281c772fad25b5d20c611330a8882ded83e71173fb4"
+  },
+  "alternative_pairs": 142,
+  "alternative_relations": {
+    "no_bounded_name_transition": 52,
+    "connected_via_turn_not_alias": 30,
+    "straight_name_transition": 60
+  },
+  "alternative_edge_arm_groups": 7,
+  "exact_pairs": 57,
+  "stronger_review_pairs": 2,
+  "unique_candidate_lane_collision_records": 42,
+  "cross_site_lane_collision_records": 2,
+  "site2302_edge_arm_records": 22,
+  "site2302_signal_candidate_records": 27,
+  "site2302_shared_with_2301": 25,
+  "observed_detector_decisions": 79,
+  "decision_counts": {
+    "hold_ambiguous_geometry": 20,
+    "exclude_from_road_lane_calibration": 30,
+    "hold_no_local_geometry": 11,
+    "hold_road_name_conflict": 16,
+    "priority_verify_current_plan_and_loop": 2
+  },
+  "training_duplicate_series_status": "not_run_training_data_not_supplied",
+  "training_expected_pair_count": 814,
+  "training_cross_site_pair_count": 12,
+  "training_duplicate_pairs_screened": 0,
+  "training_near_identical_pairs": 0,
+  "physical_detector_mapping": false,
+  "approved_mappings": 0,
+  "physical_demand_calibration": false,
+  "checks": {
+    "phase136_archives_match": true,
+    "all_142_alternatives_investigated": true,
+    "all_57_exact_candidates_reviewed": true,
+    "all_49_general_detectors_accounted": true,
+    "all_79_observed_accounted": true,
+    "all_30_non_general_held": true,
+    "all_alternative_paths_valid": true,
+    "all_2302_input_pairs_reconciled": true,
+    "all_2302_signal_candidates_accounted": true,
+    "two_stronger_candidates_preserved": true,
+    "no_lane_identity_approved": true,
+    "no_alias_approved": true,
+    "no_calibration_allowed": true,
+    "documented_upstream_pair_flagged": true,
+    "no_duplicate_claim": true,
+    "optional_training_screen_accounted": true
+  },
+  "passed": true
+}

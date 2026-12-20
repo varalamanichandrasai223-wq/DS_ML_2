@@ -1,0 +1,80 @@
+﻿site_id,detector_id,prior_status,document_role,document_note,mean_daily_volume,daily_volume_review_flag,exact_review_pairs,alternative_pairs,stronger_review_pairs,duplicate_risk_flags,duplicate_observed_measurement_verified,approved_lane,physical_demand_approved,identity_status
+2301,1,tentative_road_lane_number_match,road_lane_candidate,,1282.0,not_flagged,2,15,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2301,2,tentative_road_lane_number_match,road_lane_candidate,,8076.05,not_flagged,2,15,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2301,3,tentative_road_lane_number_match,road_lane_candidate,,6913.3,not_flagged,2,15,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2301,4,tentative_road_lane_number_match,road_lane_candidate,Turn lane; detector 5 is upstream on same lane.,3851.6,not_flagged,2,15,0,documented_same_lane_upstream_loop_4_5|shared_candidate_lane_ambiguity|document_note,False,,False,unverified
+2301,5,tentative_road_detector_needs_review,road_detector_review,Upstream presence loop on same lane as 4; do not sum 4 and 5.,3870.5,not_flagged,0,0,0,documented_same_lane_upstream_loop_4_5|nonstandard_coverage_or_presence|document_note,False,,False,unverified
+2301,6,tentative_road_lane_number_match,road_lane_candidate,,3071.7,not_flagged,0,0,0,,False,,False,unverified
+2301,7,tentative_road_lane_number_match,road_lane_candidate,,4933.6,not_flagged,0,0,0,,False,,False,unverified
+2301,8,tentative_road_lane_number_match,road_lane_candidate,,5179.7,not_flagged,0,0,0,,False,,False,unverified
+2301,9,tentative_road_lane_number_match,road_lane_candidate,,5524.4,not_flagged,0,0,0,,False,,False,unverified
+2301,10,tentative_road_lane_number_match,road_lane_candidate,,580.1,not_flagged,0,0,0,,False,,False,unverified
+2301,11,tentative_road_lane_number_match,road_lane_candidate,,748.7,not_flagged,0,0,0,,False,,False,unverified
+2301,12,tentative_road_lane_number_match,road_lane_candidate,,3708.7,not_flagged,0,0,0,,False,,False,unverified
+2301,13,tentative_road_lane_number_match,road_lane_candidate,,3787.35,not_flagged,0,0,0,,False,,False,unverified
+2301,14,tentative_road_lane_number_match,road_lane_candidate,,3782.95,not_flagged,0,0,0,,False,,False,unverified
+2301,15,tentative_special_function_number_match,bicycle_loop,,148.85,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2301,16,tentative_special_function_number_match,bicycle_loop,,260.95,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2301,17,tentative_special_function_number_match,bicycle_loop,,3264.7,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2301,26,tentative_special_function_number_match,pedestrian_input,,318.35,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2301,29,tentative_special_function_number_match,pedestrian_input,,361.75,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,0,no_document_number_match,unlisted_in_configuration,,11094.0,review,0,0,0,unmatched_export_id|high_daily_volume_review,False,,False,unverified
+2302,1,tentative_road_lane_number_match,road_lane_candidate,,6530.0,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,2,tentative_road_lane_number_match,road_lane_candidate,,1974.75,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,3,tentative_road_lane_number_match,road_lane_candidate,,1298.4,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,4,tentative_road_detector_needs_review,road_detector_review,Map shows one detector across two lanes; counting coverage requires verification.,2735.15,not_flagged,0,0,0,nonstandard_coverage_or_presence|document_note,False,,False,unverified
+2302,5,tentative_road_lane_number_match,road_lane_candidate,,7783.4,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,6,tentative_road_lane_number_match,road_lane_candidate,,2648.95,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,7,tentative_special_function_number_match,tram_auto_points,,156.55,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,8,tentative_special_function_number_match,tram_auto_points,,84.6,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,9,tentative_special_function_number_match,tram_loop,,219.05,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,10,tentative_road_lane_number_match,road_lane_candidate,,1131.4,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,11,tentative_road_lane_number_match,road_lane_candidate,,2949.6,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,12,tentative_road_lane_number_match,road_lane_candidate,,4054.2,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,13,tentative_road_lane_number_match,road_lane_candidate,,2659.55,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,14,tentative_road_lane_number_match,road_lane_candidate,,3190.9,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,15,tentative_road_lane_number_match,road_lane_candidate,,6095.7,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,16,tentative_road_lane_number_match,road_lane_candidate,,5304.95,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,17,tentative_special_function_number_match,tram_loop,,1057.1,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,18,tentative_special_function_number_match,tram_loop,,495.45,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,19,tentative_special_function_number_match,tram_loop,,689.8,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,20,tentative_special_function_number_match,tram_loop,,177.2,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,22,tentative_special_function_number_match,tram_queue_loop,,10596.65,review,0,0,0,special_function_not_general_count|high_daily_volume_review,False,,False,unverified
+2302,23,tentative_road_detector_needs_review,road_detector_review,Broad loop across multiple lanes; no ordinary approach assignment in approach table.,6007.55,not_flagged,0,0,0,nonstandard_coverage_or_presence|document_note,False,,False,unverified
+2302,24,tentative_special_function_number_match,tram_queue_loop,,1072.95,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,26,tentative_road_lane_number_match,road_lane_candidate,,3910.15,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,27,tentative_road_lane_number_match,road_lane_candidate,,7704.5,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,28,tentative_road_lane_number_match,road_lane_candidate,,8581.9,not_flagged,0,7,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2302,29,tentative_special_function_number_match,bicycle_loop,,589.4,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2302,30,tentative_road_lane_number_match,road_lane_candidate,,1267.6,not_flagged,0,2,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2303,1,tentative_special_function_number_match,bicycle_loop,,1890.65,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,2,tentative_road_lane_number_match,road_lane_candidate,,6976.55,not_flagged,4,3,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2303,3,tentative_road_lane_number_match,road_lane_candidate,,4617.2,not_flagged,4,3,1,shared_candidate_lane_ambiguity,False,,False,priority_field_verification
+2303,4,tentative_road_lane_number_match,road_lane_candidate,,4454.95,not_flagged,4,3,1,shared_candidate_lane_ambiguity,False,,False,priority_field_verification
+2303,5,tentative_road_lane_number_match,road_lane_candidate,,7111.75,not_flagged,4,3,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2303,6,tentative_road_lane_number_match,road_lane_candidate,,1865.55,not_flagged,0,0,0,,False,,False,unverified
+2303,7,tentative_road_lane_number_match,road_lane_candidate,,1383.5,not_flagged,0,0,0,,False,,False,unverified
+2303,8,tentative_special_function_number_match,bicycle_loop,,78.3,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,10,tentative_special_function_number_match,tram_loop,,162.6,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,11,tentative_special_function_number_match,bus_detector,,119.65,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,12,tentative_special_function_number_match,tram_external_detector,,3370.45,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,14,tentative_special_function_number_match,tram_loop,,246.45,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,15,tentative_special_function_number_match,tram_external_detector,,222.95,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+2303,19,tentative_road_lane_number_match,road_lane_candidate,,1086.15,not_flagged,3,4,0,shared_candidate_lane_ambiguity,False,,False,unverified
+2303,20,tentative_road_lane_number_match,road_lane_candidate,,2501.95,not_flagged,3,4,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,1,tentative_road_lane_number_match,road_lane_candidate,,811.9,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,2,tentative_road_lane_number_match,road_lane_candidate,,2875.45,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,3,tentative_road_lane_number_match,road_lane_candidate,,2244.65,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,4,tentative_road_lane_number_match,road_lane_candidate,,2334.6,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,5,tentative_road_lane_number_match,road_lane_candidate,,18983.85,review,2,0,0,shared_candidate_lane_ambiguity|high_daily_volume_review,False,,False,unverified
+4832,6,tentative_road_lane_number_match,road_lane_candidate,Phase-dependent approach assignment.,1392.3,not_flagged,2,0,0,shared_candidate_lane_ambiguity|document_note,False,,False,unverified
+4832,7,tentative_road_lane_number_match,road_lane_candidate,,2112.0,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,8,tentative_road_lane_number_match,road_lane_candidate,,2456.05,not_flagged,2,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,9,tentative_road_lane_number_match,road_lane_candidate,No extending approach in table; confirm counting use.,1362.8,not_flagged,2,0,0,shared_candidate_lane_ambiguity|document_note,False,,False,unverified
+4832,10,tentative_road_lane_number_match,road_lane_candidate,,2447.5,not_flagged,3,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,11,tentative_road_lane_number_match,road_lane_candidate,,2558.4,not_flagged,3,0,0,shared_candidate_lane_ambiguity,False,,False,unverified
+4832,12,tentative_road_detector_needs_review,road_detector_review,Presence and phase-dependent function; confirm count use.,1247.4,not_flagged,0,0,0,nonstandard_coverage_or_presence|document_note,False,,False,unverified
+4832,13,tentative_special_function_number_match,tram_detector,,89.9,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+4832,14,tentative_special_function_number_match,tram_vehicle_loop,,592.7,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+4832,16,tentative_special_function_number_match,tram_vehicle_loop,,97.1,not_flagged,0,0,0,special_function_not_general_count,False,,False,unverified
+4832,17,tentative_road_lane_number_match,road_lane_candidate,,907.0,not_flagged,3,0,0,shared_candidate_lane_ambiguity,False,,False,unverified

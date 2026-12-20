@@ -1,0 +1,369 @@
+{
+    "total_runs": 15,
+    "duration_seconds": 900,
+    "seeds": [
+        92001,
+        92002,
+        92003,
+        92004,
+        92005
+    ],
+    "wind_u_m_s": 2,
+    "wind_v_m_s": 0,
+    "truck_probability": 0.1,
+    "controller": "periodic_30_second_requests",
+    "physical_detector_mapping": false,
+    "summary": [
+        {
+            "scenario": "constant",
+            "metric": "scheduled_vehicles",
+            "runs": 5,
+            "mean": 796.6,
+            "std": 18.676188047886004,
+            "minimum": 775,
+            "maximum": 821
+        },
+        {
+            "scenario": "constant",
+            "metric": "departed_vehicles",
+            "runs": 5,
+            "mean": 796.4,
+            "std": 18.88915032498815,
+            "minimum": 775,
+            "maximum": 821
+        },
+        {
+            "scenario": "constant",
+            "metric": "completed_vehicles",
+            "runs": 5,
+            "mean": 754.2,
+            "std": 14.956603892595405,
+            "minimum": 735,
+            "maximum": 766
+        },
+        {
+            "scenario": "constant",
+            "metric": "not_departed",
+            "runs": 5,
+            "mean": 0.2,
+            "std": 0.4472135954999579,
+            "minimum": 0,
+            "maximum": 1
+        },
+        {
+            "scenario": "constant",
+            "metric": "completion_pct",
+            "runs": 5,
+            "mean": 94.68595066096034,
+            "std": 0.803232658587527,
+            "minimum": 93.30085261875762,
+            "maximum": 95.38077403245943
+        },
+        {
+            "scenario": "constant",
+            "metric": "total_co2_kg",
+            "runs": 5,
+            "mean": 153.16279642918138,
+            "std": 1.8956645913565426,
+            "minimum": 151.09486326613631,
+            "maximum": 155.88867165289992
+        },
+        {
+            "scenario": "constant",
+            "metric": "mean_completed_travel_time_s",
+            "runs": 5,
+            "mean": 48.34162637221427,
+            "std": 0.6056862635363872,
+            "minimum": 47.29284750337382,
+            "maximum": 48.798639455782315
+        },
+        {
+            "scenario": "constant",
+            "metric": "mean_snapshot_waiting_time_s",
+            "runs": 5,
+            "mean": 3.00074850732575,
+            "std": 0.10920082401983028,
+            "minimum": 2.8219210454081303,
+            "maximum": 3.1181172452248176
+        },
+        {
+            "scenario": "constant",
+            "metric": "mean_network_queue",
+            "runs": 5,
+            "mean": 11.302888888888889,
+            "std": 0.5604151900021853,
+            "minimum": 10.37111111111111,
+            "maximum": 11.658888888888889
+        },
+        {
+            "scenario": "constant",
+            "metric": "maximum_network_queue",
+            "runs": 5,
+            "mean": 27.2,
+            "std": 2.280350850198276,
+            "minimum": 25.0,
+            "maximum": 30.0
+        },
+        {
+            "scenario": "constant",
+            "metric": "network_co2_per_completed_trip_kg",
+            "runs": 5,
+            "mean": 0.20311485164405607,
+            "std": 0.002788265952616469,
+            "minimum": 0.19954796719451584,
+            "maximum": 0.20679350658458603
+        },
+        {
+            "scenario": "constant",
+            "metric": "peak_excess_co2_mg_m3",
+            "runs": 5,
+            "mean": 77.09256162905234,
+            "std": 11.262039687383064,
+            "minimum": 69.82181297160335,
+            "maximum": 96.89960869750227
+        },
+        {
+            "scenario": "constant",
+            "metric": "teleport_events",
+            "runs": 5,
+            "mean": 0,
+            "std": 0.0,
+            "minimum": 0,
+            "maximum": 0
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "scheduled_vehicles",
+            "runs": 5,
+            "mean": 1451.4,
+            "std": 45.93255925811232,
+            "minimum": 1401,
+            "maximum": 1506
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "departed_vehicles",
+            "runs": 5,
+            "mean": 1432,
+            "std": 32.28002478313795,
+            "minimum": 1400,
+            "maximum": 1478
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "completed_vehicles",
+            "runs": 5,
+            "mean": 1314.2,
+            "std": 19.892209530366404,
+            "minimum": 1297,
+            "maximum": 1346
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "not_departed",
+            "runs": 5,
+            "mean": 19.4,
+            "std": 15.614096195425466,
+            "minimum": 1,
+            "maximum": 34
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "completion_pct",
+            "runs": 5,
+            "mean": 90.59150336440987,
+            "std": 1.9235854472263862,
+            "minimum": 88.46675712347354,
+            "maximum": 92.67425320056898
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "total_co2_kg",
+            "runs": 5,
+            "mean": 374.0131645672808,
+            "std": 14.986731075787052,
+            "minimum": 358.9974338278517,
+            "maximum": 390.97192310298146
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "mean_completed_travel_time_s",
+            "runs": 5,
+            "mean": 68.04799109136067,
+            "std": 2.878341833603298,
+            "minimum": 64.2112567463377,
+            "maximum": 71.57532172596518
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "mean_snapshot_waiting_time_s",
+            "runs": 5,
+            "mean": 4.624961605465805,
+            "std": 0.24710345850125254,
+            "minimum": 4.280911833404879,
+            "maximum": 4.926281990757642
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "mean_network_queue",
+            "runs": 5,
+            "mean": 40.176,
+            "std": 3.8594222205588236,
+            "minimum": 35.15777777777778,
+            "maximum": 44.07666666666667
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "maximum_network_queue",
+            "runs": 5,
+            "mean": 68.0,
+            "std": 7.968688725254614,
+            "minimum": 59.0,
+            "maximum": 79.0
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "network_co2_per_completed_trip_kg",
+            "runs": 5,
+            "mean": 0.2845205773429729,
+            "std": 0.007680326710040124,
+            "minimum": 0.2767906197593305,
+            "maximum": 0.2947335410073387
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "peak_excess_co2_mg_m3",
+            "runs": 5,
+            "mean": 131.0941584491178,
+            "std": 8.506042756539339,
+            "minimum": 121.06613512114737,
+            "maximum": 142.64735721993327
+        },
+        {
+            "scenario": "weekday_peak",
+            "metric": "teleport_events",
+            "runs": 5,
+            "mean": 0,
+            "std": 0.0,
+            "minimum": 0,
+            "maximum": 0
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "scheduled_vehicles",
+            "runs": 5,
+            "mean": 1254.4,
+            "std": 23.901882771028728,
+            "minimum": 1227,
+            "maximum": 1280
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "departed_vehicles",
+            "runs": 5,
+            "mean": 1253.8,
+            "std": 23.530830839560256,
+            "minimum": 1227,
+            "maximum": 1279
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "completed_vehicles",
+            "runs": 5,
+            "mean": 1175.8,
+            "std": 20.547505931377657,
+            "minimum": 1158,
+            "maximum": 1202
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "not_departed",
+            "runs": 5,
+            "mean": 0.6,
+            "std": 0.8944271909999159,
+            "minimum": 0,
+            "maximum": 2
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "completion_pct",
+            "runs": 5,
+            "mean": 93.74210255299359,
+            "std": 1.1625084935839567,
+            "minimum": 91.9047619047619,
+            "maximum": 94.70252648736756
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "total_co2_kg",
+            "runs": 5,
+            "mean": 292.0272435425551,
+            "std": 7.333799787523995,
+            "minimum": 280.7710627040647,
+            "maximum": 299.9026892468605
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "mean_completed_travel_time_s",
+            "runs": 5,
+            "mean": 58.99339174670056,
+            "std": 1.6896685085362206,
+            "minimum": 56.72461273666093,
+            "maximum": 61.074875207986686
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "mean_snapshot_waiting_time_s",
+            "runs": 5,
+            "mean": 3.9893477797782273,
+            "std": 0.17698217396789861,
+            "minimum": 3.8329470647010466,
+            "maximum": 4.220320526129422
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "mean_network_queue",
+            "runs": 5,
+            "mean": 26.874222222222222,
+            "std": 1.935505707994428,
+            "minimum": 24.337777777777777,
+            "maximum": 29.432222222222222
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "maximum_network_queue",
+            "runs": 5,
+            "mean": 50.0,
+            "std": 4.415880433163924,
+            "minimum": 44.0,
+            "maximum": 56.0
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "network_co2_per_completed_trip_kg",
+            "runs": 5,
+            "mean": 0.24835876515082259,
+            "std": 0.004082123636774504,
+            "minimum": 0.24162742057148426,
+            "maximum": 0.252701372425338
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "peak_excess_co2_mg_m3",
+            "runs": 5,
+            "mean": 112.47017787084712,
+            "std": 8.322994210411608,
+            "minimum": 103.53894273379528,
+            "maximum": 121.43817245364576
+        },
+        {
+            "scenario": "weekend_peak",
+            "metric": "teleport_events",
+            "runs": 5,
+            "mean": 0,
+            "std": 0.0,
+            "minimum": 0,
+            "maximum": 0
+        }
+    ]
+}

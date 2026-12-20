@@ -1,0 +1,1592 @@
+{
+    "site_id": 4832,
+    "restored_files": 313,
+    "total_bytes": 2302251,
+    "original_structure_preserved": true,
+    "html_files": [
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet001.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet002.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet003.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet004.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet005.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet006.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet007.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet008.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet009.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet010.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet011.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet012.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet013.htm",
+        "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\tabstrip.htm"
+    ],
+    "html_links_verified": false,
+    "configuration_content_verified": false,
+    "files": [
+        {
+            "original_path": "4750-4999/4832.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832.htm",
+            "size_bytes": 12641
+        },
+        {
+            "original_path": "4750-4999/4832_files/filelist.xml",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\filelist.xml",
+            "size_bytes": 10052
+        },
+        {
+            "original_path": "4750-4999/4832_files/image001.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image001.png",
+            "size_bytes": 4579
+        },
+        {
+            "original_path": "4750-4999/4832_files/image002.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image002.png",
+            "size_bytes": 11485
+        },
+        {
+            "original_path": "4750-4999/4832_files/image003.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image003.gif",
+            "size_bytes": 2097
+        },
+        {
+            "original_path": "4750-4999/4832_files/image004.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image004.png",
+            "size_bytes": 2224
+        },
+        {
+            "original_path": "4750-4999/4832_files/image005.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image005.png",
+            "size_bytes": 8805
+        },
+        {
+            "original_path": "4750-4999/4832_files/image006.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image006.gif",
+            "size_bytes": 1833
+        },
+        {
+            "original_path": "4750-4999/4832_files/image007.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image007.png",
+            "size_bytes": 416
+        },
+        {
+            "original_path": "4750-4999/4832_files/image008.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image008.png",
+            "size_bytes": 356
+        },
+        {
+            "original_path": "4750-4999/4832_files/image009.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image009.png",
+            "size_bytes": 766
+        },
+        {
+            "original_path": "4750-4999/4832_files/image010.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image010.png",
+            "size_bytes": 407
+        },
+        {
+            "original_path": "4750-4999/4832_files/image011.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image011.png",
+            "size_bytes": 344
+        },
+        {
+            "original_path": "4750-4999/4832_files/image012.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image012.png",
+            "size_bytes": 263
+        },
+        {
+            "original_path": "4750-4999/4832_files/image013.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image013.png",
+            "size_bytes": 510
+        },
+        {
+            "original_path": "4750-4999/4832_files/image014.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image014.png",
+            "size_bytes": 949
+        },
+        {
+            "original_path": "4750-4999/4832_files/image015.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image015.png",
+            "size_bytes": 423
+        },
+        {
+            "original_path": "4750-4999/4832_files/image016.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image016.png",
+            "size_bytes": 299
+        },
+        {
+            "original_path": "4750-4999/4832_files/image017.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image017.png",
+            "size_bytes": 745
+        },
+        {
+            "original_path": "4750-4999/4832_files/image018.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image018.png",
+            "size_bytes": 376
+        },
+        {
+            "original_path": "4750-4999/4832_files/image019.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image019.png",
+            "size_bytes": 892
+        },
+        {
+            "original_path": "4750-4999/4832_files/image020.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image020.png",
+            "size_bytes": 717
+        },
+        {
+            "original_path": "4750-4999/4832_files/image021.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image021.png",
+            "size_bytes": 736
+        },
+        {
+            "original_path": "4750-4999/4832_files/image022.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image022.png",
+            "size_bytes": 671
+        },
+        {
+            "original_path": "4750-4999/4832_files/image023.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image023.png",
+            "size_bytes": 763
+        },
+        {
+            "original_path": "4750-4999/4832_files/image024.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image024.png",
+            "size_bytes": 709
+        },
+        {
+            "original_path": "4750-4999/4832_files/image025.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image025.png",
+            "size_bytes": 1649
+        },
+        {
+            "original_path": "4750-4999/4832_files/image026.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image026.png",
+            "size_bytes": 1331
+        },
+        {
+            "original_path": "4750-4999/4832_files/image027.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image027.png",
+            "size_bytes": 745
+        },
+        {
+            "original_path": "4750-4999/4832_files/image028.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image028.png",
+            "size_bytes": 639
+        },
+        {
+            "original_path": "4750-4999/4832_files/image029.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image029.png",
+            "size_bytes": 610
+        },
+        {
+            "original_path": "4750-4999/4832_files/image030.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image030.png",
+            "size_bytes": 298
+        },
+        {
+            "original_path": "4750-4999/4832_files/image031.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image031.png",
+            "size_bytes": 361
+        },
+        {
+            "original_path": "4750-4999/4832_files/image032.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image032.png",
+            "size_bytes": 7317
+        },
+        {
+            "original_path": "4750-4999/4832_files/image033.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image033.png",
+            "size_bytes": 2012
+        },
+        {
+            "original_path": "4750-4999/4832_files/image034.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image034.png",
+            "size_bytes": 219
+        },
+        {
+            "original_path": "4750-4999/4832_files/image035.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image035.png",
+            "size_bytes": 220
+        },
+        {
+            "original_path": "4750-4999/4832_files/image036.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image036.png",
+            "size_bytes": 265
+        },
+        {
+            "original_path": "4750-4999/4832_files/image037.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image037.gif",
+            "size_bytes": 6419
+        },
+        {
+            "original_path": "4750-4999/4832_files/image038.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image038.gif",
+            "size_bytes": 73
+        },
+        {
+            "original_path": "4750-4999/4832_files/image039.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image039.gif",
+            "size_bytes": 73
+        },
+        {
+            "original_path": "4750-4999/4832_files/image040.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image040.gif",
+            "size_bytes": 73
+        },
+        {
+            "original_path": "4750-4999/4832_files/image041.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image041.gif",
+            "size_bytes": 73
+        },
+        {
+            "original_path": "4750-4999/4832_files/image042.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image042.png",
+            "size_bytes": 780
+        },
+        {
+            "original_path": "4750-4999/4832_files/image043.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image043.png",
+            "size_bytes": 1159
+        },
+        {
+            "original_path": "4750-4999/4832_files/image044.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image044.png",
+            "size_bytes": 1037
+        },
+        {
+            "original_path": "4750-4999/4832_files/image045.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image045.png",
+            "size_bytes": 223
+        },
+        {
+            "original_path": "4750-4999/4832_files/image046.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image046.png",
+            "size_bytes": 1492
+        },
+        {
+            "original_path": "4750-4999/4832_files/image047.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image047.png",
+            "size_bytes": 1696
+        },
+        {
+            "original_path": "4750-4999/4832_files/image048.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image048.png",
+            "size_bytes": 208
+        },
+        {
+            "original_path": "4750-4999/4832_files/image049.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image049.png",
+            "size_bytes": 202
+        },
+        {
+            "original_path": "4750-4999/4832_files/image050.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image050.png",
+            "size_bytes": 689
+        },
+        {
+            "original_path": "4750-4999/4832_files/image051.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image051.png",
+            "size_bytes": 207
+        },
+        {
+            "original_path": "4750-4999/4832_files/image052.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image052.png",
+            "size_bytes": 206
+        },
+        {
+            "original_path": "4750-4999/4832_files/image053.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image053.png",
+            "size_bytes": 487
+        },
+        {
+            "original_path": "4750-4999/4832_files/image054.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image054.png",
+            "size_bytes": 209
+        },
+        {
+            "original_path": "4750-4999/4832_files/image055.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image055.png",
+            "size_bytes": 232
+        },
+        {
+            "original_path": "4750-4999/4832_files/image056.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image056.png",
+            "size_bytes": 242
+        },
+        {
+            "original_path": "4750-4999/4832_files/image057.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image057.png",
+            "size_bytes": 546
+        },
+        {
+            "original_path": "4750-4999/4832_files/image058.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image058.png",
+            "size_bytes": 270
+        },
+        {
+            "original_path": "4750-4999/4832_files/image059.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image059.png",
+            "size_bytes": 267
+        },
+        {
+            "original_path": "4750-4999/4832_files/image060.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image060.png",
+            "size_bytes": 282
+        },
+        {
+            "original_path": "4750-4999/4832_files/image061.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image061.png",
+            "size_bytes": 274
+        },
+        {
+            "original_path": "4750-4999/4832_files/image062.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image062.png",
+            "size_bytes": 272
+        },
+        {
+            "original_path": "4750-4999/4832_files/image063.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image063.png",
+            "size_bytes": 297
+        },
+        {
+            "original_path": "4750-4999/4832_files/image064.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image064.png",
+            "size_bytes": 279
+        },
+        {
+            "original_path": "4750-4999/4832_files/image065.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image065.png",
+            "size_bytes": 278
+        },
+        {
+            "original_path": "4750-4999/4832_files/image066.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image066.png",
+            "size_bytes": 806
+        },
+        {
+            "original_path": "4750-4999/4832_files/image067.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image067.png",
+            "size_bytes": 1131
+        },
+        {
+            "original_path": "4750-4999/4832_files/image068.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image068.png",
+            "size_bytes": 615
+        },
+        {
+            "original_path": "4750-4999/4832_files/image069.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image069.png",
+            "size_bytes": 208
+        },
+        {
+            "original_path": "4750-4999/4832_files/image070.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image070.png",
+            "size_bytes": 228
+        },
+        {
+            "original_path": "4750-4999/4832_files/image071.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image071.png",
+            "size_bytes": 211
+        },
+        {
+            "original_path": "4750-4999/4832_files/image072.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image072.png",
+            "size_bytes": 1060
+        },
+        {
+            "original_path": "4750-4999/4832_files/image073.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image073.png",
+            "size_bytes": 1312
+        },
+        {
+            "original_path": "4750-4999/4832_files/image074.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image074.png",
+            "size_bytes": 956
+        },
+        {
+            "original_path": "4750-4999/4832_files/image075.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image075.png",
+            "size_bytes": 401
+        },
+        {
+            "original_path": "4750-4999/4832_files/image076.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image076.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image077.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image077.png",
+            "size_bytes": 243
+        },
+        {
+            "original_path": "4750-4999/4832_files/image078.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image078.png",
+            "size_bytes": 271
+        },
+        {
+            "original_path": "4750-4999/4832_files/image079.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image079.png",
+            "size_bytes": 445
+        },
+        {
+            "original_path": "4750-4999/4832_files/image080.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image080.png",
+            "size_bytes": 523
+        },
+        {
+            "original_path": "4750-4999/4832_files/image081.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image081.png",
+            "size_bytes": 327
+        },
+        {
+            "original_path": "4750-4999/4832_files/image082.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image082.png",
+            "size_bytes": 334
+        },
+        {
+            "original_path": "4750-4999/4832_files/image083.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image083.png",
+            "size_bytes": 652
+        },
+        {
+            "original_path": "4750-4999/4832_files/image084.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image084.png",
+            "size_bytes": 703
+        },
+        {
+            "original_path": "4750-4999/4832_files/image085.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image085.png",
+            "size_bytes": 727
+        },
+        {
+            "original_path": "4750-4999/4832_files/image086.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image086.png",
+            "size_bytes": 443
+        },
+        {
+            "original_path": "4750-4999/4832_files/image087.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image087.png",
+            "size_bytes": 437
+        },
+        {
+            "original_path": "4750-4999/4832_files/image088.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image088.png",
+            "size_bytes": 783
+        },
+        {
+            "original_path": "4750-4999/4832_files/image089.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image089.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image090.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image090.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image091.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image091.png",
+            "size_bytes": 199
+        },
+        {
+            "original_path": "4750-4999/4832_files/image092.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image092.png",
+            "size_bytes": 225
+        },
+        {
+            "original_path": "4750-4999/4832_files/image093.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image093.png",
+            "size_bytes": 218
+        },
+        {
+            "original_path": "4750-4999/4832_files/image094.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image094.png",
+            "size_bytes": 202
+        },
+        {
+            "original_path": "4750-4999/4832_files/image095.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image095.png",
+            "size_bytes": 197
+        },
+        {
+            "original_path": "4750-4999/4832_files/image096.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image096.png",
+            "size_bytes": 364
+        },
+        {
+            "original_path": "4750-4999/4832_files/image097.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image097.png",
+            "size_bytes": 207
+        },
+        {
+            "original_path": "4750-4999/4832_files/image098.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image098.png",
+            "size_bytes": 208
+        },
+        {
+            "original_path": "4750-4999/4832_files/image099.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image099.png",
+            "size_bytes": 205
+        },
+        {
+            "original_path": "4750-4999/4832_files/image100.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image100.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image101.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image101.png",
+            "size_bytes": 208
+        },
+        {
+            "original_path": "4750-4999/4832_files/image102.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image102.png",
+            "size_bytes": 197
+        },
+        {
+            "original_path": "4750-4999/4832_files/image103.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image103.png",
+            "size_bytes": 199
+        },
+        {
+            "original_path": "4750-4999/4832_files/image104.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image104.png",
+            "size_bytes": 438
+        },
+        {
+            "original_path": "4750-4999/4832_files/image105.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image105.png",
+            "size_bytes": 379
+        },
+        {
+            "original_path": "4750-4999/4832_files/image106.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image106.png",
+            "size_bytes": 369
+        },
+        {
+            "original_path": "4750-4999/4832_files/image107.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image107.png",
+            "size_bytes": 364
+        },
+        {
+            "original_path": "4750-4999/4832_files/image108.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image108.png",
+            "size_bytes": 289
+        },
+        {
+            "original_path": "4750-4999/4832_files/image109.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image109.png",
+            "size_bytes": 266
+        },
+        {
+            "original_path": "4750-4999/4832_files/image110.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image110.png",
+            "size_bytes": 626
+        },
+        {
+            "original_path": "4750-4999/4832_files/image111.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image111.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image112.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image112.png",
+            "size_bytes": 478
+        },
+        {
+            "original_path": "4750-4999/4832_files/image113.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image113.png",
+            "size_bytes": 187
+        },
+        {
+            "original_path": "4750-4999/4832_files/image114.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image114.png",
+            "size_bytes": 186
+        },
+        {
+            "original_path": "4750-4999/4832_files/image115.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image115.png",
+            "size_bytes": 196
+        },
+        {
+            "original_path": "4750-4999/4832_files/image116.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image116.png",
+            "size_bytes": 417
+        },
+        {
+            "original_path": "4750-4999/4832_files/image117.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image117.png",
+            "size_bytes": 832
+        },
+        {
+            "original_path": "4750-4999/4832_files/image118.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image118.png",
+            "size_bytes": 176
+        },
+        {
+            "original_path": "4750-4999/4832_files/image119.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image119.png",
+            "size_bytes": 177
+        },
+        {
+            "original_path": "4750-4999/4832_files/image120.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image120.png",
+            "size_bytes": 177
+        },
+        {
+            "original_path": "4750-4999/4832_files/image121.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image121.png",
+            "size_bytes": 474
+        },
+        {
+            "original_path": "4750-4999/4832_files/image122.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image122.png",
+            "size_bytes": 643
+        },
+        {
+            "original_path": "4750-4999/4832_files/image123.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image123.png",
+            "size_bytes": 673
+        },
+        {
+            "original_path": "4750-4999/4832_files/image124.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image124.png",
+            "size_bytes": 348
+        },
+        {
+            "original_path": "4750-4999/4832_files/image125.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image125.png",
+            "size_bytes": 289
+        },
+        {
+            "original_path": "4750-4999/4832_files/image126.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image126.png",
+            "size_bytes": 708
+        },
+        {
+            "original_path": "4750-4999/4832_files/image127.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image127.png",
+            "size_bytes": 284
+        },
+        {
+            "original_path": "4750-4999/4832_files/image128.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image128.png",
+            "size_bytes": 836
+        },
+        {
+            "original_path": "4750-4999/4832_files/image129.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image129.png",
+            "size_bytes": 226
+        },
+        {
+            "original_path": "4750-4999/4832_files/image130.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image130.png",
+            "size_bytes": 817
+        },
+        {
+            "original_path": "4750-4999/4832_files/image131.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image131.png",
+            "size_bytes": 745
+        },
+        {
+            "original_path": "4750-4999/4832_files/image132.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image132.png",
+            "size_bytes": 305
+        },
+        {
+            "original_path": "4750-4999/4832_files/image133.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image133.png",
+            "size_bytes": 631
+        },
+        {
+            "original_path": "4750-4999/4832_files/image134.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image134.png",
+            "size_bytes": 554
+        },
+        {
+            "original_path": "4750-4999/4832_files/image135.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image135.png",
+            "size_bytes": 545
+        },
+        {
+            "original_path": "4750-4999/4832_files/image136.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image136.png",
+            "size_bytes": 292
+        },
+        {
+            "original_path": "4750-4999/4832_files/image137.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image137.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image138.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image138.png",
+            "size_bytes": 162
+        },
+        {
+            "original_path": "4750-4999/4832_files/image139.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image139.png",
+            "size_bytes": 315
+        },
+        {
+            "original_path": "4750-4999/4832_files/image140.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image140.png",
+            "size_bytes": 518
+        },
+        {
+            "original_path": "4750-4999/4832_files/image141.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image141.png",
+            "size_bytes": 243
+        },
+        {
+            "original_path": "4750-4999/4832_files/image142.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image142.png",
+            "size_bytes": 464
+        },
+        {
+            "original_path": "4750-4999/4832_files/image143.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image143.png",
+            "size_bytes": 288
+        },
+        {
+            "original_path": "4750-4999/4832_files/image144.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image144.png",
+            "size_bytes": 186
+        },
+        {
+            "original_path": "4750-4999/4832_files/image145.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image145.png",
+            "size_bytes": 365
+        },
+        {
+            "original_path": "4750-4999/4832_files/image146.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image146.png",
+            "size_bytes": 330
+        },
+        {
+            "original_path": "4750-4999/4832_files/image147.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image147.png",
+            "size_bytes": 213
+        },
+        {
+            "original_path": "4750-4999/4832_files/image148.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image148.png",
+            "size_bytes": 206
+        },
+        {
+            "original_path": "4750-4999/4832_files/image149.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image149.png",
+            "size_bytes": 241
+        },
+        {
+            "original_path": "4750-4999/4832_files/image150.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image150.png",
+            "size_bytes": 249
+        },
+        {
+            "original_path": "4750-4999/4832_files/image151.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image151.png",
+            "size_bytes": 249
+        },
+        {
+            "original_path": "4750-4999/4832_files/image152.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image152.png",
+            "size_bytes": 280
+        },
+        {
+            "original_path": "4750-4999/4832_files/image153.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image153.png",
+            "size_bytes": 291
+        },
+        {
+            "original_path": "4750-4999/4832_files/image154.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image154.png",
+            "size_bytes": 242
+        },
+        {
+            "original_path": "4750-4999/4832_files/image155.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image155.png",
+            "size_bytes": 240
+        },
+        {
+            "original_path": "4750-4999/4832_files/image156.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image156.png",
+            "size_bytes": 308
+        },
+        {
+            "original_path": "4750-4999/4832_files/image157.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image157.png",
+            "size_bytes": 431
+        },
+        {
+            "original_path": "4750-4999/4832_files/image158.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image158.png",
+            "size_bytes": 623
+        },
+        {
+            "original_path": "4750-4999/4832_files/image159.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image159.png",
+            "size_bytes": 629
+        },
+        {
+            "original_path": "4750-4999/4832_files/image160.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image160.png",
+            "size_bytes": 631
+        },
+        {
+            "original_path": "4750-4999/4832_files/image161.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image161.png",
+            "size_bytes": 189
+        },
+        {
+            "original_path": "4750-4999/4832_files/image162.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image162.png",
+            "size_bytes": 189
+        },
+        {
+            "original_path": "4750-4999/4832_files/image163.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image163.png",
+            "size_bytes": 374
+        },
+        {
+            "original_path": "4750-4999/4832_files/image164.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image164.png",
+            "size_bytes": 325
+        },
+        {
+            "original_path": "4750-4999/4832_files/image165.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image165.png",
+            "size_bytes": 228
+        },
+        {
+            "original_path": "4750-4999/4832_files/image166.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image166.png",
+            "size_bytes": 237
+        },
+        {
+            "original_path": "4750-4999/4832_files/image167.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image167.png",
+            "size_bytes": 242
+        },
+        {
+            "original_path": "4750-4999/4832_files/image168.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image168.png",
+            "size_bytes": 214
+        },
+        {
+            "original_path": "4750-4999/4832_files/image169.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image169.png",
+            "size_bytes": 222
+        },
+        {
+            "original_path": "4750-4999/4832_files/image170.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image170.png",
+            "size_bytes": 240
+        },
+        {
+            "original_path": "4750-4999/4832_files/image171.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image171.png",
+            "size_bytes": 530
+        },
+        {
+            "original_path": "4750-4999/4832_files/image172.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image172.png",
+            "size_bytes": 640
+        },
+        {
+            "original_path": "4750-4999/4832_files/image173.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image173.png",
+            "size_bytes": 217
+        },
+        {
+            "original_path": "4750-4999/4832_files/image174.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image174.png",
+            "size_bytes": 644
+        },
+        {
+            "original_path": "4750-4999/4832_files/image175.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image175.png",
+            "size_bytes": 205
+        },
+        {
+            "original_path": "4750-4999/4832_files/image176.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image176.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image177.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image177.png",
+            "size_bytes": 315
+        },
+        {
+            "original_path": "4750-4999/4832_files/image178.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image178.png",
+            "size_bytes": 281
+        },
+        {
+            "original_path": "4750-4999/4832_files/image179.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image179.png",
+            "size_bytes": 178
+        },
+        {
+            "original_path": "4750-4999/4832_files/image180.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image180.png",
+            "size_bytes": 2301
+        },
+        {
+            "original_path": "4750-4999/4832_files/image181.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image181.png",
+            "size_bytes": 4174
+        },
+        {
+            "original_path": "4750-4999/4832_files/image182.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image182.png",
+            "size_bytes": 534
+        },
+        {
+            "original_path": "4750-4999/4832_files/image183.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image183.png",
+            "size_bytes": 522
+        },
+        {
+            "original_path": "4750-4999/4832_files/image184.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image184.png",
+            "size_bytes": 534
+        },
+        {
+            "original_path": "4750-4999/4832_files/image185.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image185.png",
+            "size_bytes": 528
+        },
+        {
+            "original_path": "4750-4999/4832_files/image186.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image186.png",
+            "size_bytes": 276
+        },
+        {
+            "original_path": "4750-4999/4832_files/image187.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image187.png",
+            "size_bytes": 444
+        },
+        {
+            "original_path": "4750-4999/4832_files/image188.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image188.png",
+            "size_bytes": 1385
+        },
+        {
+            "original_path": "4750-4999/4832_files/image189.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image189.png",
+            "size_bytes": 404
+        },
+        {
+            "original_path": "4750-4999/4832_files/image190.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image190.png",
+            "size_bytes": 403
+        },
+        {
+            "original_path": "4750-4999/4832_files/image191.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image191.png",
+            "size_bytes": 396
+        },
+        {
+            "original_path": "4750-4999/4832_files/image192.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image192.png",
+            "size_bytes": 397
+        },
+        {
+            "original_path": "4750-4999/4832_files/image193.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image193.png",
+            "size_bytes": 505
+        },
+        {
+            "original_path": "4750-4999/4832_files/image194.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image194.png",
+            "size_bytes": 928
+        },
+        {
+            "original_path": "4750-4999/4832_files/image195.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image195.png",
+            "size_bytes": 546
+        },
+        {
+            "original_path": "4750-4999/4832_files/image196.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image196.gif",
+            "size_bytes": 10741
+        },
+        {
+            "original_path": "4750-4999/4832_files/image197.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image197.png",
+            "size_bytes": 190
+        },
+        {
+            "original_path": "4750-4999/4832_files/image198.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image198.gif",
+            "size_bytes": 73
+        },
+        {
+            "original_path": "4750-4999/4832_files/image199.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image199.png",
+            "size_bytes": 3024
+        },
+        {
+            "original_path": "4750-4999/4832_files/image200.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image200.gif",
+            "size_bytes": 1232
+        },
+        {
+            "original_path": "4750-4999/4832_files/image201.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image201.png",
+            "size_bytes": 3205
+        },
+        {
+            "original_path": "4750-4999/4832_files/image202.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image202.png",
+            "size_bytes": 762
+        },
+        {
+            "original_path": "4750-4999/4832_files/image203.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image203.png",
+            "size_bytes": 349
+        },
+        {
+            "original_path": "4750-4999/4832_files/image204.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image204.png",
+            "size_bytes": 556
+        },
+        {
+            "original_path": "4750-4999/4832_files/image205.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image205.png",
+            "size_bytes": 553
+        },
+        {
+            "original_path": "4750-4999/4832_files/image206.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image206.png",
+            "size_bytes": 241
+        },
+        {
+            "original_path": "4750-4999/4832_files/image207.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image207.png",
+            "size_bytes": 372
+        },
+        {
+            "original_path": "4750-4999/4832_files/image208.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image208.png",
+            "size_bytes": 440
+        },
+        {
+            "original_path": "4750-4999/4832_files/image209.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image209.png",
+            "size_bytes": 276
+        },
+        {
+            "original_path": "4750-4999/4832_files/image210.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image210.png",
+            "size_bytes": 366
+        },
+        {
+            "original_path": "4750-4999/4832_files/image211.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image211.png",
+            "size_bytes": 351
+        },
+        {
+            "original_path": "4750-4999/4832_files/image212.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image212.png",
+            "size_bytes": 650
+        },
+        {
+            "original_path": "4750-4999/4832_files/image213.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image213.png",
+            "size_bytes": 739
+        },
+        {
+            "original_path": "4750-4999/4832_files/image214.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image214.png",
+            "size_bytes": 245
+        },
+        {
+            "original_path": "4750-4999/4832_files/image215.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image215.png",
+            "size_bytes": 316
+        },
+        {
+            "original_path": "4750-4999/4832_files/image216.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image216.png",
+            "size_bytes": 319
+        },
+        {
+            "original_path": "4750-4999/4832_files/image217.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image217.png",
+            "size_bytes": 238
+        },
+        {
+            "original_path": "4750-4999/4832_files/image218.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image218.gif",
+            "size_bytes": 4662
+        },
+        {
+            "original_path": "4750-4999/4832_files/image219.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image219.png",
+            "size_bytes": 4212
+        },
+        {
+            "original_path": "4750-4999/4832_files/image220.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image220.png",
+            "size_bytes": 2589
+        },
+        {
+            "original_path": "4750-4999/4832_files/image221.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image221.gif",
+            "size_bytes": 3244
+        },
+        {
+            "original_path": "4750-4999/4832_files/image222.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image222.png",
+            "size_bytes": 3921
+        },
+        {
+            "original_path": "4750-4999/4832_files/image223.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image223.png",
+            "size_bytes": 6938
+        },
+        {
+            "original_path": "4750-4999/4832_files/image224.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image224.png",
+            "size_bytes": 2963
+        },
+        {
+            "original_path": "4750-4999/4832_files/image225.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image225.png",
+            "size_bytes": 735
+        },
+        {
+            "original_path": "4750-4999/4832_files/image226.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image226.png",
+            "size_bytes": 341
+        },
+        {
+            "original_path": "4750-4999/4832_files/image227.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image227.png",
+            "size_bytes": 552
+        },
+        {
+            "original_path": "4750-4999/4832_files/image228.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image228.png",
+            "size_bytes": 392
+        },
+        {
+            "original_path": "4750-4999/4832_files/image229.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image229.png",
+            "size_bytes": 348
+        },
+        {
+            "original_path": "4750-4999/4832_files/image230.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image230.png",
+            "size_bytes": 343
+        },
+        {
+            "original_path": "4750-4999/4832_files/image231.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image231.png",
+            "size_bytes": 612
+        },
+        {
+            "original_path": "4750-4999/4832_files/image232.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image232.png",
+            "size_bytes": 318
+        },
+        {
+            "original_path": "4750-4999/4832_files/image233.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image233.png",
+            "size_bytes": 246
+        },
+        {
+            "original_path": "4750-4999/4832_files/image234.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image234.png",
+            "size_bytes": 245
+        },
+        {
+            "original_path": "4750-4999/4832_files/image235.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image235.png",
+            "size_bytes": 237
+        },
+        {
+            "original_path": "4750-4999/4832_files/image236.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image236.png",
+            "size_bytes": 318
+        },
+        {
+            "original_path": "4750-4999/4832_files/image237.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image237.png",
+            "size_bytes": 736
+        },
+        {
+            "original_path": "4750-4999/4832_files/image238.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image238.png",
+            "size_bytes": 357
+        },
+        {
+            "original_path": "4750-4999/4832_files/image239.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image239.png",
+            "size_bytes": 650
+        },
+        {
+            "original_path": "4750-4999/4832_files/image240.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image240.gif",
+            "size_bytes": 6564
+        },
+        {
+            "original_path": "4750-4999/4832_files/image241.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image241.png",
+            "size_bytes": 3112
+        },
+        {
+            "original_path": "4750-4999/4832_files/image242.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image242.png",
+            "size_bytes": 722
+        },
+        {
+            "original_path": "4750-4999/4832_files/image243.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image243.png",
+            "size_bytes": 376
+        },
+        {
+            "original_path": "4750-4999/4832_files/image244.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image244.png",
+            "size_bytes": 360
+        },
+        {
+            "original_path": "4750-4999/4832_files/image245.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image245.png",
+            "size_bytes": 391
+        },
+        {
+            "original_path": "4750-4999/4832_files/image246.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image246.png",
+            "size_bytes": 608
+        },
+        {
+            "original_path": "4750-4999/4832_files/image247.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image247.png",
+            "size_bytes": 606
+        },
+        {
+            "original_path": "4750-4999/4832_files/image248.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image248.png",
+            "size_bytes": 241
+        },
+        {
+            "original_path": "4750-4999/4832_files/image249.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image249.png",
+            "size_bytes": 243
+        },
+        {
+            "original_path": "4750-4999/4832_files/image250.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image250.png",
+            "size_bytes": 319
+        },
+        {
+            "original_path": "4750-4999/4832_files/image251.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image251.png",
+            "size_bytes": 286
+        },
+        {
+            "original_path": "4750-4999/4832_files/image252.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image252.gif",
+            "size_bytes": 3869
+        },
+        {
+            "original_path": "4750-4999/4832_files/image253.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image253.png",
+            "size_bytes": 3146
+        },
+        {
+            "original_path": "4750-4999/4832_files/image254.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image254.png",
+            "size_bytes": 804
+        },
+        {
+            "original_path": "4750-4999/4832_files/image255.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image255.png",
+            "size_bytes": 1173
+        },
+        {
+            "original_path": "4750-4999/4832_files/image256.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image256.png",
+            "size_bytes": 342
+        },
+        {
+            "original_path": "4750-4999/4832_files/image257.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image257.png",
+            "size_bytes": 667
+        },
+        {
+            "original_path": "4750-4999/4832_files/image258.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image258.png",
+            "size_bytes": 440
+        },
+        {
+            "original_path": "4750-4999/4832_files/image259.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image259.png",
+            "size_bytes": 270
+        },
+        {
+            "original_path": "4750-4999/4832_files/image260.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image260.png",
+            "size_bytes": 236
+        },
+        {
+            "original_path": "4750-4999/4832_files/image261.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image261.png",
+            "size_bytes": 243
+        },
+        {
+            "original_path": "4750-4999/4832_files/image262.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image262.png",
+            "size_bytes": 292
+        },
+        {
+            "original_path": "4750-4999/4832_files/image263.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image263.png",
+            "size_bytes": 346
+        },
+        {
+            "original_path": "4750-4999/4832_files/image264.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image264.png",
+            "size_bytes": 701
+        },
+        {
+            "original_path": "4750-4999/4832_files/image265.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image265.png",
+            "size_bytes": 3095
+        },
+        {
+            "original_path": "4750-4999/4832_files/image266.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image266.png",
+            "size_bytes": 741
+        },
+        {
+            "original_path": "4750-4999/4832_files/image267.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image267.png",
+            "size_bytes": 428
+        },
+        {
+            "original_path": "4750-4999/4832_files/image268.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image268.png",
+            "size_bytes": 430
+        },
+        {
+            "original_path": "4750-4999/4832_files/image269.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image269.png",
+            "size_bytes": 651
+        },
+        {
+            "original_path": "4750-4999/4832_files/image270.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image270.png",
+            "size_bytes": 654
+        },
+        {
+            "original_path": "4750-4999/4832_files/image271.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image271.png",
+            "size_bytes": 383
+        },
+        {
+            "original_path": "4750-4999/4832_files/image272.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image272.png",
+            "size_bytes": 300
+        },
+        {
+            "original_path": "4750-4999/4832_files/image273.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image273.png",
+            "size_bytes": 240
+        },
+        {
+            "original_path": "4750-4999/4832_files/image274.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image274.png",
+            "size_bytes": 260
+        },
+        {
+            "original_path": "4750-4999/4832_files/image275.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image275.png",
+            "size_bytes": 292
+        },
+        {
+            "original_path": "4750-4999/4832_files/image276.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image276.png",
+            "size_bytes": 628
+        },
+        {
+            "original_path": "4750-4999/4832_files/image277.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image277.png",
+            "size_bytes": 321
+        },
+        {
+            "original_path": "4750-4999/4832_files/image278.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image278.png",
+            "size_bytes": 704
+        },
+        {
+            "original_path": "4750-4999/4832_files/image279.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image279.png",
+            "size_bytes": 671
+        },
+        {
+            "original_path": "4750-4999/4832_files/image280.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image280.gif",
+            "size_bytes": 4379
+        },
+        {
+            "original_path": "4750-4999/4832_files/image281.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image281.gif",
+            "size_bytes": 5277
+        },
+        {
+            "original_path": "4750-4999/4832_files/image282.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image282.png",
+            "size_bytes": 7830
+        },
+        {
+            "original_path": "4750-4999/4832_files/image283.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image283.png",
+            "size_bytes": 6502
+        },
+        {
+            "original_path": "4750-4999/4832_files/image284.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image284.gif",
+            "size_bytes": 4430
+        },
+        {
+            "original_path": "4750-4999/4832_files/image285.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image285.gif",
+            "size_bytes": 3999
+        },
+        {
+            "original_path": "4750-4999/4832_files/image286.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image286.png",
+            "size_bytes": 3185
+        },
+        {
+            "original_path": "4750-4999/4832_files/image287.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image287.gif",
+            "size_bytes": 1259
+        },
+        {
+            "original_path": "4750-4999/4832_files/image288.png",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image288.png",
+            "size_bytes": 31167
+        },
+        {
+            "original_path": "4750-4999/4832_files/image289.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image289.gif",
+            "size_bytes": 2186
+        },
+        {
+            "original_path": "4750-4999/4832_files/image290.emz",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image290.emz",
+            "size_bytes": 1005
+        },
+        {
+            "original_path": "4750-4999/4832_files/image291.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image291.gif",
+            "size_bytes": 951
+        },
+        {
+            "original_path": "4750-4999/4832_files/image292.emz",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image292.emz",
+            "size_bytes": 7874
+        },
+        {
+            "original_path": "4750-4999/4832_files/image293.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image293.gif",
+            "size_bytes": 27290
+        },
+        {
+            "original_path": "4750-4999/4832_files/image294.emz",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image294.emz",
+            "size_bytes": 12678
+        },
+        {
+            "original_path": "4750-4999/4832_files/image295.gif",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\image295.gif",
+            "size_bytes": 23700
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet001.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet001.htm",
+            "size_bytes": 67387
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet002.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet002.htm",
+            "size_bytes": 714965
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet003.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet003.htm",
+            "size_bytes": 325438
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet004.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet004.htm",
+            "size_bytes": 87144
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet005.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet005.htm",
+            "size_bytes": 56966
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet006.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet006.htm",
+            "size_bytes": 69934
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet007.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet007.htm",
+            "size_bytes": 64484
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet008.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet008.htm",
+            "size_bytes": 61934
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet009.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet009.htm",
+            "size_bytes": 53512
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet010.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet010.htm",
+            "size_bytes": 53136
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet011.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet011.htm",
+            "size_bytes": 76850
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet012.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet012.htm",
+            "size_bytes": 94299
+        },
+        {
+            "original_path": "4750-4999/4832_files/sheet013.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\sheet013.htm",
+            "size_bytes": 78597
+        },
+        {
+            "original_path": "4750-4999/4832_files/stylesheet.css",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\stylesheet.css",
+            "size_bytes": 95653
+        },
+        {
+            "original_path": "4750-4999/4832_files/tabstrip.htm",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\tabstrip.htm",
+            "size_bytes": 2990
+        },
+        {
+            "original_path": "4750-4999/4832_files/Thumbs.db",
+            "restored_path": "datasets\\metadata\\configurations\\restored\\4832\\4750-4999\\4832_files\\Thumbs.db",
+            "size_bytes": 2560
+        }
+    ]
+}
