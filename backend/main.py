@@ -14,7 +14,7 @@ from src.evaluate import run
 
 class Scenario(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
-    name: Literal["fixed", "pressure", "actuated", "ppo", "dqn"] = "fixed"
+    name: Literal["fixed", "pressure", "actuated", "ppo", "dqn", "shared_ppo"] = "fixed"
     demand: int = Field(400, ge=0, le=1200)
     seed: int = Field(91001, ge=1, le=2147483646)
     duration: int = Field(300, ge=10, le=1800, multiple_of=10)
@@ -22,6 +22,9 @@ class Scenario(BaseModel):
     v: float = Field(0, ge=-12, le=12)
     n: int = Field(2, ge=2, le=4)
     truck: float = Field(0.1, ge=0, le=1)
+    demand_profile: Literal["weekday","weekend"] | None = None
+    start_time: str = Field("08:00", pattern=r"^(?:[01][0-9]|2[0-3]):[0-5][0-9]$")
+    demand_scale: float = Field(1.,ge=0,le=3)
     closure: bool = False
     weight: float = Field(1, ge=0, le=3)
 
@@ -110,6 +113,18 @@ def start(cfg: Scenario):
             cfg.n != 2 or not Path("models/" + cfg.name + ".npz").exists()
         ):
             raise HTTPException(422, "Select a 2×2 grid and a trained checkpoint")
+        if cfg.name == "shared_ppo":
+            try:
+                from src.shared_ppo import SharedPPO
+                SharedPPO.load()
+            except Exception as exc:
+                raise HTTPException(422, "Train or supply a compatible shared PPO checkpoint first") from exc
+        if cfg.demand_profile:
+            from src.demand import DemandProfile
+            try:
+                DemandProfile(cfg.demand_profile,cfg.start_time,cfg.demand_scale)
+            except (ValueError,OSError) as exc:
+                raise HTTPException(422,str(exc)) from exc
         sid = uuid.uuid4().hex
         status = "Running"
         frame = {}
@@ -150,6 +165,8 @@ def results():
 
     return dict(
         summary=read("summary"),
+        advanced={"shared_ppo":Path("models/shared_ppo.npz").exists(),
+                  "training":read("shared_ppo")},
         training={k: read(k) for k in ["ppo", "dqn"]},
         models=[k for k in ["ppo", "dqn"] if Path("models/" + k + ".npz").exists()],
     )
