@@ -1,6 +1,11 @@
+"""Variable grid cooperative environment, independent of any RL framework.
+
+Observation rows follow sorted City.ids; local actor shares its weights across rows.
+The global scalar team reward is used by all agents. One joint step = 10 SUMO ticks.
+"""
 import numpy as np
 from numbers import Integral
-from src.reward import RewardWeights, components
+from src.reward import RewardWeights, components, IntervalReward
 from src.signal_safety import DECISION_SECONDS
 
 FEATURES = ("queue_ns","queue_ew","pressure_ns","pressure_ew","phase","age",
@@ -35,13 +40,16 @@ def encode_actions(actions, n):
     return sum(int(v)<<i for i,v in enumerate(a))
 
 class MultiAgentEnv:
-    def __init__(self, n=2, duration=300, weights=None, city_factory=None):
+    def __init__(self, n=2, duration=300, weights=None, city_factory=None, reward_version=2):
         if isinstance(n,bool) or not isinstance(n,Integral) or not 2<=n<=4:
             raise ValueError("Supported synthetic grid sides: 2–4")
         if isinstance(duration,bool) or not isinstance(duration,Integral) or not 10<=duration<=1800 or duration%10:
             raise ValueError("Duration must be 10–1800, divisible by 10")
         self.n,self.duration=int(n),int(duration)
         self.weights=weights or RewardWeights()
+        if reward_version not in (1, 2):
+            raise ValueError('Unsupported reward version')
+        self.reward_version=reward_version
         self.factory=city_factory
         self.city=None
         self.done=True
@@ -51,6 +59,7 @@ class MultiAgentEnv:
         if self.factory is None:
             from src.city import City
             factory=City
+            scenario.setdefault('strict_signals', self.reward_version == 2)
         else:
             factory=self.factory
         self.city=factory(n=self.n,duration=self.duration,seed=seed,**scenario)
@@ -70,10 +79,12 @@ class MultiAgentEnv:
         c=self.city
         mask=encode_actions(actions,len(c.ids))
         previous=(c.green.copy(),c.arrived)
+        interval=IntervalReward(c,self.weights) if self.reward_version==2 else None
         for _ in range(DECISION_SECONDS):
             c.tick(mask)
-        rewards=components(c,previous,self.weights)
+            if interval is not None: interval.tick(c)
         self.done=c.t>=self.duration
+        rewards=interval.finish(c,self.done) if interval is not None else components(c,previous,self.weights)
         return observe(c),sum(rewards.values()),self.done,False,{"terms":rewards,"mask":mask,"time":c.t}
 
     def close(self):
