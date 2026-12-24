@@ -1,9 +1,13 @@
+"""One isolated SUMO instance per process. Coordinates are metres east and north."""
+
 import math, random, tempfile
 import os
 import sys
 from pathlib import Path
 import numpy as np
-from src.signal_safety import safe_target, validate_mask, AMBER_SECONDS
+from src.signal_safety import validate_mask, AMBER_SECONDS, SafetyAudit, validate_program
+from xml.etree import ElementTree as ET
+import hashlib
 
 
 def generate(folder, n=2, duration=300, demand=400, truck=0.1, seed=1, closure=False,
@@ -97,7 +101,7 @@ def advance(c, source, u, v, k=8, loss=0.002):
 
 
 class City:
-    def __init__(self, seed=1, n=2, u=2, v=0, live=False, **kw):
+    def __init__(self, seed=1, n=2, u=2, v=0, live=False, strict_signals=False, **kw):
         backend = os.environ.get("ECOTWIN_SUMO_BACKEND", "auto").strip().lower()
         if backend not in {"auto", "traci", "libsumo"}:
             raise ValueError("ECOTWIN_SUMO_BACKEND must be auto, traci or libsumo")
@@ -111,6 +115,24 @@ class City:
         self.s = s
         self.tmp = tempfile.TemporaryDirectory()
         generate(self.tmp.name, n=n, seed=seed, **kw)
+        route_path = Path(self.tmp.name) / "traffic.rou.xml"
+        self.scheduled = len(ET.parse(route_path).getroot().findall("vehicle"))
+        self.route_sha256 = hashlib.sha256(route_path.read_bytes()).hexdigest()
+        self.departed = 0
+        self.stopped_seconds = 0
+        self.travel_times = []
+        self.signal_audit = SafetyAudit()
+        self.strict_signals = strict_signals
+        if strict_signals:
+            try:
+                logics = ET.parse(Path(self.tmp.name) / "grid.xml").getroot().findall("tlLogic")
+                if len(logics) != n*n or len({logic.get("id") for logic in logics}) != n*n:
+                    raise ValueError("Expected one signal program per synthetic junction")
+                for logic in logics:
+                    validate_program([p.attrib["state"] for p in logic.findall("phase")])
+            except Exception:
+                self.tmp.cleanup()
+                raise
         s.start(
             [
                 "sumo",
@@ -146,23 +168,34 @@ class City:
             a = validate_mask(a, len(self.ids))
             self.last = a
             for i, j in enumerate(self.ids):
-                target = safe_target((a >> i) & 1, self.green[i], self.age[i])
+                target = self.signal_audit.decide((a >> i) & 1, self.green[i], self.age[i])
                 if target != self.green[i]:
                     s.trafficlight.setPhase(j, 2 * self.green[i] + 1)
+                    if self.strict_signals:
+                        s.trafficlight.setPhaseDuration(j, 100000)
                     self.green[i] = target
                     self.age[i] = -AMBER_SECONDS
         for i, j in enumerate(self.ids):
             if self.age[i] == 0:
                 s.trafficlight.setPhase(j, 2 * self.green[i])
                 s.trafficlight.setPhaseDuration(j, 100000)
+            if self.age[i] < 0:
+                self.signal_audit.amber_ticks += 1
+            if self.strict_signals:
+                expected = 2 * self.green[i] if self.age[i] >= 0 else 2 * (1-self.green[i]) + 1
+                if s.trafficlight.getPhase(j) != expected:
+                    raise RuntimeError(f"Unexpected traffic signal phase at {j}")
             self.age[i] += 1
         s.simulationStep()
         self.t += 1
         for x in s.simulation.getDepartedIDList():
+            self.departed += 1
             self.entry[x] = self.t
         for x in s.simulation.getArrivedIDList():
             self.arrived += 1
-            self.travel += self.t - self.entry.pop(x, self.t)
+            elapsed = self.t - self.entry.pop(x, self.t)
+            self.travel += elapsed
+            self.travel_times.append(elapsed)
         src = np.zeros_like(self.c)
         self.cars = []
         self.wait = 0
@@ -170,12 +203,14 @@ class City:
             x, y = s.vehicle.getPosition(name)
             e = max(0.0, s.vehicle.getCO2Emission(name))
             src[int(y // 20), int(x // 20)] += e
+            speed = s.vehicle.getSpeed(name)
+            self.stopped_seconds += int(speed < 0.1)
             self.cars.append(
                 [
                     round(x, 2),
                     round(y, 2),
                     round(e, 1),
-                    round(s.vehicle.getSpeed(name), 2),
+                    round(speed, 2),
                 ]
             )
             self.wait += s.vehicle.getWaitingTime(name)
