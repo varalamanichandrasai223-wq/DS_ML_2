@@ -1,7 +1,6 @@
 from pathlib import Path
 import time, csv, json
 import numpy as np
-from src.env import obs, terms
 from src.city import City
 from functools import lru_cache
 
@@ -15,6 +14,7 @@ def policy(name):
 
 def choose(c, name):
     if name in ["ppo", "dqn", "traffic"]:
+        from src.env import obs
         return policy(name)(obs(c))
     if name == "fixed":
         return (c.t // 30 % 2) * ((1 << len(c.ids)) - 1)
@@ -25,28 +25,44 @@ def choose(c, name):
     )
 
 
-def run(name="fixed", duration=300, live=False, weight=1, **kwargs):
+def run(name="fixed", duration=300, live=False, weight=1, shared_checkpoint=None, **kwargs):
     if name in ["ppo", "dqn", "traffic"]:
         if kwargs.get("n", 2) != 2:
             raise ValueError("Models require a 2 by 2 grid")
         policy(name)
+    shared = None
+    if name == "shared_ppo":
+        from src.shared_ppo import SharedPPO
+        from src.multi_agent_env import observe, encode_actions
+        from src.reward import components, IntervalReward
+        shared = SharedPPO.load(shared_checkpoint) if shared_checkpoint else SharedPPO.load()
+        if shared.reward_version == 2:
+            if duration % 10: raise ValueError("Shared PPO v2 duration must be divisible by 10")
+            kwargs.setdefault("strict_signals", True)
+    if shared is None:
+        from src.env import terms
+    from src.phase3_metrics import metrics as phase3_metrics
     c = City(duration=duration, live=live, **kwargs)
     start = time.perf_counter()
     waits = queue = maxq = peak = mean = area = hot = reward = delay = 0
     breakdown = {}
+    imbalance_sum = 0.
     try:
         for t in range(duration):
             if t % 10 == 0:
                 now = time.perf_counter()
-                a = choose(c, name)
+                a = encode_actions(shared.act(observe(c))[0],len(c.ids)) if shared else choose(c, name)
                 delay += time.perf_counter() - now
                 prev = c.green.copy(), c.arrived
+                interval = IntervalReward(c, shared.weights) if shared and shared.reward_version == 2 else None
             c.tick(a)
+            if interval is not None: interval.tick(c)
             if c.t % 10 == 0:
-                breakdown = terms(c, prev, weight)
+                breakdown = interval.finish(c, c.t == duration) if interval is not None else components(c, prev, shared.weights) if shared else terms(c, prev, weight)
                 reward += sum(breakdown.values())
             waits += c.wait
             queue += c.q.sum()
+            imbalance_sum += float(c.q.std())
             maxq = max(maxq, c.q.max())
             peak = max(peak, c.c.max())
             mean += c.c.mean()
@@ -59,6 +75,7 @@ def run(name="fixed", duration=300, live=False, weight=1, **kwargs):
                     wait=waits / k,
                     queue=float(queue / k),
                     maxQueue=float(maxq),
+                    approach_queue_std_mean=imbalance_sum/k,
                     completed=c.arrived,
                     perHour=c.arrived * 3600 / k,
                     travel=c.travel / c.arrived if c.arrived else None,
@@ -69,6 +86,7 @@ def run(name="fixed", duration=300, live=False, weight=1, **kwargs):
                     reward=reward,
                     decisionMs=1000 * delay / ((k + 9) // 10),
                     simSpeed=k / (time.perf_counter() - start),
+                    **phase3_metrics(c),
                 )
                 yield dict(
                     time=k,
@@ -91,6 +109,7 @@ def run(name="fixed", duration=300, live=False, weight=1, **kwargs):
                     action=a,
                     terms=breakdown,
                     rate=c.rate,
+                    route_sha256=c.route_sha256,
                 )
     finally:
         c.close()
