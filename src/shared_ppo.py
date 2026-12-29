@@ -1,8 +1,3 @@
-"""NumPy parameter-sharing PPO (binary local actor, pooled global critic).
-
-Per-agent clipped ratios with shared team advantages, not joint-ratio PPO or
-a claim of full MAPPO/RLlib equivalence. No new runtime dependencies.
-"""
 import json
 from pathlib import Path
 from dataclasses import asdict
@@ -73,7 +68,7 @@ class SharedPPO:
 
     def update(self, observations, actions, old_logs, rewards, values, lr=.0005,
                epochs=4, clip=.2, entropy=.01, target_kl=.02, gamma=.97, lam=.95,
-               max_grad_norm=.5):
+               max_grad_norm=.5, episode_lengths=None):
         """Full-batch PPO, atomic update with KL trust guard and Huber critic."""
         if not (0<lr<=.1 and 1<=epochs<=100 and 0<clip<1 and
                 0<=entropy<=1 and 0<target_kl<=1 and 0<max_grad_norm<=10):
@@ -87,7 +82,25 @@ class SharedPPO:
                     not np.isin(a,[0,1]).all() or not np.isfinite(x).all() or
                     not np.isfinite(l).all() or (l>0).any()):
                 raise ValueError("Invalid PPO observation, action or log probability")
-        adv,returns=advantages(rewards,values,gamma,lam)
+        if episode_lengths is None:
+            adv,returns=advantages(rewards,values,gamma,lam)
+            sample_weights=None
+        else:
+            lengths=list(episode_lengths)
+            if (not lengths or any(type(i) is not int or i<1 for i in lengths)
+                    or sum(lengths)!=len(rewards)):
+                raise ValueError("Invalid complete-episode boundaries")
+            offset=0
+            parts=[]
+            for length in lengths:
+                end=offset+length
+                parts.append(advantages(rewards[offset:end],values[offset:end],gamma,lam))
+                offset=end
+            adv=np.concatenate([part[0] for part in parts])
+            returns=np.concatenate([part[1] for part in parts])
+            # Each decision has equal actor weight, independently of grid size.
+            sample_weights=np.concatenate([np.full(len(o),1/(len(observations)*len(o)))
+                                           for o in observations])
         if not np.isfinite(adv).all() or not np.isfinite(returns).all():
             raise ValueError("Nonfinite returns")
         critic_x=np.stack([pooled(x) for x in observations])
@@ -95,7 +108,13 @@ class SharedPPO:
         a=np.concatenate(actions)
         old=np.concatenate(old_logs)
         adv=np.concatenate([np.full(len(o),v) for o,v in zip(observations,adv)])
-        adv=(adv-adv.mean())/max(adv.std(),1e-8)
+        if sample_weights is None:
+            sample_weights=np.full(len(a),1/len(a))
+        center=float(np.dot(sample_weights,adv))
+        spread=float(np.sqrt(np.dot(sample_weights,(adv-center)**2)))
+        adv=(adv-center)/max(spread,1e-8)
+        def average(x):
+            return float(np.dot(sample_weights,x))
         scale=max(1.,float(np.std(returns)))
         def snapshot():
             return ({k:v.copy() for k,v in self.p.items()},
@@ -107,7 +126,7 @@ class SharedPPO:
             p=self.probs(x)
             delta=logprob(p,a)-old
             ratio=np.exp(np.clip(delta,-20,20))
-            kl=float(np.mean(ratio-1-np.clip(delta,-20,20)))
+            kl=average(ratio-1-np.clip(delta,-20,20))
             return p,ratio,kl
         initial=snapshot()
         accepted=0
@@ -119,8 +138,8 @@ class SharedPPO:
                 h=np.tanh(x@self.p["w1"]+self.p["b1"])
                 p,ratio,_=diagnostics()
                 active=np.where(adv>=0,ratio<=1+clip,ratio>=1-clip)
-                dz=-(active*adv*ratio)*(a-p)/len(a)
-                dz+=entropy*p*(1-p)*np.log(np.clip(p,1e-8,1)/np.clip(1-p,1e-8,1))/len(a)
+                dz=-(active*adv*ratio)*(a-p)*sample_weights
+                dz+=entropy*p*(1-p)*np.log(np.clip(p,1e-8,1)/np.clip(1-p,1e-8,1))*sample_weights
                 dh=dz[:,None]*self.p["w2"]*(1-h*h)
                 error=np.clip((critic_x@self.p["vw"]+self.p["vb"][0]-returns)/scale,-1,1)/len(returns)
                 grads={"w1":x.T@dh,"b1":dh.sum(0),"w2":h.T@dz,"b2":np.array([dz.sum()]),
@@ -145,9 +164,9 @@ class SharedPPO:
             variance=float(np.var(returns))
             result={"policy_kl_estimate":kl,
                     "value_mse":float(np.mean((critic_x@self.p["vw"]+self.p["vb"][0]-returns)**2)),
-                    "policy_loss":float(-np.mean(np.minimum(ratio*adv,np.clip(ratio,1-clip,1+clip)*adv))),
-                    "entropy":float(-np.mean(p*np.log(np.clip(p,1e-8,1))+(1-p)*np.log(np.clip(1-p,1e-8,1)))),
-                    "clip_fraction":float(np.mean(np.abs(ratio-1)>clip)),
+                    "policy_loss":-average(np.minimum(ratio*adv,np.clip(ratio,1-clip,1+clip)*adv)),
+                    "entropy":-average(p*np.log(np.clip(p,1e-8,1))+(1-p)*np.log(np.clip(1-p,1e-8,1))),
+                    "clip_fraction":average(np.abs(ratio-1)>clip),
                     "grad_norm":norm,"epochs_accepted":accepted,"kl_stopped":stopped,
                     "explained_variance":1-ev/variance if variance>1e-12 else 0.}
             if not all(np.isfinite(v) for v in result.values()):
