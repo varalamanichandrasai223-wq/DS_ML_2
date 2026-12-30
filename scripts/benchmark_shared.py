@@ -24,7 +24,7 @@ def main():
     state=model.training_state
     if state:
         config=state["config"]
-        used={r["seed"] for r in state["history"]}|set(config["validation_seeds"])
+        used={r["seed"] for r in state["history"]}|set(config["validation_seeds"])|set(state.get("ancestor_seeds",[]))
         if used.intersection(a.seeds): p.error("Benchmark seeds overlap training/validation seeds")
     digest=hashlib.sha256(a.checkpoint.read_bytes()).hexdigest()
     from src.evaluate import run
