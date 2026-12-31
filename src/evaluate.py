@@ -25,20 +25,27 @@ def choose(c, name):
     )
 
 
-def run(name="fixed", duration=300, live=False, weight=1, shared_checkpoint=None, **kwargs):
+def run(name="fixed", duration=300, live=False, weight=1, shared_checkpoint=None, graph_ablation=False, decision_hook=None, **kwargs):
     if name in ["ppo", "dqn", "traffic"]:
         if kwargs.get("n", 2) != 2:
             raise ValueError("Models require a 2 by 2 grid")
         policy(name)
     shared = None
-    if name == "shared_ppo":
+    if name in ("shared_ppo","graph_ppo"):
         from src.shared_ppo import SharedPPO
         from src.multi_agent_env import observe, encode_actions
         from src.reward import components, IntervalReward
-        shared = SharedPPO.load(shared_checkpoint) if shared_checkpoint else SharedPPO.load()
+        if name=="graph_ppo":
+            from src.graph_ppo import GraphPPO, graph_observe
+            shared=GraphPPO.load(shared_checkpoint) if shared_checkpoint else GraphPPO.load()
+            observe=lambda c:graph_observe(c,ablate=graph_ablation)
+        else:
+            shared = SharedPPO.load(shared_checkpoint) if shared_checkpoint else SharedPPO.load()
         if shared.reward_version == 2:
             if duration % 10: raise ValueError("Shared PPO v2 duration must be divisible by 10")
             kwargs.setdefault("strict_signals", True)
+    if graph_ablation and name!="graph_ppo": raise ValueError("Graph ablation requires graph PPO")
+    if decision_hook is not None and shared is None: raise ValueError("Decision audit requires shared or graph PPO")
     if shared is None:
         from src.env import terms
     from src.phase3_metrics import metrics as phase3_metrics
@@ -51,8 +58,15 @@ def run(name="fixed", duration=300, live=False, weight=1, shared_checkpoint=None
         for t in range(duration):
             if t % 10 == 0:
                 now = time.perf_counter()
-                a = encode_actions(shared.act(observe(c))[0],len(c.ids)) if shared else choose(c, name)
+                if shared:
+                    x=observe(c)
+                    actions=shared.act(x)[0]
+                    a=encode_actions(actions,len(c.ids))
+                else:
+                    a=choose(c,name)
                 delay += time.perf_counter() - now
+                if decision_hook is not None:
+                    decision_hook(c,shared,x,actions)
                 prev = c.green.copy(), c.arrived
                 interval = IntervalReward(c, shared.weights) if shared and shared.reward_version == 2 else None
             c.tick(a)
