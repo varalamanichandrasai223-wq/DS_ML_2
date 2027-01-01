@@ -1,8 +1,4 @@
-"""Variable grid cooperative environment, independent of any RL framework.
 
-Observation rows follow sorted City.ids; local actor shares its weights across rows.
-The global scalar team reward is used by all agents. One joint step = 10 SUMO ticks.
-"""
 import numpy as np
 from numbers import Integral
 from src.reward import RewardWeights, components, IntervalReward
@@ -54,6 +50,9 @@ class MultiAgentEnv:
         self.city=None
         self.done=True
 
+    def observation(self):
+        return observe(self.city)
+
     def reset(self, seed=1, **scenario):
         self.close()
         if self.factory is None:
@@ -66,7 +65,7 @@ class MultiAgentEnv:
         try:
             if len(self.city.ids)!=self.n*self.n:
                 raise ValueError("Expected synthetic square grid")
-            x=observe(self.city)
+            x=self.observation()
         except Exception:
             self.close()
             raise
@@ -85,7 +84,7 @@ class MultiAgentEnv:
             if interval is not None: interval.tick(c)
         self.done=c.t>=self.duration
         rewards=interval.finish(c,self.done) if interval is not None else components(c,previous,self.weights)
-        return observe(c),sum(rewards.values()),self.done,False,{"terms":rewards,"mask":mask,"time":c.t}
+        return self.observation(),sum(rewards.values()),self.done,False,{"terms":rewards,"mask":mask,"time":c.t}
 
     def close(self):
         c,self.city=self.city,None
